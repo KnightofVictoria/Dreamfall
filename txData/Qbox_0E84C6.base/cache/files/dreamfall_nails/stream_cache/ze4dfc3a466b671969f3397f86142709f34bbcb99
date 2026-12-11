@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dreamfall Nails</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app" class="hidden">
+    <section class="panel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">DREAMFALL BEAUTY STUDIO</p>
+          <h1 id="salonName">Dreamfall Nails<span>✦</span></h1>
+        </div>
+        <button class="close" id="closeBtn" aria-label="Close">×</button>
+      </header>
+
+      <div class="content">
+        <section class="preview-card">
+          <div class="preview-heading">
+            <span>YOUR NAIL LOOK</span>
+            <span class="live-dot">LIVE DESIGN</span>
+          </div>
+          <div class="hand-preview" aria-label="Nail color preview">
+            <div class="finger f1"><i></i></div>
+            <div class="finger f2"><i></i></div>
+            <div class="finger f3"><i></i></div>
+            <div class="finger f4"><i></i></div>
+            <div class="finger f5"><i></i></div>
+            <div class="palm"></div>
+          </div>
+          <p class="preview-note">Design preview • 3D nail assets can be added later</p>
+        </section>
+
+        <section class="editor">
+          <div class="section-title"><div><small>01 / CUSTOMIZE</small><h2>Make it yours</h2></div><span class="sparkle">✧</span></div>
+
+          <label>NAIL SHAPE</label>
+          <div id="shapes" class="choice-grid"></div>
+
+          <label>NAIL LENGTH</label>
+          <div id="lengths" class="choice-row"></div>
+
+          <label>POLISH COLOR</label>
+          <div id="colors" class="swatches"></div>
+
+          <label>FINISH</label>
+          <div id="finishes" class="choice-row"></div>
+
+          <label>NAIL ART</label>
+          <div id="designs" class="choice-grid"></div>
+
+          <div class="summary">
+            <div><small>YOUR TOTAL</small><strong id="price">$250</strong></div>
+            <span>♡ made with love</span>
+          </div>
+          <div id="ownershipBox" class="ownership-box hidden">
+            <div><strong id="ownershipTitle">This salon is unowned</strong><small id="ownershipText">Anyone can visit while it is public.</small></div>
+            <button id="claimBtn" class="claim-btn">CLAIM SALON</button>
+          </div>
+          <button id="saveBtn" class="save-btn">SAVE MY NAILS <span>✧</span></button>
+          <p id="status" class="status"></p>
+        </section>
+      </div>
+      <footer> DREAMFALL NAILS <span>•</span> YOUR BEAUTY, YOUR WAY</footer>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

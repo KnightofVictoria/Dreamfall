@@ -1,0 +1,88 @@
+const app = document.getElementById('app');
+const state = { shape:'almond', length:'medium', color:'#F4A9C8', finish:'glossy', design:'solid', config:null, mode:'customer', ownership:null };
+const $ = (id) => document.getElementById(id);
+
+function nui(name, data = {}) {
+  return fetch(`https://${GetParentResourceName()}/${name}`, {
+    method:'POST', headers:{'Content-Type':'application/json; charset=UTF-8'}, body:JSON.stringify(data)
+  }).then(r => r.json()).catch(() => ({success:false}));
+}
+function buttonChoice(container, items, key) {
+  const el = $(container); el.innerHTML = '';
+  items.forEach(item => {
+    const b = document.createElement('button'); b.className = 'choice' + (state[key] === item.value ? ' active' : '');
+    b.textContent = item.label; b.onclick = () => { state[key] = item.value; render(); };
+    el.appendChild(b);
+  });
+}
+function render() {
+  const c = state.config || {};
+  buttonChoice('shapes', c.shapes || [], 'shape');
+  buttonChoice('lengths', c.lengths || [], 'length');
+  buttonChoice('finishes', c.finishes || [], 'finish');
+  buttonChoice('designs', c.designs || [], 'design');
+  const colors = $('colors'); colors.innerHTML = '';
+  (c.colors || []).forEach(item => {
+    const b = document.createElement('button'); b.className = 'swatch' + (state.color === item.value ? ' active' : '');
+    b.title = item.label; b.style.background = item.value; b.onclick = () => { state.color = item.value; render(); };
+    colors.appendChild(b);
+  });
+  document.querySelectorAll('.finger i').forEach(n => { n.style.background = state.color; });
+  const price = state.mode === 'technician' ? (c.prices?.technician ?? 0) : (c.prices?.customer ?? 250);
+  $('price').textContent = `${c.currency || '$'}${price}`;
+}
+function setDesign(d) {
+  ['shape','length','color','finish','design'].forEach(k => { if (d && d[k] !== undefined) state[k] = d[k]; });
+}
+window.addEventListener('message', (event) => {
+  const msg = event.data || {};
+  if (msg.action === 'open') {
+    state.config = msg.config || {}; state.mode = msg.mode || 'customer';
+    state.ownership = msg.ownership || { enabled:false, owned:false, isOwner:false };
+    setDesign(msg.design || {});
+    renderOwnership();
+    $('salonName').innerHTML = `${msg.salonName || 'Dreamfall Nails'}<span>✦</span>`;
+    $('saveBtn').textContent = 'SAVE MY NAILS  ✧';
+    $('status').textContent = '';
+    render(); app.classList.remove('hidden');
+  }
+});
+$('closeBtn').addEventListener('click', closeMenu);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+async function closeMenu() { app.classList.add('hidden'); await nui('close'); }
+function renderOwnership() {
+  const own = state.ownership || {};
+  const box = $('ownershipBox');
+  if (!own.enabled) { box.classList.add('hidden'); return; }
+  box.classList.remove('hidden');
+  if (own.owned) {
+    $('ownershipTitle').textContent = own.isOwner ? 'You own this salon ♡' : 'This salon has an owner';
+    $('ownershipText').textContent = own.isOwner ? 'Business ownership is registered to your character.' : 'Customers are still welcome to book services.';
+    $('claimBtn').classList.add('hidden');
+  } else {
+    $('ownershipTitle').textContent = 'Dreamfall Nails is unowned';
+    $('ownershipText').textContent = 'The salon is public until someone claims it.';
+    $('claimBtn').classList.toggle('hidden', own.publicUntilOwned === false);
+  }
+}
+$('claimBtn').addEventListener('click', async () => {
+  $('claimBtn').disabled = true;
+  $('ownershipText').textContent = 'Claiming salon...';
+  const result = await nui('claimBusiness');
+  $('ownershipText').textContent = result.message || (result.success ? 'Salon claimed!' : 'Could not claim salon.');
+  if (result.success) {
+    state.ownership = { enabled:true, owned:true, isOwner:true };
+    renderOwnership();
+  } else {
+    $('claimBtn').disabled = false;
+  }
+});
+$('saveBtn').addEventListener('click', async () => {
+  $('saveBtn').disabled = true; $('status').textContent = 'Saving your design...';
+  const result = await nui('saveDesign', {
+    shape:state.shape, length:state.length, color:state.color, finish:state.finish, design:state.design
+  });
+  $('saveBtn').disabled = false;
+  $('status').textContent = result.success ? (result.message || 'Saved!') : (result.message || 'Could not save. Please try again.');
+  if (result.success) await nui('applyDesign', state);
+});

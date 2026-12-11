@@ -1,0 +1,29 @@
+DREAMFALL NAILS - QUICK ASSET DROP GUIDE
+
+1. Extract your nail pack ZIP on your PC.
+2. Look inside for a README/instructions file. Keep it.
+3. Copy the actual GTA/FiveM asset files (not screenshots) into:
+      dreamfall_nails/stream/
+4. Keep the supplied filenames and folder structure unless the pack author
+   explicitly says to merge/rename files.
+5. Restart dreamfall_nails and check the server console for asset errors.
+
+SUPPORTED DROP-IN FILE TYPES (when they are valid GTA assets):
+  .ydd  drawable/model dictionary
+  .ytd  texture dictionary
+  .ymt  variation metadata
+  .ydr  drawable
+  .ybn  collision
+
+A .zip, .rar, .blend, .obj, .fbx, .png or .dds is NOT automatically a working
+FiveM nail asset. Those may need conversion/packaging first.
+
+IMPORTANT LIMITATION:
+This resource already includes the salon UI, saved designs, target zone and
+business ownership. The current base resource does not yet know the exact
+drawable IDs, texture IDs, component slot or apply export for your specific
+nail pack. Dropping files into stream makes the assets available; it does not
+magically put them on a character's fingers. That final connection depends on
+the nail pack's file naming and documentation. Once the actual pack files and
+its README are available, its exact mapping can be added without rebuilding
+the salon/business system.
