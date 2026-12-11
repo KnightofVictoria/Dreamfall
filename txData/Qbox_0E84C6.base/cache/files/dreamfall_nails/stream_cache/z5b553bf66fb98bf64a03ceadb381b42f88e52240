@@ -1,0 +1,139 @@
+local isOpen = false
+local requestCounter = 0
+local pendingRequests = {}
+
+local function debugPrint(...)
+    if Config.Debug then
+        print('[dreamfall_nails]', ...)
+    end
+end
+
+local function getRequestId()
+    requestCounter = requestCounter + 1
+    return ('%s_%s'):format(GetGameTimer(), requestCounter)
+end
+
+RegisterNetEvent('dreamfall_nails:client:requestResult', function(requestId, result)
+    local promiseRef = pendingRequests[requestId]
+    if promiseRef then
+        promiseRef:resolve(result)
+        pendingRequests[requestId] = nil
+    end
+end)
+
+local function serverRequest(eventName, payload)
+    local requestId = getRequestId()
+    local p = promise.new()
+    pendingRequests[requestId] = p
+    TriggerServerEvent(eventName, requestId, payload or {})
+    SetTimeout(10000, function()
+        if pendingRequests[requestId] then
+            pendingRequests[requestId] = nil
+            p:resolve({ success = false, message = 'The server did not respond in time.' })
+        end
+    end)
+    return Citizen.Await(p)
+end
+
+local function applyDesign(design)
+    -- This is the single integration point for your future streamed nail pack.
+    -- The resource saves and retrieves designs now; actual 3D nail visibility
+    -- requires compatible models/textures and a pack-specific adapter.
+    TriggerEvent('dreamfall_nails:client:applyDesign', design)
+
+    if Config.NailAssets.enabled then
+        -- Add your nail pack's export/event integration here once you choose
+        -- the asset pack. Different packs use different APIs, so no export is
+        -- guessed or called by default.
+        debugPrint('Nail asset integration enabled; connect your pack adapter.')
+    end
+end
+
+local function openNailMenu(mode, salonName)
+    if isOpen then return end
+    isOpen = true
+
+    local response = serverRequest('dreamfall_nails:server:getDesign', {})
+    local design = (response and response.success and response.design) or Config.DefaultDesign
+
+    SetNuiFocus(true, true)
+    SendNUIMessage({
+        action = 'open',
+        mode = mode or 'customer',
+        salonName = salonName or 'Dreamfall Nails',
+        design = design,
+        ownership = response and response.ownership or { enabled = false, owned = false, isOwner = false },
+        config = {
+            shapes = Config.Shapes,
+            lengths = Config.Lengths,
+            colors = Config.Colors,
+            finishes = Config.Finishes,
+            designs = Config.Designs,
+            prices = Config.Prices,
+            currency = Config.Currency
+        }
+    })
+end
+
+RegisterCommand(Config.Command, function()
+    openNailMenu('customer', 'Dreamfall Nails')
+end, false)
+
+RegisterNetEvent('dreamfall_nails:client:open', function(mode, salonName)
+    openNailMenu(mode, salonName)
+end)
+
+RegisterNUICallback('close', function(_, cb)
+    isOpen = false
+    SetNuiFocus(false, false)
+    cb({ success = true })
+end)
+
+RegisterNUICallback('saveDesign', function(data, cb)
+    local response = serverRequest('dreamfall_nails:server:saveDesign', data)
+    if response and response.success and response.design then
+        applyDesign(response.design)
+    end
+    cb(response or { success = false, message = 'Unable to save your design.' })
+end)
+
+RegisterNUICallback('applyDesign', function(data, cb)
+    applyDesign(data)
+    cb({ success = true })
+end)
+
+RegisterNUICallback('claimBusiness', function(_, cb)
+    local response = serverRequest('dreamfall_nails:server:claimBusiness', {})
+    cb(response or { success = false, message = 'Unable to claim the salon.' })
+end)
+
+CreateThread(function()
+    for index, salon in ipairs(Config.Salons) do
+        if salon.coords then
+            exports.ox_target:addSphereZone({
+                coords = salon.coords,
+                radius = salon.radius or 1.5,
+                debug = Config.Debug,
+                options = {
+                    {
+                        name = ('dreamfall_nails_salon_%s'):format(index),
+                        icon = Config.TargetIcon,
+                        label = salon.label or Config.TargetLabel,
+                        distance = Config.TargetDistance,
+                        onSelect = function()
+                            openNailMenu('customer', salon.label or 'Dreamfall Nails')
+                        end
+                    }
+                }
+            })
+        end
+    end
+    debugPrint('Loaded. Use /' .. Config.Command .. ' or configure Config.Salons for ox_target zones.')
+end)
+
+-- Other resources can open the menu with:
+-- TriggerEvent('dreamfall_nails:client:open', 'customer', 'Dreamfall Nails')
+-- Exports:
+exports('OpenNails', function(mode, salonName)
+    openNailMenu(mode or 'customer', salonName or 'Dreamfall Nails')
+end)

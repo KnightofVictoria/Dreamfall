@@ -1,0 +1,31 @@
+================================================================
+======== txAdmin v8.1.2 atop fxserver 38435 Starting - 12/1/2026, 3:25:26 AM
+================================================================
+[03:26:08][AutumnDaMoth] created admins file
+[03:27:06][AutumnDaMoth] Config changes: general.serverName
+[03:27:06][AutumnDaMoth] Changing global settings via setup stepper and started Deployer.
+[03:27:12][AutumnDaMoth] Setting recipe.
+[03:57:23][AutumnDaMoth] Running recipe.
+[04:10:35][AutumnDaMoth] Config changes: server.dataPath
+[04:10:35][AutumnDaMoth] Completed and committed server deploy.
+[04:30:41][AutumnDaMoth] executed "RESTART SERVER"
+[04:32:59][AutumnDaMoth] executed "RESTART SERVER"
+[04:33:09][AutumnDaMoth] executed "STOP SERVER"
+[04:51:07][AutumnDaMoth] executed "START SERVER"
+[04:52:09][AutumnDaMoth] Ensured resource "nass_pedscaler"
+[10:40:42][AutumnDaMoth] executed "RESTART SERVER"
+[10:52:03][AutumnDaMoth] executed "RESTART SERVER"
+[11:07:33][AutumnDaMoth] executed "RESTART SERVER"
+[11:12:47][AutumnDaMoth] executed "RESTART SERVER"
+[11:15:44][AutumnDaMoth] executed "RESTART SERVER"
+[11:26:20][AutumnDaMoth] executed "RESTART SERVER"
+[11:34:35][AutumnDaMoth] executed "RESTART SERVER"
+[11:45:14][AutumnDaMoth] executed "RESTART SERVER"
+[11:56:19][AutumnDaMoth] executed "RESTART SERVER"
+[12:03:30][AutumnDaMoth] executed "RESTART SERVER"
+[12:10:21][AutumnDaMoth] executed "RESTART SERVER"
+[14:21:56][MONITOR] Restarting server: Server is not responding (HB:1s|HC:38m46s).
+================================================================
+======== txAdmin v8.1.2 atop fxserver 38435 Starting - 12/1/2026, 4:39:05 PM
+================================================================
+[20:52:10][MONITOR] Restarting server: Server is not responding (HB:2s|HC:38m12s).

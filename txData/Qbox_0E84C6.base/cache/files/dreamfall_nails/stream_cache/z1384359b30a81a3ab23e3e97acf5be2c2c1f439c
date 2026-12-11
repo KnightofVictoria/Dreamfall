@@ -1,0 +1,13 @@
+DREAMFALL NAILS - ASSET DROP FOLDER
+
+Place compatible FiveM/GTA streamed asset files directly in this folder.
+Typical files supplied by a nail/clothing pack may include .ydd, .ytd, .ymt,
+.ydr or .ybn. Keep the original filenames unless the pack documentation says
+otherwise. Do not rename files randomly.
+
+IMPORTANT: placing files here makes them available to the resource only when
+they are valid GTA/FiveM assets and correctly named. It does NOT automatically
+attach nail models to the female freemode ped. Each pack uses its own drawable,
+texture, component or export setup. See ../README.md, section “Adding your nail files”.
+
+Do not put the original ZIP here. Extract the actual asset files first.

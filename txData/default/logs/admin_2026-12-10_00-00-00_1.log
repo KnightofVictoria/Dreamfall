@@ -1,0 +1,15 @@
+================================================================
+======== txAdmin v8.1.2 atop fxserver 38435 Starting - 12/10/2026, 4:38:45 PM
+================================================================
+================================================================
+======== Log Rotated - 12/10/2026, 4:38:49 PM                   
+================================================================
+================================================================
+======== txAdmin v8.1.2 atop fxserver 38435 Starting - 12/10/2026, 4:40:57 PM
+================================================================
+[16:42:42][MONITOR] Restarting server: Resource "project" failed to start within the 1m30s time limit (P:1m35s|HB:--|HC:0s).
+[16:44:25][MONITOR] Restarting server: Resource "project" failed to start within the 1m30s time limit (P:1m36s|HB:--|HC:1s).
+================================================================
+======== txAdmin v8.1.2 atop fxserver 38435 Starting - 12/10/2026, 9:56:17 PM
+================================================================
+[21:58:44][MONITOR] Restarting server: Resource "project" failed to start within the 1m30s time limit (P:2m17s|HB:--|HC:1s).

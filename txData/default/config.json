@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "general": {
+    "serverName": "Dreamfall"
+  },
+  "server": {
+    "dataPath": "D:/txData/Qbox_0E84C6.base/"
+  }
+}

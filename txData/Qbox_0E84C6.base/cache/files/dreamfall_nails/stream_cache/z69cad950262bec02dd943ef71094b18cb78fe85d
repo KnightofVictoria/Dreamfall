@@ -1,0 +1,117 @@
+# Dreamfall Nails
+
+**Version 1.2.0 — Qbox + ox_target asset-drop starter**
+
+A standalone nail-design and salon UI resource for FiveM, intended for Qbox servers using **ox_target** and **oxmysql**.
+
+## Included
+- NUI nail designer with shape, length, color, finish and art selections.
+- Saved design per Qbox character (`citizenid`).
+- No job requirement by default.
+- `ox_target` salon zones configurable in `config.lua`.
+- `/nails` command for testing and use when no target zone is configured.
+- Future nail asset integration point, so you can add streamed models/textures later.
+- Optional business ownership: salon starts public/unowned and can be claimed by one character.
+- Customers can continue visiting after the salon is owned.
+
+## Requirements
+- `oxmysql`
+- `ox_target`
+- `qbx_core` for character-based saving (the resource has a license fallback if Qbox is not running, but use Qbox for normal server operation).
+
+## Installation
+1. Put the `dreamfall_nails` folder in your server resources.
+2. Import `sql/dreamfall_nails.sql` into your server database.
+3. Add these lines to `server.cfg`, after the dependencies:
+   ```cfg
+   ensure oxmysql
+   ensure ox_target
+   ensure qbx_core
+   ensure dreamfall_nails
+   ```
+4. Edit `config.lua` and add your salon location(s) to `Config.Salons`. Example:
+   ```lua
+   Config.Salons = {
+       {
+           coords = vec3(-1193.0, -772.0, 17.3),
+           radius = 1.5,
+           label = 'Dreamfall Nails'
+       }
+   }
+   ```
+   Replace the example coordinates with the actual location of your salon MLO.
+5. Restart the server. Use `/nails` to open the menu anywhere, or walk to a configured salon target zone.
+
+## Salon ownership
+In `config.lua`:
+```lua
+Config.Ownership = {
+    enabled = true,
+    publicUntilOwned = true,
+    allowAnyoneToClaim = true,
+    salonId = 'main'
+}
+```
+- `enabled = false`: disables the claim feature.
+- `publicUntilOwned = true`: the UI identifies an unowned salon as public and offers the claim button.
+- `publicUntilOwned = false`: hides the public-unowned claim option.
+- `allowAnyoneToClaim` is reserved for a future permission integration; currently anyone who can open the UI can claim an unowned salon.
+- First successful claim wins. The owner is stored by Qbox `citizenid` in `dreamfall_nails_businesses`.
+- An owned salon remains open to customers; claiming it does not close the shop to the public.
+
+Import the updated SQL file to create the ownership table. If you already installed v1.0, run the new `CREATE TABLE` statement from `sql/dreamfall_nails.sql` in your database.
+
+## Adding more choices
+Edit `Config.Shapes`, `Config.Lengths`, `Config.Colors`, `Config.Finishes`, and `Config.Designs` in `config.lua`. Each entry uses a display `label` and a stored `value`.
+
+## Adding your nail files
+
+The resource now has a dedicated `stream/` drop folder and a quick guide at
+`ASSET_DROP_GUIDE.txt`. You do not need to edit the salon UI or business code
+just to add a compatible GTA/FiveM asset pack.
+
+1. Extract the nail pack you downloaded.
+2. Read the pack's included README/instructions.
+3. Copy its actual GTA asset files (commonly `.ydd`, `.ytd`, `.ymt`, `.ydr`,
+   or `.ybn`) into `dreamfall_nails/stream/`. Keep the original names.
+4. Restart the resource/server and check the console.
+
+**Important:** the files will be included/streamed by this resource, but the
+current script cannot automatically apply an unknown nail pack to the female
+freemode ped. Nail packs differ in drawable/component IDs, texture IDs, naming,
+and application exports. The UI, saved designs, salon target and ownership are
+ready; the last step is mapping the particular pack's documented component or
+export to the design selection. A `.zip`, `.obj`, `.fbx`, `.blend`, `.png` or
+`.dds` is not necessarily a ready-to-stream GTA asset and may need conversion.
+
+The resource fires `dreamfall_nails:client:applyDesign` whenever a design is
+applied. The pack-specific adapter belongs there once its API is known:
+
+```lua
+AddEventHandler('dreamfall_nails:client:applyDesign', function(design)
+    print('Dreamfall nail design selected:', json.encode(design))
+    -- Add the nail pack's documented apply export/component mapping here.
+end)
+```
+
+## Optional job restriction
+By default anyone can use the salon. To restrict access, set:
+```lua
+Config.RequireJob = true
+Config.AllowedJobs = { 'nailtech' }
+```
+Then add your job validation to `openNailMenu()` in `client/main.lua` or connect it to your preferred job/business script. This starter intentionally leaves customer access open.
+
+## Exports and events
+Open the UI from another client resource:
+```lua
+exports.dreamfall_nails:OpenNails('customer', 'Dreamfall Nails')
+```
+Or:
+```lua
+TriggerEvent('dreamfall_nails:client:open', 'customer', 'Dreamfall Nails')
+```
+
+## Notes
+- The current price is a UI display only; it does not charge a player or create an employee payout. Payment/business integration should be connected to your chosen economy/business script once those requirements are defined.
+- The resource is standalone from jobs and inventory, but uses Qbox for character identity and ox_target for world interaction.

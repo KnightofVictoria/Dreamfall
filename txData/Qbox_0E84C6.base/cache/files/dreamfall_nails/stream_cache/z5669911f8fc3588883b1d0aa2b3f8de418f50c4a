@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS `dreamfall_nails` (
+  `citizenid` varchar(64) NOT NULL,
+  `design` longtext NOT NULL,
+  `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (`citizenid`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `dreamfall_nails_businesses` (
+  `salon_id` varchar(64) NOT NULL,
+  `owner_citizenid` varchar(64) DEFAULT NULL,
+  `owned_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`salon_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

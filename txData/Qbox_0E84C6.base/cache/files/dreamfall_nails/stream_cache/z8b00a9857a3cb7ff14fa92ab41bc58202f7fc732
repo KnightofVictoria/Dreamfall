@@ -1,0 +1,106 @@
+Config = {}
+
+-- This resource has no job requirement. Anyone can use the salon unless you
+-- enable the optional access restriction below.
+Config.Debug = false
+Config.RequireJob = false
+Config.AllowedJobs = { 'nailtech' } -- used only when RequireJob = true
+
+Config.Command = 'nails'
+Config.TargetLabel = 'Visit Dreamfall Nails'
+Config.TargetIcon = 'fa-solid fa-hand-sparkles'
+Config.TargetDistance = 2.0
+
+-- Add your salon locations here. Each entry creates an ox_target sphere zone.
+-- Example:
+-- { coords = vec3(-1193.0, -772.0, 17.3), radius = 1.5, label = 'Dreamfall Nails' }
+Config.Salons = {
+    -- Add your nail salon coordinates here.
+}
+
+-- UI choices. Add more entries whenever you want.
+Config.Shapes = {
+    { label = 'Almond', value = 'almond' },
+    { label = 'Coffin', value = 'coffin' },
+    { label = 'Square', value = 'square' },
+    { label = 'Oval', value = 'oval' },
+    { label = 'Stiletto', value = 'stiletto' },
+    { label = 'Round', value = 'round' }
+}
+
+Config.Lengths = {
+    { label = 'Short', value = 'short' },
+    { label = 'Medium', value = 'medium' },
+    { label = 'Long', value = 'long' },
+    { label = 'Extra Long', value = 'extra_long' }
+}
+
+Config.Colors = {
+    { label = 'Baby Pink', value = '#F4A9C8' },
+    { label = 'Hot Pink', value = '#FF4FA3' },
+    { label = 'Blush', value = '#E8B7C8' },
+    { label = 'Lavender', value = '#B9A5E8' },
+    { label = 'Sage', value = '#A9BFA6' },
+    { label = 'Cream', value = '#F5EBDD' },
+    { label = 'White', value = '#FFFFFF' },
+    { label = 'Black', value = '#29252B' },
+    { label = 'Red', value = '#D94A62' },
+    { label = 'Chrome', value = '#BFC3CE' }
+}
+
+Config.Finishes = {
+    { label = 'Glossy', value = 'glossy' },
+    { label = 'Matte', value = 'matte' },
+    { label = 'Chrome', value = 'chrome' },
+    { label = 'Glitter', value = 'glitter' }
+}
+
+Config.Designs = {
+    { label = 'Solid', value = 'solid' },
+    { label = 'French Tip', value = 'french' },
+    { label = 'Glitter', value = 'glitter' },
+    { label = 'Heart', value = 'heart' },
+    { label = 'Floral', value = 'floral' },
+    { label = 'Aura', value = 'aura' },
+    { label = 'Custom Pack Slot 1', value = 'custom_1' },
+    { label = 'Custom Pack Slot 2', value = 'custom_2' },
+    { label = 'Custom Pack Slot 3', value = 'custom_3' }
+}
+
+-- Asset integration:
+-- The menu and saved-design system work without addon nail models.
+-- When you add a compatible nail pack, set enabled = true and connect its
+-- application event/export in client/main.lua (see applyDesign() comments).
+Config.NailAssets = {
+    enabled = false,
+    packName = 'Add your nail pack name here',
+    -- Example future integration:
+    -- resource = 'your_nail_pack',
+    -- applyExport = 'ApplyNails'
+}
+
+Config.DefaultDesign = {
+    shape = 'almond',
+    length = 'medium',
+    color = '#F4A9C8',
+    finish = 'glossy',
+    design = 'solid'
+}
+
+-- Business ownership:
+-- enabled = allow a player to claim the salon.
+-- publicUntilOwned = while no owner exists, anyone may use the salon.
+-- Customers can still visit an owned salon; ownership controls the business.
+Config.Ownership = {
+    enabled = true,
+    publicUntilOwned = true,
+    allowAnyoneToClaim = true,
+    salonId = 'main'
+}
+
+Config.Prices = {
+    customer = 250,
+    technician = 0
+}
+
+Config.Currency = '$'

@@ -1,0 +1,1864 @@
+================================================================
+======== Log Rotated - 12/7/2026, 12:01:48 AM                   
+================================================================
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [38700] FXServer Starting - 12/7/2026, 12:01:56 AM     
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for Character_Creator-Qbox-2026-12-05
+[script:Character_Cre] [Character_Creator-Qbox-2026-12-05] [INFO] [Character_Creator-Qbox-2026-12-05] server modules loaded
+[           resources] Started resource Character_Creator-Qbox-2026-12-05
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 575 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 224 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 549 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [37576] FXServer Starting - 12/7/2026, 12:17:13 AM     
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for Character_Creator-Qbox-2026-12-05
+[script:Character_Cre] [Character_Creator-Qbox-2026-12-05] [INFO] [Character_Creator-Qbox-2026-12-05] server modules loaded
+[           resources] Started resource Character_Creator-Qbox-2026-12-05
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 502 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [33844] FXServer Starting - 12/7/2026, 12:55:22 AM     
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for Character_Creator-Qbox-2026-12-05
+[script:Character_Cre] [Character_Creator-Qbox-2026-12-05] [INFO] [Character_Creator-Qbox-2026-12-05] server modules loaded
+[           resources] Started resource Character_Creator-Qbox-2026-12-05
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 559 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] server thread hitch warning: timer interval of 244 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 181 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 204 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 259 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 173 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 249 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[script:dreamfall_pig] SCRIPT ERROR: @dreamfall_pigeonmail/server.lua:26: dreamfall_pigeonmail was unable to execute a query!
+[script:dreamfall_pig] Query:         SELECT id, sender_citizenid, sender_name, subject, message, is_read, created_at
+[script:dreamfall_pig]         FROM dreamfall_mail
+[script:dreamfall_pig]         WHERE recipient_citizenid = ?
+[script:dreamfall_pig]         ORDER BY created_at DESC
+[script:dreamfall_pig]         LIMIT 75
+[script:dreamfall_pig]     
+[script:dreamfall_pig] ["AM3B197N"]
+[script:dreamfall_pig] Table 'qbox_0e84c6.dreamfall_mail' doesn't exist
+[script:dreamfall_pig] > callbackResponse (@ox_lib/imports/callback/server.lua:114)
+[script:dreamfall_pig] > handler (@ox_lib/imports/callback/server.lua:135)
+[script:dreamfall_pig] > new StackDumpError (D:\server\citizen/scripting/v8/main.js:416)
+[script:dreamfall_pig] > <unknown> (D:\server\citizen/scripting/v8/main.js:436)
+[script:dreamfall_pig] > <unknown> (D:\server\citizen/scripting/v8/main.js:97)
+[script:dreamfall_pig] > Number.__cfx_wrap_2694 (D:\server\citizen/scripting/v8/main.js:24)
+[script:dreamfall_pig] > <unknown> (D:\server\citizen/scripting/v8/main.js:30)
+[script:dreamfall_pig] > <unknown> (D:\server\citizen/scripting/v8/main.js:94)
+[script:dreamfall_pig] > logError (@oxmysql/dist/build.js:28513)
+[script:dreamfall_pig] > rawQuery (@oxmysql/dist/build.js:28733)
+[script:dreamfall_pig] > process.processTicksAndRejections (node:internal/process/task_queues:103)
+[script:dreamfall_pig] 
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [26696] FXServer Starting - 12/7/2026, 1:32:20 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for Character_Creator-Qbox-2026-12-05
+[script:Character_Cre] [Character_Creator-Qbox-2026-12-05] [INFO] [Character_Creator-Qbox-2026-12-05] server modules loaded
+[           resources] Started resource Character_Creator-Qbox-2026-12-05
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 546 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [32676] FXServer Starting - 12/7/2026, 1:40:38 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for Character_Creator-Qbox-2026-12-05
+[script:Character_Cre] [Character_Creator-Qbox-2026-12-05] [INFO] [Character_Creator-Qbox-2026-12-05] server modules loaded
+[           resources] Started resource Character_Creator-Qbox-2026-12-05
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 401 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] server thread hitch warning: timer interval of 313 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 187 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [33672] FXServer Starting - 12/7/2026, 1:55:25 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 399 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] sync thread hitch warning: timer interval of 249 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 190 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 133 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 228 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[script:dreamfall_pig] [Dreamfall Postal] Assigned code 306009
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[script:dreamfall_pig] [Dreamfall Postal] New postal code assigned: 506103
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [19396] FXServer Starting - 12/7/2026, 2:53:12 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 412 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[script:dreamfall_pig] [Dreamfall Postal] Database tables are ready.
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] server thread hitch warning: timer interval of 220 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 199 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 270 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 246 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[script:dreamfall_pig] [Dreamfall Postal] Database tables are ready.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [2408] FXServer Starting - 12/7/2026, 12:43:20 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource dreamfall_appearance.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-resources-core] Could not find dependency qb-menu for resource dreamfall-dungeons.
+[ citizen-server-impl] Couldn't start resource dreamfall-dungeons.
+[    c-scripting-core] Creating script environments for dreamfall-faewilds
+[script:dreamfall-fae] Error parsing script @dreamfall-faewilds/config.lua in resource dreamfall-faewilds: @dreamfall-faewilds/config.lua:34: '}' expected (to close '{' at line 29) near '{'
+[    c-scripting-core] Failed to load script config.lua.
+[script:dreamfall-fae] SCRIPT ERROR: @dreamfall-faewilds/server/main.lua:2: attempt to index a nil value (global 'Config')
+[           resources] Started resource dreamfall-faewilds
+[    c-scripting-core] Creating script environments for dreamfall-magic
+[           resources] Started resource dreamfall-magic
+[           resources] Started resource dreamfall_character
+[    c-scripting-core] Creating script environments for dreamfall_core
+[           resources] Started resource dreamfall_core
+[    c-scripting-core] Creating script environments for dreamfall_crafting
+[           resources] Started resource dreamfall_crafting
+[    c-scripting-core] Creating script environments for dreamfall_inventory
+[           resources] Started resource dreamfall_inventory
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 925 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] server thread hitch warning: timer interval of 191 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 257 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 155 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 198 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 177 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 162 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 223 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 397 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 588 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 360 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 108 milliseconds
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] server thread hitch warning: timer interval of 400 milliseconds
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_125 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: H527WH1S ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] server thread hitch warning: timer interval of 479 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_157 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] server thread hitch warning: timer interval of 171 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 164 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 184 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_188 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: H527WH1S ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_223 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 677 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[ citizen-server-impl] server thread hitch warning: timer interval of 222 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 214 milliseconds
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_253 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: H527WH1S ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 284 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 283 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[ citizen-server-impl] server thread hitch warning: timer interval of 292 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Failed to save letter: nil
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_284 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Failed to save letter: nil
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 186 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Failed to save letter: nil
+[ citizen-server-impl] server thread hitch warning: timer interval of 339 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 381 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 304 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 1111 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 246 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 227 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] server thread hitch warning: timer interval of 198 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_323 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: H527WH1S ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] server thread hitch warning: timer interval of 239 milliseconds
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Letter #6 saved for postal 517933
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_352 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[script:dreamfall-mag] event QBCore:Server:OnPlayerLoaded was not safe for net
+[ citizen-server-impl] server thread hitch warning: timer interval of 204 milliseconds
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [12740] FXServer Starting - 12/7/2026, 4:05:59 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 58 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[           resources] Started resource dreamfall_royal_creator
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Server script loaded!
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 385 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] server thread hitch warning: timer interval of 173 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 117 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 279 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 124 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 827 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 213 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 168 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 167 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 392 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 164 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[ citizen-server-impl] server thread hitch warning: timer interval of 280 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [34836] FXServer Starting - 12/7/2026, 4:58:24 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 58 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[           resources] Started resource dreamfall_royal_creator
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Server script loaded!
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 373 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] server thread hitch warning: timer interval of 162 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 612 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 485 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 175 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [25456] FXServer Starting - 12/7/2026, 5:09:06 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 57 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Server script loaded!
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 375 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_114 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: H51277QM ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [30024] FXServer Starting - 12/7/2026, 5:22:40 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 57 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Server script loaded!
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 360 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_110 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [35140] FXServer Starting - 12/7/2026, 5:39:57 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 57 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for dreamfall_pigeonmail
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Server script loaded!
+[           resources] Started resource dreamfall_pigeonmail
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 361 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[script:dreamfall_pig] [Dreamfall Pigeon Mail] Database ready!
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.

@@ -1,0 +1,1642 @@
+================================================================
+======== Log Rotated - 12/8/2026, 12:49:32 AM                   
+================================================================
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [38768] FXServer Starting - 12/8/2026, 12:49:39 AM     
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[resources:pure-targe] Warning: pure-target does not have a resource manifest (fxmanifest.lua)
+[resources:pure_appea] Warning: pure_appearance does not have a resource manifest (fxmanifest.lua)
+[resources:pure_cloth] Warning: pure_clothing does not have a resource manifest (fxmanifest.lua)
+[resources:pure_inven] Warning: pure_inventory does not have a resource manifest (fxmanifest.lua)
+[resources:solid-shel] Warning: solid-shellcreator.pack does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 61 resources.
+[           resources] 5 warnings were encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[ citizen-server-impl] Couldn't find resource illenium-appearance.
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[           resources] Warning: Resource pug-businesscreator does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource pug-businesscreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 352 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[ citizen-server-impl] sync thread hitch warning: timer interval of 169 milliseconds
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [22976] FXServer Starting - 12/8/2026, 12:59:10 AM     
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 61 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[           resources] Warning: Resource pug-businesscreator does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource pug-businesscreator.
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[   script:mapmanager] Changing map from fivem-map-hipster to fivem-map-skater
+[           resources] Stopping resource fivem-map-hipster
+[   script:mapmanager] Started map fivem-map-skater
+[           resources] Started resource fivem-map-skater
+[           resources] Started resource ozystudio-maisonroselle
+[           resources] Warning: Resource redm-map-one does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource redm-map-one.
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 450 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[script:pure_clothing] [pure_clothing] Up to date (1.0.0)
+[script:pure_appearan] [pure_appearance] Up to date (1.1.4)
+[script:pure_inventor] [pure_inventory] Up to date (1.2.3)
+[  script:pure-target] [pure-target] Up to date (1.2.1)
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [52776] FXServer Starting - 12/8/2026, 1:00:32 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 61 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[           resources] Warning: Resource pug-businesscreator does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource pug-businesscreator.
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[   script:mapmanager] Changing map from fivem-map-hipster to fivem-map-skater
+[           resources] Stopping resource fivem-map-hipster
+[   script:mapmanager] Started map fivem-map-skater
+[           resources] Started resource fivem-map-skater
+[           resources] Started resource ozystudio-maisonroselle
+[           resources] Warning: Resource redm-map-one does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource redm-map-one.
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[ citizen-server-impl] server thread hitch warning: timer interval of 454 milliseconds
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[script:pure_clothing] [pure_clothing] Up to date (1.0.0)
+[  script:pure-target] [pure-target] Up to date (1.2.1)
+[script:pure_appearan] [pure_appearance] Up to date (1.1.4)
+[script:pure_inventor] [pure_inventory] Up to date (1.2.3)
+[ citizen-server-impl] server thread hitch warning: timer interval of 244 milliseconds
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_125 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [49220] FXServer Starting - 12/8/2026, 1:39:46 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 62 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-resources-core] Could not find dependency qbx_medical for resource qbx_ambulancejob.
+[ citizen-server-impl] Couldn't start resource qbx_ambulancejob.
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for pug-businesscreator
+[           resources] Started resource pug-businesscreator
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[ citizen-server-impl] Couldn't find resource category [clothing].
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[   script:mapmanager] Changing map from fivem-map-hipster to fivem-map-skater
+[           resources] Stopping resource fivem-map-hipster
+[   script:mapmanager] Started map fivem-map-skater
+[           resources] Started resource fivem-map-skater
+[           resources] Started resource ozystudio-maisonroselle
+[           resources] Warning: Resource redm-map-one does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource redm-map-one.
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 502 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[script:pure_clothing] [pure_clothing] Up to date (1.0.0)
+[  script:pure-target] [pure-target] Up to date (1.2.1)
+[script:pure_appearan] [pure_appearance] Up to date (1.1.4)
+[script:pure_inventor] [pure_inventory] Up to date (1.2.3)
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: AM3B197N ID: 1) has successfully loaded!
+[         script:chat] ShyBeetle9040: t/logout
+[         script:npwd] Error: Unhandled promise failure: TypeError: Cannot read properties of null (reading 'getIdentifier')
+[         script:npwd]     at _PlayerService.getIdentifier (@npwd/dist/game/server/server.js:51001:35)
+[         script:npwd]     at _PlayerService.clearPlayerData (@npwd/dist/game/server/server.js:51104:29)
+[         script:npwd]     at _PlayerService.handleUnloadPlayerEvent (@npwd/dist/game/server/server.js:51114:16)
+[         script:npwd]     at @npwd/dist/game/server/server.js:51492:36
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:523:30
+[         script:npwd]     at Number.__cfx_wrap_126 (D:\server\citizen/scripting/v8/main.js:24:12)
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:30:16
+[         script:npwd]     at D:\server\citizen/scripting/v8/main.js:485:3
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+[script:Renewed-Banki] SCRIPT ERROR: @Renewed-Banking/server/main.lua:621: [pug-businesscreator]-[ERROR] Database error: nil
+[script:Renewed-Banki] > handler (@pug-businesscreator/server/server.lua:2413)
+[script:Renewed-Banki] > new StackDumpError (D:\server\citizen/scripting/v8/main.js:416)
+[script:Renewed-Banki] > <unknown> (D:\server\citizen/scripting/v8/main.js:436)
+[script:Renewed-Banki] > <unknown> (D:\server\citizen/scripting/v8/main.js:97)
+[script:Renewed-Banki] > Number.__cfx_wrap_3881 (D:\server\citizen/scripting/v8/main.js:24)
+[script:Renewed-Banki] > <unknown> (D:\server\citizen/scripting/v8/main.js:30)
+[script:Renewed-Banki] > <unknown> (D:\server\citizen/scripting/v8/main.js:94)
+[script:Renewed-Banki] > rawQuery (@oxmysql/dist/build.js:28725)
+[script:Renewed-Banki] > process.processTicksAndRejections (node:internal/process/task_queues:103)
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [14480] FXServer Starting - 12/8/2026, 9:06:46 AM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-resources-core] Could not find dependency qbx_medical for resource qbx_ambulancejob.
+[ citizen-server-impl] Couldn't start resource qbx_ambulancejob.
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for pug-businesscreator
+[           resources] Started resource pug-businesscreator
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_086_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_d_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_e_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_f_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_g_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_h_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_i_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_j_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_k_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_l_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_m_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_n_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_o_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_p_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_q_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_r_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^hair_diff_028_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^hand_007_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^hand_080_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_097_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_097_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_097_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_101_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_101_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_101_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_104_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_104_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_104_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_111_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_111_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_111_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_114_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_115_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_115_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_115_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_118_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_118_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_118_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_120_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_120_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_120_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_121_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_121_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_121_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^task_019_u.ydd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^teef_020_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_055_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_031_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_031_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_055_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_055_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_057_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^decl_007_u.ydd uses 16.2 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_040_u.ydd uses 40.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_d_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_e_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_f_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_g_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_h_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_i_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_j_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_033_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_033_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_041_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_041_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_041_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^hair_120_u.ydd uses 24.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^hair_diff_098_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^hair_diff_119_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_167_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_168_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_171_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_181_u.ydd uses 17.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_181_u.ydd uses 24.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_182_u.ydd uses 17.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_e_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_180_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_180_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_180_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_180_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_182_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_182_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_182_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_194_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_217_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_222_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_222_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_224_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_224_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_224_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_239_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_239_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_239_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_250_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_250_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_250_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_250_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_044_r.ydd uses 24.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_049_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_056_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_097_u.ydd uses 18.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_e_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_055_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_076_a_whi.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_076_b_whi.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_079_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_079_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_080_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_080_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_006_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_043_u.ydd uses 32.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_047_u.ydd uses 33.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_043_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_044_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_049_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_050_a_uni.ytd uses 32.0 MiB of physical memory.
+[           resources] Started resource project (137 warnings)
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_d_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource project_2 (4 warnings)
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[   script:mapmanager] Changing map from fivem-map-hipster to fivem-map-skater
+[           resources] Stopping resource fivem-map-hipster
+[   script:mapmanager] Started map fivem-map-skater
+[           resources] Started resource fivem-map-skater
+[           resources] Started resource ozystudio-maisonroselle
+[           resources] Warning: Resource redm-map-one does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource redm-map-one.
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 598 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[script:pug-businessc] [pug-businesscreator] Restored 1 saved business framework job(s) from the database.
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[script:pure_clothing] [pure_clothing] Up to date (1.0.0)
+[  script:pure-target] [pure-target] Up to date (1.2.1)
+[script:pure_inventor] [pure_inventory] Up to date (1.2.3)
+[script:pure_appearan] [pure_appearance] Up to date (1.1.4)
+[ citizen-server-impl] server thread hitch warning: timer interval of 156 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 184 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 164 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 168 milliseconds
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] sync thread hitch warning: timer interval of 205 milliseconds
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: GDCH92GW ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[         script:chat] ShyBeetle9040: bank
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [2588] FXServer Starting - 12/8/2026, 1:42:51 PM       
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-resources-core] Could not find dependency qbx_medical for resource qbx_ambulancejob.
+[ citizen-server-impl] Couldn't start resource qbx_ambulancejob.
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for pug-businesscreator
+[           resources] Started resource pug-businesscreator
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+║             TXADMIN║ Restarting server: Resource "project" failed to start within the 1m30s time limit (P:2m44s|HB:--|HC:1s).
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"txAdmin\",\"message\":\"Server restarting (the server needs to be restarted, please reconnect).\"}"
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [54704] FXServer Starting - 12/8/2026, 1:45:41 PM      
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-resources-core] Could not find dependency qbx_medical for resource qbx_ambulancejob.
+[ citizen-server-impl] Couldn't start resource qbx_ambulancejob.
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for pug-businesscreator
+[           resources] Started resource pug-businesscreator
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_086_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_d_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_e_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_f_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_g_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_h_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_i_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_j_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_k_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_l_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_m_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_n_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_o_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_p_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_q_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^accs_diff_012_r_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^hair_diff_027_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^hand_007_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^hand_080_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_097_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_097_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_097_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_101_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_101_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_101_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_104_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_104_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_104_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_111_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_111_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_111_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_114_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_115_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_115_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_115_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_118_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_118_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_118_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_120_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_120_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_120_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_121_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_121_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^jbib_diff_121_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^task_019_u.ydd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_f_freemode_01_mp_f_project^teef_020_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_054_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_054_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_054_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^berd_diff_056_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^decl_007_u.ydd uses 16.2 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_040_u.ydd uses 40.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_d_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_e_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_f_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_g_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_h_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_i_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_032_j_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_033_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_033_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_041_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_041_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^feet_diff_041_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^hair_120_u.ydd uses 24.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^hair_diff_098_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^hair_diff_119_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_166_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_167_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_170_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_180_u.ydd uses 17.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_180_u.ydd uses 24.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_181_u.ydd uses 17.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_177_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_177_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_177_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_177_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_177_e_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_178_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_179_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_181_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_181_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_181_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_193_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_216_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_221_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_221_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_223_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_223_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_223_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_238_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_238_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_238_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_249_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_249_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_249_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^jbib_diff_249_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_044_r.ydd uses 24.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_049_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_056_u.ydd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_097_u.ydd uses 18.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_049_e_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_055_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_076_a_whi.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_076_b_whi.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_079_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_079_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_080_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^lowr_diff_080_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_c_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_005_d_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^task_diff_006_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_043_u.ydd uses 32.0 MiB of virtual memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_047_u.ydd uses 33.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_043_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_044_b_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_049_a_uni.ytd uses 32.0 MiB of physical memory.
+[resources:project:st] Asset project/mp_m_freemode_01_mp_m_project^teef_diff_050_a_uni.ytd uses 32.0 MiB of physical memory.
+[           resources] Started resource project (135 warnings)
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_a_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_b_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_c_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:project_2:] Asset project_2/mp_f_freemode_01_mp_f_project_2^jbib_diff_026_d_uni.ytd uses 64.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource project_2 (4 warnings)
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[   script:mapmanager] Changing map from fivem-map-hipster to fivem-map-skater
+[           resources] Stopping resource fivem-map-hipster
+[   script:mapmanager] Started map fivem-map-skater
+[           resources] Started resource fivem-map-skater
+[           resources] Started resource ozystudio-maisonroselle
+[           resources] Warning: Resource redm-map-one does not support the current game (gta5).
+[ citizen-server-impl] Couldn't start resource redm-map-one.
+[ citizen-server-impl] Couldn't find resource nass_pedscaler.
+[    c-scripting-core] Creating script environments for npwd_qbx_garages
+[script:npwd_qbx_gara] SCRIPT ERROR: @npwd_qbx_garages/server/server.lua:2: qbx_garages is not started
+[           resources] Started resource npwd_qbx_garages
+[    c-scripting-core] Creating script environments for npwd_qbx_mail
+[           resources] Started resource npwd_qbx_mail
+[    c-scripting-core] Creating script environments for qbx_npwd
+[           resources] Started resource qbx_npwd
+[    c-scripting-core] Creating script environments for npwd
+[           resources] Started resource npwd
+[ citizen-server-impl] server thread hitch warning: timer interval of 543 milliseconds
+[      script:oxmysql] [10.11.19-MariaDB] Database server connection established!
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison
+[    script:xt-prison] [xt-prison] [INFO] Initializing Table: xt_prison_items
+[     script:qbx_core] [qbx_core] [INFO] Removed invalid groups from player_groups table
+[script:pug-businessc] [pug-businesscreator] Restored 1 saved business framework job(s) from the database.
+[       script:ox_lib] An update is available for ox_lib (current version: 3.42.2)
+[       script:ox_lib] https://github.com/overextended/ox/releases/tag/v3.43.1
+[     script:qbx_core] 
+[     script:qbx_core] Welcome to Qbox!
+[     script:qbx_core] To learn more, please check out the documentation at https://docs.qbox.re/.
+[     script:qbx_core] To turn this message off, set the qbx:acknowledge convar to true in your server.cfg file.
+[     script:qbx_core] 
+[script:scully_emotem] [scully_emotemenu] You are currently running the latest version.
+[script:pure_inventor] [pure_inventory] Up to date (1.2.3)
+[script:pure_appearan] [pure_appearance] Up to date (1.1.4)
+[  script:pure-target] [pure-target] Up to date (1.2.1)
+[script:pure_clothing] [pure_clothing] Up to date (1.0.0)
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] sync thread hitch warning: timer interval of 113 milliseconds
+[     script:qbx_core] [qbx_core] [INFO] ShyBeetle9040 (Citizen ID: H51277QM ID: 1) has successfully loaded!
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+[ citizen-server-impl] Server list query returned an error: Cfx failed to reach the server at 162.203.112.241:30120 - check if the sv_listingIpOverride or sv_listingHostOverride in the server config is correct (https://docs.fivem.net/docs/server-manual/server-commands/#sv_listingipoverride-ip). The server might show as listed but players may not be able to connect.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [36896] FXServer Starting - 12/8/2026, 11:46:14 PM     
+║             TXADMIN║ ================================================================
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[           resources] Scanning resources.
+[           resources] Found 64 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[                 cmd] Argument count mismatch (passed 1, wanted 2)
+[                 cmd] No such command https://docs.fivem.net/natives/?_0xA0F2201F.
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[           resources] Started resource cfxlua-require
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qbx_core
+[           resources] Started resource qbx_core
+[    c-scripting-core] Creating script environments for pure_appearance
+[           resources] Started resource pure_appearance
+[ citizen-server-impl] Couldn't find resource dreamfall_royal_creator.
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for ox_doorlock
+[           resources] Started resource ox_doorlock
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'server'
+[ script:ox_inventory] 	@ox_inventory/server.lua:3: module 'modules.bridge.server' not found
+[ script:ox_inventory] 	an error occurred while loading module 'modules.bridge.server'
+[ script:ox_inventory] 	@ox_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_fuel
+[           resources] Started resource ox_fuel
+[    c-scripting-core] Creating script environments for qbx_adminmenu
+[           resources] Started resource qbx_adminmenu
+[    c-resources-core] Could not find dependency qbx_medical for resource qbx_ambulancejob.
+[ citizen-server-impl] Couldn't start resource qbx_ambulancejob.
+[    c-scripting-core] Creating script environments for qbx_chat_theme
+[           resources] Started resource qbx_chat_theme
+[    c-scripting-core] Creating script environments for qbx_hud
+[           resources] Started resource qbx_hud
+[    c-scripting-core] Creating script environments for qbx_properties
+[           resources] Started resource qbx_properties
+[    c-scripting-core] Creating script environments for qbx_radialmenu
+[           resources] Started resource qbx_radialmenu
+[    c-scripting-core] Creating script environments for qbx_smallresources
+[script:qbx_smallreso] [qbx_smallresources] [WARN] [qbx_entitiesblacklist] You have entity blacklist enabled, this means that any entity that is blacklisted in config.lua will not be able to spawn, you can change this in qbx_smallresource/qbx_entitiesblacklist/config.lua
+[           resources] Started resource qbx_smallresources
+[           resources] Started resource MugShotBase64
+[    c-scripting-core] Creating script environments for Renewed-Banking
+[           resources] Started resource Renewed-Banking
+[    c-scripting-core] Creating script environments for Renewed-Weathersync
+[           resources] Started resource Renewed-Weathersync
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for loadscreen
+[           resources] Started resource loadscreen
+[    c-scripting-core] Creating script environments for mana_audio
+[           resources] Started resource mana_audio
+[           resources] Started resource mhacking
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for screencapture
+[           resources] Started resource screencapture
+[    c-scripting-core] Creating script environments for scully_emotemenu
+[           resources] Started resource scully_emotemenu
+[    c-scripting-core] Creating script environments for ultra-voltlab
+[           resources] Started resource ultra-voltlab
+[    c-scripting-core] Creating script environments for vehiclehandler
+[           resources] Started resource vehiclehandler
+[    c-scripting-core] Creating script environments for xt-prison
+[           resources] Started resource xt-prison
+[    c-scripting-core] Creating script environments for pug-businesscreator
+[           resources] Started resource pug-businesscreator
+[    c-scripting-core] Creating script environments for pure-target
+[           resources] Started resource pure-target
+[    c-scripting-core] Creating script environments for pure_clothing
+[           resources] Started resource pure_clothing
+[    c-scripting-core] Creating script environments for pure_inventory
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:swapItems' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:1857)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:giveItem' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2765)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:updateWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2882)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[       script:ox_lib] SCRIPT ERROR: resource 'pure_inventory' attempted to overwrite callback 'ox_inventory:removeAmmoFromWeapon' owned by resource 'ox_inventory'
+[       script:ox_lib] > ref (@ox_lib/resource/callbacks/shared.lua:41)
+[       script:ox_lib] > register (@ox_lib/imports/callback/server.lua:132)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/inventory/server.lua:2888)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/modules/bridge/server.lua:58)
+[       script:ox_lib] > require (@require:185)
+[       script:ox_lib] > [global chunk] (@pure_inventory/server.lua:3)
+[       script:ox_lib] > [global chunk] (@require:185)
+[       script:ox_lib] 
+[script:pure_inventor] SCRIPT ERROR: citizen:/scripting/lua/scheduler.lua:67: module 'server' not found
+[script:pure_inventor] 	an error occurred while loading module 'server'
+[script:pure_inventor] 	@pure_inventory/server.lua:3: module 'modules.bridge.server' not found
+[script:pure_inventor] 	an error occurred while loading module 'modules.bridge.server'
+[script:pure_inventor] 	@pure_inventory/modules/bridge/qbx/server.lua:2: qbx_vehicles v1.2.0 or higher is required
+[           resources] Started resource pure_inventory
+[    c-resources-core] Could not find dependency solid-bridge for resource solid-shellcreator.
+[ citizen-server-impl] Couldn't start resource solid-shellcreator.
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for mm_radio
+[           resources] Started resource mm_radio
+[           resources] Started resource pillbox
