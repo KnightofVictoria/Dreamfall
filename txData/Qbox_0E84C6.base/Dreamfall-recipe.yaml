@@ -1,0 +1,16 @@
+$engine: 3
+$onesync: on
+
+name: Dreamfall
+version: v1.0.0
+author: AutumnDaMoth
+description: Installs the Dreamfall Qbox server profile from the public GitHub repository.
+
+tasks:
+  # Download the existing Dreamfall txAdmin profile into the new deployment.
+  # The profile folder must contain server.cfg and resources/ at its root.
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: main
+    subpath: txData/Qbox_0E84C6.base
+    dest: ./
