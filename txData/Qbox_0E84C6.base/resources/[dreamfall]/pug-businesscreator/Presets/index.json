@@ -1,0 +1,23 @@
+[
+    {
+        "job": "ambulance",
+        "featureCount": 2,
+        "file": "Presets/ambulance.json",
+        "label": "Ambulance",
+        "exportedAt": 1780031953
+    },
+    {
+        "job": "masion",
+        "featureCount": 0,
+        "file": "Presets/masion.json",
+        "label": "Masion",
+        "exportedAt": 1796852614
+    },
+    {
+        "job": "mr",
+        "featureCount": 0,
+        "file": "Presets/mr.json",
+        "label": "Mr",
+        "exportedAt": 1796876939
+    }
+]

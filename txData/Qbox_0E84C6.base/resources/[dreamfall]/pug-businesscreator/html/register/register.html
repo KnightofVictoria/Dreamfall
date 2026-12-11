@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Register</title>
+  <link href="../shared/fa-fallback.css" rel="stylesheet">
+  <link href="register.css" rel="stylesheet">
+</head>
+<body>
+  <main id="registerApp" class="register-app" hidden>
+    <aside class="register-shell" role="dialog" aria-modal="true" aria-labelledby="registerTitle">
+      <header class="register-head">
+        <div>
+          <div class="register-kicker"><i class="fa-solid fa-cash-register"></i><span>Register Sale</span></div>
+          <h1 id="registerTitle">Cash Register</h1>
+          <p id="registerSubtitle">Business checkout.</p>
+        </div>
+        <button id="registerClose" class="icon-btn" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+
+      <div class="register-layout">
+        <div class="checkout-grid">
+          <div class="field">
+            <span><i class="fa-solid fa-credit-card"></i> Payment</span>
+            <div class="segmented" role="group" aria-label="Payment type">
+              <button class="segment active" data-currency="cash" type="button"><i class="fa-solid fa-money-bill"></i> Cash</button>
+              <button class="segment" data-currency="card" type="button"><i class="fa-solid fa-building-columns"></i> Card</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="items-panel">
+          <div class="panel-head">
+            <div>
+              <h2><i class="fa-solid fa-basket-shopping"></i><span>Items</span></h2>
+            </div>
+          </div>
+          <div id="businessItems" class="business-items"></div>
+        </section>
+
+        <section class="sale-panel">
+          <div class="sale-summary">
+            <h2><i class="fa-solid fa-receipt"></i><span>Sale</span></h2>
+            <div id="saleCount" class="count-pill">0</div>
+          </div>
+
+          <div id="cartItems" class="cart-items"></div>
+
+          <div class="discount-box">
+            <div class="discount-title"><i class="fa-solid fa-tags"></i><span>Discounts</span></div>
+            <div id="discountOptions" class="discount-options"></div>
+          </div>
+
+          <div class="totals-box">
+            <div><span>Items</span><strong id="itemsTotal">$0</strong></div>
+            <div><span>Discount</span><strong id="discountTotal">-$0</strong></div>
+            <label>
+              <span>Override</span>
+              <input id="manualTotal" type="text" inputmode="numeric" pattern="[0-9]*" placeholder="Auto">
+            </label>
+            <div class="final-total"><span>Final</span><strong id="finalTotal">$0</strong></div>
+          </div>
+
+          <button id="submitSale" class="submit-btn" type="button" disabled>
+            <i class="fa-solid fa-paper-plane"></i>
+            Send Sale
+          </button>
+          <div id="registerStatus" class="register-status"></div>
+        </section>
+      </div>
+    </aside>
+  </main>
+  <script src="../shared/de-translations.js"></script>
+  <script src="../shared/ui-translations.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

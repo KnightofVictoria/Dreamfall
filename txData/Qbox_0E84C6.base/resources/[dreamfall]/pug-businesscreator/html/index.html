@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pug Business Creator</title>
+  <style>
+    html,
+    body{
+      width:100%;
+      height:100%;
+      margin:0;
+      overflow:hidden;
+      background:transparent;
+    }
+    .nui-frame{
+      position:fixed;
+      inset:0;
+      width:100%;
+      height:100%;
+      border:0;
+      display:none;
+      background:transparent;
+    }
+    .nui-frame.active{
+      display:block;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // FiveM only loads one ui_page, so this file routes messages to the real UIs.
+    const resourceName = typeof GetParentResourceName === 'function'
+      ? GetParentResourceName()
+      : 'pug-businesscreator';
+
+    const routes = {
+      creator: { src: 'creator/creator.html', frame: null, ready: null },
+      tablet: { src: 'tablet/tablet.html', frame: null, ready: null },
+      orders: { src: 'orders/orders.html', frame: null, ready: null },
+      register: { src: 'register/register.html', frame: null, ready: null },
+      foodsort: { src: 'foodsort/foodsort.html', frame: null, ready: null },
+    };
+
+    function routeForMessage(data){
+      if (data && data.type === 'businessOrders') return 'orders';
+      if (data && data.type === 'businessRegister') return 'register';
+      if (data && data.type === 'foodSortAssembly') return 'foodsort';
+      return data && data.type === 'businessTablet' ? 'tablet' : 'creator';
+    }
+
+    function postNuiCallback(name, payload = {}){
+      fetch(`https://${resourceName}/${name}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=UTF-8' },
+        body: JSON.stringify(payload),
+      }).catch(() => {});
+    }
+
+    function setActive(routeName, data){
+      for (const [name, route] of Object.entries(routes)){
+        if (!route.frame) continue;
+        const shouldShow = name === routeName && !(data && data.action === 'close');
+        route.frame.classList.toggle('active', shouldShow);
+      }
+    }
+
+    function ensureFrame(routeName){
+      const route = routes[routeName] || routes.creator;
+      if (route.ready) return route.ready;
+
+      route.frame = document.createElement('iframe');
+      route.frame.className = 'nui-frame';
+      route.frame.setAttribute('title', routeName === 'tablet' ? 'Business Tablet' : 'Business Creator');
+      route.frame.setAttribute('allowtransparency', 'true');
+      route.frame.src = route.src;
+      document.body.appendChild(route.frame);
+
+      route.ready = new Promise((resolve) => {
+        let resolved = false;
+        const done = () => {
+          if (resolved) return;
+          resolved = true;
+          resolve(route.frame);
+        };
+        route.frame.addEventListener('load', done, { once: true });
+        setTimeout(done, 1500);
+      });
+      return route.ready;
+    }
+
+    window.addEventListener('message', (event) => {
+      const data = event.data || {};
+      const routeName = routeForMessage(data);
+      ensureFrame(routeName).then((frame) => {
+        setActive(routeName, data);
+        if (frame && frame.contentWindow){
+          frame.contentWindow.postMessage(data, '*');
+          if (data.action !== 'close'){
+            requestAnimationFrame(() => frame.contentWindow.focus());
+          }
+        }
+      });
+    });
+
+    window.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+
+      if (routes.tablet.frame && routes.tablet.frame.classList.contains('active')){
+        postNuiCallback('BusinessTabletClose');
+        return;
+      }
+
+      if (routes.orders.frame && routes.orders.frame.classList.contains('active')){
+        postNuiCallback('BusinessOrdersClose');
+        return;
+      }
+
+      if (routes.register.frame && routes.register.frame.classList.contains('active')){
+        postNuiCallback('BusinessRegisterClose');
+        return;
+      }
+
+      if (routes.foodsort.frame && routes.foodsort.frame.classList.contains('active')){
+        postNuiCallback('FoodSortAssemblyResult', { success: false, reason: 'cancel' });
+        return;
+      }
+
+      if (routes.creator.frame && routes.creator.frame.classList.contains('active')){
+        postNuiCallback('CloseBusinessUi');
+      }
+    }, true);
+  </script>
+</body>
+</html>

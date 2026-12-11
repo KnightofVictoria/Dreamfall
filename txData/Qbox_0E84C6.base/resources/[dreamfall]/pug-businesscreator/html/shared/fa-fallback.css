@@ -1,0 +1,146 @@
+/* Local icon fallback for FiveM NUI when CDN FontAwesome is unavailable. */
+.fa-solid,
+.fas,
+.fa{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:1.1em;
+  min-width:1.1em;
+  height:1.1em;
+  line-height:1;
+  font-family:Arial, Helvetica, sans-serif;
+  font-style:normal;
+  font-weight:900;
+  text-rendering:auto;
+}
+
+.fa-solid::before,
+.fas::before,
+.fa::before{
+  content:var(--pug-fa, "\25A0");
+}
+
+.fa-arrow-down{ --pug-fa:"\2193"; }
+.fa-arrow-left{ --pug-fa:"\2190"; }
+.fa-arrow-right{ --pug-fa:"\2192"; }
+.fa-arrow-trend-down{ --pug-fa:"\2198"; }
+.fa-arrow-trend-up{ --pug-fa:"\2197"; }
+.fa-arrow-up{ --pug-fa:"\2191"; }
+.fa-ban{ --pug-fa:"\00D7"; }
+.fa-bell{ --pug-fa:"!"; }
+.fa-bolt{ --pug-fa:"\26A1"; }
+.fa-box,
+.fa-box-open,
+.fa-boxes,
+.fa-boxes-stacked{ --pug-fa:"\25A3"; }
+.fa-briefcase{ --pug-fa:"\25A4"; }
+.fa-building,
+.fa-building-columns{ --pug-fa:"\25A6"; }
+.fa-bullseye{ --pug-fa:"\25CE"; }
+.fa-bowl-food{ --pug-fa:"\25D4"; }
+.fa-bread-slice{ --pug-fa:"\25AD"; }
+.fa-burger{ --pug-fa:"\224B"; }
+.fa-calendar-week{ --pug-fa:"\25A6"; }
+.fa-car,
+.fa-car-side{ --pug-fa:"\25B1"; }
+.fa-cart-shopping,
+.fa-basket-shopping{ --pug-fa:"\25A3"; }
+.fa-cash-register{ --pug-fa:"$"; }
+.fa-chair{ --pug-fa:"\25A5"; }
+.fa-chart-column,
+.fa-chart-line{ --pug-fa:"\25F7"; }
+.fa-check{ --pug-fa:"\2713"; }
+.fa-chevron-down{ --pug-fa:"\2304"; }
+.fa-circle{ --pug-fa:"\25CF"; }
+.fa-circle-info{ --pug-fa:"i"; }
+.fa-circle-minus{ --pug-fa:"-"; }
+.fa-circle-question{ --pug-fa:"?"; }
+.fa-clipboard,
+.fa-clipboard-question{ --pug-fa:"\25A4"; }
+.fa-clock,
+.fa-clock-rotate-left,
+.fa-stopwatch{ --pug-fa:"\25F4"; }
+.fa-comment-dots{ --pug-fa:"\2026"; }
+.fa-compass{ --pug-fa:"\25C7"; }
+.fa-crop-simple{ --pug-fa:"\2317"; }
+.fa-crown{ --pug-fa:"\25B2"; }
+.fa-cubes{ --pug-fa:"\25A6"; }
+.fa-dollar-sign{ --pug-fa:"$"; }
+.fa-door-open{ --pug-fa:"\25AB"; }
+.fa-elevator,
+.fa-up-down{ --pug-fa:"\2195"; }
+.fa-file-alt{ --pug-fa:"\25A4"; }
+.fa-fish{ --pug-fa:"\25C1"; }
+.fa-filter-circle-xmark{ --pug-fa:"\2298"; }
+.fa-floppy-disk{ --pug-fa:"\25A3"; }
+.fa-gauge-high{ --pug-fa:"\25D2"; }
+.fa-droplet{ --pug-fa:"\25C6"; }
+.fa-glass-water,
+.fa-glass-whiskey{ --pug-fa:"\25BD"; }
+.fa-hotdog{ --pug-fa:"HD"; }
+.fa-heart-pulse{ --pug-fa:"\2665"; }
+.fa-hourglass-half{ --pug-fa:"\29D6"; }
+.fa-house{ --pug-fa:"\2302"; }
+.fa-icons{ --pug-fa:"\25C8"; }
+.fa-id-card-clip{ --pug-fa:"\25A4"; }
+.fa-image{ --pug-fa:"\25A7"; }
+.fa-key,
+.fa-lock{ --pug-fa:"\25CF"; }
+.fa-layer-group,
+.fa-list-check{ --pug-fa:"\2713"; }
+.fa-location-crosshairs,
+.fa-location-dot,
+.fa-map-location-dot,
+.fa-map-marker-alt{ --pug-fa:"\25CE"; }
+.fa-magnifying-glass{ --pug-fa:"\2315"; }
+.fa-minus{ --pug-fa:"-"; }
+.fa-money-bill-trend-up,
+.fa-money-check-dollar,
+.fa-wallet{ --pug-fa:"$"; }
+.fa-mug-hot{ --pug-fa:"\25D6"; }
+.fa-palette{ --pug-fa:"\25D2"; }
+.fa-paper-plane{ --pug-fa:"\2197"; }
+.fa-pen,
+.fa-pen-to-square{ --pug-fa:"\270E"; }
+.fa-person-running,
+.fa-running{ --pug-fa:"\203A"; }
+.fa-person-walking,
+.fa-person-walking-arrow-right{ --pug-fa:"\2192"; }
+.fa-pizza-slice{ --pug-fa:"\25F7"; }
+.fa-plus{ --pug-fa:"+"; }
+.fa-print{ --pug-fa:"\25A4"; }
+.fa-ranking-star,
+.fa-star{ --pug-fa:"\2605"; }
+.fa-receipt{ --pug-fa:"\25A4"; }
+.fa-rectangle-ad{ --pug-fa:"AD"; font-size:.72em; }
+.fa-rotate,
+.fa-rotate-left{ --pug-fa:"\21BB"; }
+.fa-ruler{ --pug-fa:"\2014"; }
+.fa-school-circle-check{ --pug-fa:"\2713"; }
+.fa-screwdriver-wrench,
+.fa-sliders,
+.fa-toolbox{ --pug-fa:"\2699"; }
+.fa-shield-halved{ --pug-fa:"\25C8"; }
+.fa-shirt,
+.fa-tshirt{ --pug-fa:"\25A5"; }
+.fa-shop{ --pug-fa:"\25A6"; }
+.fa-signature{ --pug-fa:"S"; }
+.fa-tablet-screen-button{ --pug-fa:"\25A3"; }
+.fa-tag,
+.fa-tags{ --pug-fa:"#"; }
+.fa-thumbtack{ --pug-fa:"\25CF"; }
+.fa-toggle-on{ --pug-fa:"\25C9"; }
+.fa-trash{ --pug-fa:"\00D7"; }
+.fa-triangle-exclamation{ --pug-fa:"!"; }
+.fa-user,
+.fa-user-group,
+.fa-user-plus,
+.fa-users,
+.fa-users-gear,
+.fa-user-slash,
+.fa-user-tie{ --pug-fa:"\25C9"; }
+.fa-utensils{ --pug-fa:"\2261"; }
+.fa-vector-square{ --pug-fa:"\25A1"; }
+.fa-warehouse{ --pug-fa:"\25A6"; }
+.fa-xmark{ --pug-fa:"\00D7"; }

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Orders</title>
+  <link href="../shared/fa-fallback.css" rel="stylesheet">
+  <link href="orders.css" rel="stylesheet">
+</head>
+<body>
+  <main id="ordersApp" class="orders-app" hidden>
+    <section class="orders-shell" role="dialog" aria-modal="true" aria-labelledby="ordersTitle">
+      <header class="orders-head">
+        <div>
+          <div class="orders-kicker"><i class="fa-solid fa-building-columns"></i><span id="ordersKickerText">Business Account Checkout</span></div>
+          <h1 id="ordersTitle">Orders</h1>
+          <p id="ordersSubtitle">Business account checkout.</p>
+        </div>
+        <button id="ordersClose" class="icon-btn" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+
+      <div class="orders-layout">
+        <section class="cart-panel" id="cartDropZone">
+          <div class="panel-head">
+            <div>
+              <h2><i class="fa-solid fa-box-open"></i><span>Cart</span></h2>
+              <p id="cartHint">Selected order items.</p>
+            </div>
+            <div id="cartCount" class="count-pill">0</div>
+          </div>
+          <div id="cartItems" class="cart-items"></div>
+          <div id="orderNoteWrap" class="order-note-wrap" hidden>
+            <label for="orderNote">Order Notes</label>
+            <textarea id="orderNote" rows="3" maxlength="500" placeholder="Name, phone, pickup details, or RP notes"></textarea>
+          </div>
+          <div class="cart-footer">
+            <div>
+              <span><i class="fa-solid fa-wallet"></i> Total</span>
+              <strong id="cartTotal">$0</strong>
+            </div>
+            <button id="checkoutBtn" class="checkout-btn" type="button" disabled>
+              <i class="fa-solid fa-check"></i>
+              Checkout
+            </button>
+          </div>
+          <div id="ordersStatus" class="orders-status"></div>
+        </section>
+
+        <section class="items-panel">
+          <div class="panel-head">
+            <div>
+              <h2><i class="fa-solid fa-tags"></i><span>Items</span></h2>
+              <p>Available order items.</p>
+            </div>
+          </div>
+          <div id="orderItems" class="order-items"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="../shared/de-translations.js"></script>
+  <script src="../shared/ui-translations.js"></script>
+  <script src="orders.js"></script>
+</body>
+</html>

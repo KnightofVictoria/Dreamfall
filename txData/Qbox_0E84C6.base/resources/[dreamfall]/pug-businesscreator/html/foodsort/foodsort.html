@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Sort</title>
+  <link href="../shared/fa-fallback.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="foodsort.css" rel="stylesheet">
+</head>
+<body>
+  <div id="foodSortRoot" class="food-sort" hidden>
+    <section class="food-sort-panel" aria-label="Food sort minigame">
+      <main id="foodSortStage" class="food-sort-stage">
+        <div class="food-sort-drop-line"></div>
+        <div id="foodSortFalling" class="food-sort-falling"></div>
+      </main>
+
+      <div id="foodSortSubtitle" class="food-sort-subtitle">Sort the falling food icons before they reach the counter.</div>
+
+      <footer id="foodSortBins" class="food-sort-bins"></footer>
+
+      <div class="food-sort-stats">
+        <div class="food-sort-stat">
+          <span>Sorted</span>
+          <strong id="foodSortScore">0/12</strong>
+        </div>
+        <div class="food-sort-meter" aria-hidden="true">
+          <div id="foodSortBar"></div>
+        </div>
+        <div class="food-sort-stat compact">
+          <span>Misses</span>
+          <strong id="foodSortLives">0/1</strong>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="foodsort.js"></script>
+</body>
+</html>

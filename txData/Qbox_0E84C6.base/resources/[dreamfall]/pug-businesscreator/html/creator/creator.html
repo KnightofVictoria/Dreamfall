@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Creator (v3 UI)</title>
+
+  <link href="../shared/fa-fallback.css" rel="stylesheet">
+  <link href="creator.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="overlay" id="overlay">
+    <div class="tablet" role="dialog" aria-modal="true" aria-label="Business Creator">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo"><i class="fa-solid fa-building"></i></div>
+          <div class="brand-title">
+            <div class="t1">Business Creator</div>
+            <div class="t2" id="resourceVersionLabel">UI refresh</div>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <div class="nav-group">
+            <div class="nav-heading">Overview</div>
+            <button class="nav-item active" data-view="primaryContainer" id="nav-dashboard"><i class="fa-solid fa-chart-line"></i> Dashboard</button>
+            <button class="nav-item" data-view="statsContainer" id="nav-analytics"><i class="fa-solid fa-chart-column"></i> Analytics</button>
+          </div>
+
+          <div class="nav-group">
+            <div class="nav-heading">Management</div>
+            <button class="nav-item" data-view="editBusinessContainer" id="nav-features"><i class="fa-solid fa-sliders"></i> Features</button>
+            <button class="nav-item" data-view="businessProfileContainer" id="nav-business-info"><i class="fa-solid fa-id-card-clip"></i> Job Management</button>
+          </div>
+
+          <div class="nav-group">
+            <div class="nav-heading">Tools</div>
+            <button class="nav-item" data-view="logsContainer" id="nav-logs"><i class="fa-solid fa-clipboard-list"></i> Logs</button>
+            <button class="nav-item" data-view="settingsContainer" id="nav-settings"><i class="fa-solid fa-sliders"></i> UI Settings</button>
+          </div>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="user-card">
+            <div class="avatar"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="user-meta">
+              <div class="user-name" id="uiSelectedBusiness">No business selected</div>
+              <div class="user-sub" id="uiBusinessCount">0 businesses loaded</div>
+            </div>
+          </div>
+
+          <!-- Legacy close button id (used by JS) -->
+          <button id="closeButton" class="nav-close"><i class="fa-solid fa-xmark"></i> Close</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="crumbs">
+            <i class="fa-solid fa-house"></i>
+            <span id="breadcrumbPrimary">Dashboard</span>
+            <span class="sep">/</span>
+            <span class="muted" id="breadcrumbSecondary">Business Creator</span>
+          </div>
+          <div class="topbar-actions">
+            <div class="topbar-slider">
+              <span>Opacity <strong id="uiOpacityValue">100%</strong></span>
+              <input id="topbarOpacity" type="range" min="45" max="100" step="1" value="100">
+            </div>
+</div>
+        </header>
+
+        <div class="content">
+          <!-- PRIMARY -->
+          <section id="primaryContainer" class="view active">
+            <div class="page-head">
+              <div>
+                <h1>Business Dashboard</h1>
+                <div class="muted">Select a business, then manage feature placement and analytics.</div>
+              </div>
+            </div>
+
+            <div class="grid two">
+              <div class="card">
+                <h3>Selected Business</h3>
+
+                <div class="field">
+                  <label for="businessSelect">Business</label>
+                  <div class="inline-select">
+                    <select id="businessSelect"></select>
+                  </div>
+                </div>
+
+                <div class="actions">
+                  <button id="createBusinessButton" class="btn primary"><i class="fa-solid fa-plus"></i> Add Business</button>
+                  <button id="importBusinessPresetButton" class="btn"><i class="fa-solid fa-file-import"></i> Import Business</button>
+                  <button id="exportBusinessPresetButton" class="btn"><i class="fa-solid fa-file-export"></i> Export Business</button>
+                  <button id="toggleEditModeButton" class="btn"><i class="fa-solid fa-screwdriver-wrench"></i> Edit Features</button>
+                  <button id="stats" class="btn"><i class="fa-solid fa-chart-line"></i> Statistics</button>
+                  <button id="deleteBusinessButtom" class="btn danger"><i class="fa-solid fa-trash"></i> Delete</button>
+                </div>
+
+                <form id="createBusinessForm" style="display:none;">
+                  <div class="divider"></div>
+
+                  <div class="field">
+                    <label for="businessName">New business name</label>
+                    <input type="text" id="businessName" name="businessName" placeholder="e.g. burgershot" autocomplete="off">
+                    <p class="hint">Creates a job and syncs it into the tablet.</p>
+                  </div>
+
+                  <div class="actions">
+                    <button type="submit" class="btn primary"><i class="fa-solid fa-check"></i> Create</button>
+                    <button id="backToSelectionButton2" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                  </div>
+                </form>
+
+                <!-- kept for compatibility with older JS (not displayed) -->
+                <h2 id="selectHeading">SELECT A BUSINESS TO EDIT</h2>
+                <h2 id="createHeading">Add A New Business</h2>
+              </div>
+
+              <div class="card">
+                <h3>Overview</h3>
+
+                <div class="stats-row">
+                  <div class="stat-card">
+                    <div class="stat-title">Businesses</div>
+                    <div class="stat-value" id="statBusinessCount">0</div>
+                    <div class="stat-sub" id="statBusinessSub">loaded</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-title">Configured Features</div>
+                    <div class="stat-value" id="statFeatureCount">0</div>
+                    <div class="stat-sub">for selected</div>
+                  </div>
+</div>
+
+                <div class="divider"></div>
+
+                <h3>Feature Summary</h3>
+                <div class="muted">Counts are derived from the stored JSON for the selected business.</div>
+                <div class="chip-grid" id="featureSummaryChips"></div>
+              </div>
+            </div>
+            <div class="dashboard-analytics stats-dashboard" id="dashboardAnalytics">
+              <div class="stats-summary-grid">
+                <div class="stats-summary-tile" style="--tile-color:#58c7ff;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-building"></i> Businesses</div>
+                  <div class="stats-summary-value" id="dashboardStatsBusinesses">0</div>
+                  <div class="stats-summary-sub" id="dashboardStatsLoaded">loaded</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#4ade80;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-money-bill-trend-up"></i> Total Balance</div>
+                  <div class="stats-summary-value" id="dashboardStatsBalance">$0</div>
+                  <div class="stats-summary-sub" id="dashboardStatsAverageBalance">Average $0</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#facc15;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-user-group"></i> Employees</div>
+                  <div class="stats-summary-value" id="dashboardStatsEmployees">0</div>
+                  <div class="stats-summary-sub" id="dashboardStatsAverageEmployees">Average 0</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#f472b6;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-crown"></i> Top Account</div>
+                  <div class="stats-summary-value" id="dashboardStatsTopValue">$0</div>
+                  <div class="stats-summary-sub" id="dashboardStatsTopBusiness">No business</div>
+                </div>
+              </div>
+
+              <div class="stats-layout">
+                <div class="stats-panel stats-chart-panel">
+                  <div class="stats-panel-head">
+                    <div>
+                      <h3>Employee Overview</h3>
+                      <div class="stats-panel-sub">Highest staffed businesses from current job stats.</div>
+                    </div>
+                    <div class="stats-result-pill" id="dashboardStatsResultCount">0 charted</div>
+                  </div>
+                  <div class="stats-chart-wrap">
+                    <canvas id="dashboardStatsChart"></canvas>
+                  </div>
+                </div>
+
+                <div class="stats-panel stats-table-panel">
+                  <div class="stats-panel-head">
+                    <div>
+                      <h3>Account Ranking</h3>
+                      <div class="stats-panel-sub">Business funds with employee context.</div>
+                    </div>
+                  </div>
+                  <div class="stats-list" id="dashboardStatsList"></div>
+                </div>
+              </div>
+            </div>
+
+          </section>
+
+          <!-- FEATURES -->
+          <section id="editBusinessContainer" class="view">
+            <div class="page-head">
+              <div>
+                <h1 id="editBusinessTitle">Edit Business Features</h1>
+                <div class="muted">Click a feature to start placement. This UI will close automatically.</div>
+              </div>
+              <div class="page-actions">
+                <div class="feature-business-picker">
+                  <select id="featureBusinessSelect" aria-label="Business"></select>
+                </div>
+                <div class="search">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <input id="featureSearch" type="text" placeholder="Search features..." autocomplete="off">
+                </div>
+                <button id="backToSelectionButton" class="btn ghost"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+
+            <div class="feature-grid" id="featureGrid">
+              <button id="registers" class="feature-btn"><i class="fas fa-cash-register"></i><span>Registers</span></button>
+              <button id="cookstations" class="feature-btn"><i class="fas fa-utensils"></i><span>Craft Stations</span></button>
+              <button id="trays" class="feature-btn"><i class="fas fa-box"></i><span>Trays</span></button>
+              <button id="storage" class="feature-btn"><i class="fas fa-warehouse"></i><span>Storage</span></button>
+              <button id="supplies" class="feature-btn"><i class="fas fa-boxes"></i><span>Supplies</span></button>
+              <button id="seats" class="feature-btn"><i class="fas fa-chair"></i><span>Seats</span></button>
+              <button id="trashcans" class="feature-btn"><i class="fas fa-trash"></i><span>Trash Cans</span></button>
+              <button id="blip" class="feature-btn"><i class="fas fa-map-marker-alt"></i><span>Blip Icon</span></button>
+              <button id="duty" class="feature-btn"><i class="fas fa-toggle-on"></i><span>Duty Toggle</span></button>
+              <button id="bossmenu" class="feature-btn"><i class="fas fa-user-tie"></i><span>Boss Menu</span></button>
+              <button id="locker" class="feature-btn"><i class="fas fa-lock"></i><span>Locker</span></button>
+              <button id="animations" class="feature-btn"><i class="fas fa-running"></i><span>Animations</span></button>
+              <button id="props" class="feature-btn"><i class="fas fa-cubes"></i><span>Props</span></button>
+              <button id="peds" class="feature-btn"><i class="fas fa-user"></i><span>Peds</span></button>
+              <button id="zone" class="feature-btn"><i class="fas fa-vector-square"></i><span>Zone</span></button>
+              <button id="garage" class="feature-btn"><i class="fas fa-car"></i><span>Garage</span></button>
+              <button id="items" class="feature-btn"><i class="fas fa-toolbox"></i><span>Item Creator</span></button>
+              <button id="clothing" class="feature-btn"><i class="fas fa-tshirt"></i><span>Clothing</span></button>
+              <button id="stocking" class="feature-btn"><i class="fas fa-box-open"></i><span>Stocking System</span></button>
+              <button id="elevator" class="feature-btn"><i class="fas fa-elevator"></i><span>Elevator</span></button>
+              <button id="application" class="feature-btn"><i class="fas fa-file-alt"></i><span>Application</span></button>
+              <button id="buybusiness" class="feature-btn"><i class="fas fa-dollar-sign"></i><span>Buy Business</span></button>
+              <button id="menuimage" class="feature-btn"><i class="fas fa-image"></i><span>Menu Image</span></button>
+              <button id="orders" class="feature-btn"><i class="fa-solid fa-cart-shopping"></i><span>Supply Orders</span></button>
+              <button id="npcorders" class="feature-btn"><i class="fa-solid fa-person-walking-luggage"></i><span>NPC Orders</span></button>
+              <button id="customerorders" class="feature-btn"><i class="fa-solid fa-receipt"></i><span>Customer Orders</span></button>
+              <button id="advertiseboard" class="feature-btn"><i class="fa-solid fa-rectangle-ad"></i><span>Advertise Board</span></button>
+            </div>
+
+            <!-- kept for compatibility (not used) -->
+            <button id="EditFeature" style="display:none;"></button>
+            <button id="CreateNewFeature" style="display:none;"></button>
+          </section>
+
+          <!-- Job Management -->
+          <section id="businessProfileContainer" class="view">
+            <div class="page-head">
+              <div>
+                <h1 id="businessProfileTitle">Job Management</h1>
+                <div class="muted" id="businessProfileSub">Members, ownership, account balance, and setup health for the selected business.</div>
+              </div>
+              <div class="page-actions profile-actions">
+                <div class="profile-business-picker">
+                  <select id="profileBusinessSelect" aria-label="Business"></select>
+                </div>
+                <button id="refreshBusinessProfile" class="btn"><i class="fa-solid fa-rotate"></i> Refresh</button>
+                <button id="backToFeaturesFromProfile" class="btn ghost"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+
+            <div class="business-profile-dashboard">
+              <div class="profile-loading-overlay" id="profileLoadingOverlay" aria-hidden="true">
+                <div class="profile-loading-copy">
+                  <div class="profile-loading-spinner"></div>
+                  <strong>Loading job management</strong>
+                  <span id="profileLoadingText">Pulling roster and account data...</span>
+                </div>
+              </div>
+
+              <div class="stats-summary-grid profile-summary-grid">
+                <div class="stats-summary-tile" style="--tile-color:#58c7ff;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-users"></i> Members</div>
+                  <div class="stats-summary-value" id="profileTotalMembers">0</div>
+                  <div class="stats-summary-sub" id="profileMembersSub">0 online</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#4ade80;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-money-bill-trend-up"></i> Account</div>
+                  <div class="stats-summary-value" id="profileBalance">$0</div>
+                  <div class="stats-summary-sub">Society balance</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#facc15;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-crown"></i> Bosses</div>
+                  <div class="stats-summary-value" id="profileBossCount">0</div>
+                  <div class="stats-summary-sub" id="profileOwnerSource">No owner found</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#b878ff;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-layer-group"></i> Grades</div>
+                  <div class="stats-summary-value" id="profileGradeCount">0</div>
+                  <div class="stats-summary-sub">Ranks</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#2dd4bf;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-location-dot"></i> Placements</div>
+                  <div class="stats-summary-value" id="profilePlacementCount">0</div>
+                  <div class="stats-summary-sub">Configured locations</div>
+                </div>
+              </div>
+
+              <div class="business-profile-layout">
+                <div class="stats-panel profile-owner-panel">
+                  <div class="stats-panel-head">
+                    <div>
+                      <h3>Owner / Boss</h3>
+                      <div class="stats-panel-sub">Detected from boss grade or highest rank.</div>
+                    </div>
+                  </div>
+                  <div class="profile-owner-main">
+                    <div class="profile-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div>
+                      <div class="profile-owner-name" id="profileOwnerName">No owner found</div>
+                      <div class="profile-owner-sub" id="profileOwnerSub">No members assigned to this business.</div>
+                    </div>
+                  </div>
+                  <div class="profile-detail-grid">
+                    <div class="profile-detail">
+                      <div class="profile-detail-label">Identifier</div>
+                      <div class="profile-detail-value" id="profileOwnerId">None</div>
+                    </div>
+                    <div class="profile-detail">
+                      <div class="profile-detail-label">Status</div>
+                      <div class="profile-detail-value" id="profileOwnerStatus">Offline</div>
+                    </div>
+                    <div class="profile-detail">
+                      <div class="profile-detail-label">Grade</div>
+                      <div class="profile-detail-value" id="profileOwnerGrade">None</div>
+                    </div>
+                    <div class="profile-detail">
+                      <div class="profile-detail-label">Source</div>
+                      <div class="profile-detail-value" id="profileOwnerOnlineId">N/A</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="stats-panel profile-grade-panel">
+                  <div class="stats-panel-head">
+                    <div>
+                      <h3>Grade Breakdown</h3>
+                      <div class="stats-panel-sub">Members grouped by grade.</div>
+                    </div>
+                    <div class="profile-panel-actions">
+                      <button id="profileAddRank" class="profile-mini-btn" type="button"><i class="fa-solid fa-plus"></i> Add Rank</button>
+                    </div>
+                  </div>
+                  <div class="profile-grade-list" id="profileGradeList"></div>
+                </div>
+              </div>
+
+              <div class="stats-panel profile-members-panel">
+                <div class="stats-panel-head">
+                  <div>
+                    <h3>Member Roster</h3>
+                    <div class="stats-panel-sub">Names, identifiers, grades, and online state.</div>
+                  </div>
+                  <div class="profile-panel-actions">
+                    <button id="profileOpenHireModal" class="profile-mini-btn" type="button"><i class="fa-solid fa-user-plus"></i> Set Job</button>
+                    <div class="stats-result-pill" id="profileMemberCountPill">0 members</div>
+                  </div>
+                </div>
+                <div class="profile-member-toolbar">
+                  <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input id="profileMemberSearch" type="text" placeholder="Search members..." autocomplete="off">
+                  </div>
+                  <select id="profileMemberStatusFilter">
+                    <option value="all" selected>All members</option>
+                    <option value="online">Online only</option>
+                    <option value="offline">Offline only</option>
+                    <option value="boss">Boss grade</option>
+                  </select>
+                </div>
+                <div class="profile-member-list" id="profileMemberList"></div>
+              </div>
+            </div>
+          </section>
+
+          <div id="profileMemberModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card profile-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2 id="profileMemberModalTitle">Manage Member</h2>
+                  <p class="muted" id="profileMemberModalSub">Change this member's rank or remove them from the business.</p>
+                </div>
+                <button id="closeProfileMemberModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="profile-detail-grid">
+                <div class="profile-detail">
+                  <div class="profile-detail-label">Identifier</div>
+                  <div class="profile-detail-value" id="profileMemberModalId">None</div>
+                </div>
+                <div class="profile-detail">
+                  <div class="profile-detail-label">Current Rank</div>
+                  <div class="profile-detail-value" id="profileMemberModalRank">None</div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="profileMemberGradeSelect">New rank</label>
+                <select id="profileMemberGradeSelect"></select>
+              </div>
+
+              <div class="actions">
+                <button id="saveProfileMemberRank" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Save Rank</button>
+                <button id="fireProfileMember" class="btn danger" type="button"><i class="fa-solid fa-user-slash"></i> Fire</button>
+                <button id="cancelProfileMemberModal" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="profileHireModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card profile-modal-card profile-hire-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2 id="profileHireModalTitle">Set Job</h2>
+                  <p class="muted" id="profileHireModalSub">Select an online player and assign their rank for this business.</p>
+                </div>
+                <button id="closeProfileHireModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="field">
+                <label for="profileHirePlayerSelect">Player</label>
+                <select id="profileHirePlayerSelect">
+                  <option value="">Loading players...</option>
+                </select>
+                <div class="profile-modal-note" id="profileHirePlayerMeta">Loading online players.</div>
+              </div>
+
+              <div class="field">
+                <label for="profileHireGradeSelect">Rank</label>
+                <select id="profileHireGradeSelect"></select>
+              </div>
+
+              <div class="actions">
+                <button id="saveProfileHireJob" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Set Job</button>
+                <button id="cancelProfileHireModal" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="profileRankModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card profile-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2 id="profileRankModalTitle">Rank Editor</h2>
+                  <p class="muted" id="profileRankModalSub">Change the rank name, pay, and boss status.</p>
+                </div>
+                <button id="closeProfileRankModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="profile-form-grid">
+                <div class="field">
+                  <label for="profileRankLevel">Rank number</label>
+                  <input id="profileRankLevel" type="number" min="0" max="99" step="1" placeholder="0">
+                </div>
+                <div class="field">
+                  <label for="profileRankPay">Pay</label>
+                  <input id="profileRankPay" type="number" min="0" step="1" placeholder="0">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="profileRankName">Rank name</label>
+                <input id="profileRankName" type="text" placeholder="e.g. Manager" autocomplete="off">
+              </div>
+
+              <div class="field">
+                <label class="check-row">
+                  <input type="checkbox" id="profileRankBoss">
+                  <i class="fa-solid fa-crown label-ico"></i>
+                  <span>Boss rank</span>
+                </label>
+                <div class="profile-modal-note">Boss ranks show as owners/bosses on this page and receive boss access.</div>
+              </div>
+
+              <div class="actions">
+                <button id="saveProfileRank" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Save Rank</button>
+                <button id="deleteProfileRank" class="btn danger" type="button"><i class="fa-solid fa-trash"></i> Remove Rank</button>
+                <button id="cancelProfileRankModal" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- DELETE CONFIRM -->
+          <div id="deleteBusinessMenu" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card">
+              <div class="modal-head">
+                <h2 class="warn-text">Delete Business</h2>
+                <button id="closeButtonDelete" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+              <div class="pill danger"><i class="fa-solid fa-triangle-exclamation"></i> You cannot undo this.</div>
+
+              <div class="field" style="margin-top: 12px;">
+                <label>Target</label>
+                <div class="pill danger" id="deleteBusinessNameLabel">—</div>
+              </div>
+
+              <form id="deleteBusinessForm" style="margin-top: 14px;">
+                <div class="actions">
+                  <button type="submit" class="btn danger"><i class="fa-solid fa-trash"></i> Yes, Delete</button>
+                  <button id="cancelDeleteButton" type="button" class="btn ghost"><i class="fa-solid fa-ban"></i> Cancel</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div id="businessPresetImportModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card business-preset-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2>Import Business</h2>
+                  <p class="muted">Load a saved preset from the Presets folder.</p>
+                </div>
+                <button id="closeBusinessPresetImportModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="field">
+                <label for="businessPresetSelect"><i class="fa-solid fa-folder-open label-ico"></i> Preset</label>
+                <select id="businessPresetSelect"></select>
+              </div>
+
+              <div class="business-preset-summary" id="businessPresetSummary">No preset selected.</div>
+
+              <div class="pill warn"><i class="fa-solid fa-triangle-exclamation"></i> Importing overwrites the saved data for the preset job if it already exists.</div>
+
+              <div class="actions">
+                <button id="confirmBusinessPresetImport" class="btn primary" type="button"><i class="fa-solid fa-file-import"></i> Import Selected</button>
+                <button id="refreshBusinessPresetList" class="btn" type="button"><i class="fa-solid fa-rotate-right"></i> Refresh</button>
+                <button id="deleteBusinessPreset" class="btn danger" type="button"><i class="fa-solid fa-trash"></i> Delete Preset</button>
+                <button id="cancelBusinessPresetImport" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="businessPresetDeleteModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card business-preset-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2 class="warn-text">Delete Preset</h2>
+                  <p class="muted">Remove this saved preset from the Presets folder.</p>
+                </div>
+                <button id="closeBusinessPresetDeleteModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="field">
+                <label><i class="fa-solid fa-folder-open label-ico"></i> Preset</label>
+                <div class="pill danger" id="businessPresetDeleteNameLabel">None selected</div>
+              </div>
+
+              <div class="business-preset-summary">
+                <strong>Are you sure you want to delete this preset?</strong><br>
+                <span id="businessPresetDeletePathLabel">No preset selected.</span>
+              </div>
+
+              <div class="pill danger"><i class="fa-solid fa-triangle-exclamation"></i> You cannot undo this.</div>
+
+              <div class="actions">
+                <button id="confirmBusinessPresetDelete" class="btn danger" type="button"><i class="fa-solid fa-trash"></i> Yes, Delete</button>
+                <button id="cancelBusinessPresetDelete" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="businessPresetExportModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card business-preset-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2>Export Business</h2>
+                  <p class="muted">Save the selected business to the Presets folder.</p>
+                </div>
+                <button id="closeBusinessPresetExportModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="field">
+                <label><i class="fa-solid fa-briefcase label-ico"></i> Business</label>
+                <div class="pill" id="businessPresetExportNameLabel">None selected</div>
+              </div>
+
+              <div class="business-preset-summary">Are you sure you want to export this business?</div>
+
+              <div class="pill warn"><i class="fa-solid fa-triangle-exclamation"></i> Exporting will overwrite any existing preset file for this business.</div>
+
+              <div class="actions">
+                <button id="confirmBusinessPresetExport" class="btn primary" type="button"><i class="fa-solid fa-file-export"></i> Export Business</button>
+                <button id="cancelBusinessPresetExport" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+
+        <section id="featureDetailsContainer" class="view">
+        <div class="page-head">
+            <div>
+            <h1 id="featureDetailsTitle">Feature Details</h1>
+            <div class="muted" id="featureDetailsSub">Manage placed locations for this feature.</div>
+            </div>
+
+            <div class="page-actions">
+            <button id="featureDetailsPlace" class="btn primary">
+                <i class="fa-solid fa-plus"></i> Place
+            </button>
+
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input id="featureDetailsSearch" type="text" placeholder="Search by coords..." autocomplete="off">
+            </div>
+
+            <button id="featureDetailsBack" class="btn ghost"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            </div>
+
+        </div>
+
+        <div class="card">
+            <div id="featureDetailsList"></div>
+        </div>
+        
+
+          
+
+</section>
+
+
+          <div id="zoneEditModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2>Edit Zone</h2>
+                  <p class="muted" id="zoneEditSub">BUSINESS / ZONE</p>
+                </div>
+                <button id="closeZoneEditModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="grid two meta-grid">
+                <div class="field">
+                  <label for="zoneEditMinZ"><i class="fa-solid fa-arrow-down label-ico"></i> Depth below points</label>
+                  <input type="number" id="zoneEditMinZ" min="0" step="1" placeholder="30">
+                </div>
+
+                <div class="field">
+                  <label for="zoneEditMaxZ"><i class="fa-solid fa-arrow-up label-ico"></i> Height above points</label>
+                  <input type="number" id="zoneEditMaxZ" min="0" step="1" placeholder="30">
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="check-row">
+                  <input type="checkbox" id="zoneEditNotify" checked>
+                  <i class="fa-solid fa-bell label-ico"></i>
+                  <span>Show enter and exit notifications</span>
+                </label>
+              </div>
+
+              <div class="actions">
+                <button id="zoneEditReplace" class="btn" type="button"><i class="fa-solid fa-vector-square"></i> Replace Zone</button>
+                <button id="zoneEditSave" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Save</button>
+                <button id="zoneEditCancel" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div id="blipEditModal" class="import-modal" aria-hidden="true">
+            <div class="card import-modal-card">
+              <div class="modal-head">
+                <div>
+                  <h2>Edit Blip</h2>
+                  <p class="muted" id="blipEditSub">BUSINESS / BLIP</p>
+                </div>
+                <button id="closeBlipEditModal" class="icon-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="field">
+                <label for="blipEditName"><i class="fa-solid fa-tag label-ico"></i> Blip name</label>
+                <input type="text" id="blipEditName" placeholder="e.g. Police Department" autocomplete="off">
+              </div>
+
+              <div class="grid two meta-grid">
+                <div class="field">
+                  <label for="blipEditSprite"><i class="fa-solid fa-map-pin label-ico"></i> Sprite (1-957)</label>
+                  <input type="number" id="blipEditSprite" min="1" max="957" placeholder="60">
+                </div>
+
+                <div class="field">
+                  <label for="blipEditColor"><i class="fa-solid fa-palette label-ico"></i> Color</label>
+                  <select id="blipEditColor"></select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="blipEditScale"><i class="fa-solid fa-up-right-and-down-left-from-center label-ico"></i> Scale</label>
+                <select id="blipEditScale">
+                  <option value="0.4">0.4</option><option value="0.5">0.5</option><option value="0.6">0.6</option>
+                  <option value="0.7">0.7</option><option value="0.8">0.8</option><option value="0.85">0.85</option>
+                  <option value="0.9">0.9</option><option value="1.0" selected>1.0</option><option value="1.1">1.1</option>
+                  <option value="1.2">1.2</option><option value="1.3">1.3</option><option value="1.4">1.4</option>
+                  <option value="1.5">1.5</option><option value="1.6">1.6</option><option value="1.7">1.7</option>
+                </select>
+              </div>
+
+              <div class="actions">
+                <button id="blipEditSave" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Save</button>
+                <button id="blipEditCancel" class="btn ghost" type="button"><i class="fa-solid fa-ban"></i> Cancel</button>
+              </div>
+            </div>
+          </div>
+
+
+          
+
+<!-- LOCATION META EDIT -->
+          <section id="editFeatureMetaContainer" class="view">
+            <div class="card editor">
+              <div class="modal-head">
+                <div>
+                  <h2 id="metaEditTitle">Edit Location</h2>
+                  <p class="muted" id="metaEditSub">BUSINESS / FEATURE</p>
+                </div>
+                <button id="cancelMetaEditTop" class="icon-btn" type="button" aria-label="Back"><i class="fa-solid fa-arrow-left"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="editor-layout">
+                <aside class="editor-nav" aria-label="Location editor navigation">
+                  <button class="editor-tab active" type="button" data-meta-tab="general">
+                    <i class="fa-solid fa-sliders"></i>
+                    <span>General</span>
+                  </button>
+                  <button class="editor-tab" type="button" data-meta-tab="display">
+                    <i class="fa-solid fa-tag"></i>
+                    <span>Display</span>
+                  </button>
+                </aside>
+
+                <div class="editor-panels">
+                  <div class="meta-panel active" data-meta-panel="general">
+                    <h3><i class="fa-solid fa-sliders label-ico"></i> General</h3>
+
+                    <div class="field">
+                      <div class="meta-field-head">
+                        <label><i class="fa-solid fa-location-crosshairs label-ico"></i> Target coords</label>
+                        <button id="metaReplacePlacement" class="btn meta-replace-placement" type="button">
+                          <i class="fa-solid fa-location-dot"></i>
+                          <span>Replace</span>
+                        </button>
+                      </div>
+                      <input type="text" id="metaTargetCoords" readonly>
+                    </div>
+
+                    <div class="field">
+                      <label for="metaHeading"><i class="fa-solid fa-compass label-ico"></i> Heading (optional)</label>
+                      <input type="number" id="metaHeading" step="0.1" placeholder="Keep current">
+                    </div>
+
+                    <div class="field">
+                      <div class="meta-check-grid">
+                        <div class="meta-check-option">
+                          <label class="check-row">
+                            <input type="checkbox" id="metaLockToJob" checked>
+                            <i class="fa-solid fa-lock label-ico"></i>
+                            <span>Lock to this job</span>
+                          </label>
+                          <p class="hint muted">Uncheck lock to allow anyone. Boss only requires the business boss rank.</p>
+                        </div>
+                        <label class="check-row">
+                          <input type="checkbox" id="metaBossOnly">
+                          <i class="fa-solid fa-crown label-ico"></i>
+                          <span>Boss only</span>
+                        </label>
+                        <div class="field meta-teleport-option">
+                          <label class="check-row">
+                            <input type="checkbox" id="metaTeleportToAnim" checked>
+                            <i class="fa-solid fa-person-walking label-ico"></i>
+                            <span>Teleport to animation spot</span>
+                          </label>
+                          <p class="hint muted">Uncheck to keep players in place (no teleport and no heading snap) when using this target.</p>
+                        </div>
+                        <div class="field meta-stocking-offline-option" id="metaStockingOfflineOnlyField" style="display:none;">
+                          <label class="check-row">
+                            <input type="checkbox" id="metaStockingOfflineOnly">
+                            <i class="fa-solid fa-store-slash label-ico"></i>
+                            <span>Only sell while staff are offline</span>
+                          </label>
+                          <p class="hint muted">Customers can purchase stocked items only when no employees of this business are online.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="grid two meta-grid">
+                      <div class="field">
+                        <label for="metaTargetDistance"><i class="fa-solid fa-ruler label-ico"></i> Interact distance</label>
+                        <input type="number" id="metaTargetDistance" min="0" step="0.1" placeholder="Default">
+                      </div>
+
+                      <div class="field">
+                        <label for="metaTargetRadius"><i class="fa-solid fa-bullseye label-ico"></i> Target radius</label>
+                        <input type="number" id="metaTargetRadius" min="0" step="0.05" placeholder="Default 0.55">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="meta-panel" data-meta-panel="display">
+                    <h3><i class="fa-solid fa-tag label-ico"></i> Display</h3>
+
+                    <div class="field" id="metaDisplayNameField">
+                      <label for="metaDisplayName"><i class="fa-solid fa-signature label-ico"></i> Location name</label>
+                      <input type="text" id="metaDisplayName" placeholder="Optional (UI only)" autocomplete="off">
+                    </div>
+
+                    <div class="field" id="metaCookstationField" style="display:none;">
+                      <label for="metaCookStationText"><i class="fa-solid fa-utensils label-ico"></i> Cookstation title</label>
+                      <input type="text" id="metaCookStationText" placeholder="e.g. Craft Weapons" autocomplete="off">
+                    </div>
+
+                    <div class="field" id="metaGarageSettingsField" style="display:none;">
+                      <label><i class="fa-solid fa-gauge-high label-ico"></i> Garage spawn settings</label>
+                      <label class="check-row">
+                        <input type="checkbox" id="metaGarageMaxPerformance">
+                        <i class="fa-solid fa-screwdriver-wrench label-ico"></i>
+                        <span>Max performance upgrades</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" id="metaGarageMaxCosmetics">
+                        <i class="fa-solid fa-wand-magic-sparkles label-ico"></i>
+                        <span>Max cosmetic upgrades</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" id="metaGarageBulletproofTires">
+                        <i class="fa-solid fa-shield-halved label-ico"></i>
+                        <span>Bulletproof tires</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" id="metaGarageAllExtras">
+                        <i class="fa-solid fa-sliders label-ico"></i>
+                        <span>All extras</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" id="metaGarageWarpToVehicle">
+                        <i class="fa-solid fa-person-walking-arrow-right label-ico"></i>
+                        <span>Warp to vehicle</span>
+                      </label>
+                      <label for="metaGarageLivery"><i class="fa-solid fa-palette label-ico"></i> Force livery number</label>
+                      <input type="number" id="metaGarageLivery" min="-1" step="1" placeholder="-1 = default">
+                      <p class="hint muted">Use -1 to leave the vehicle default. Livery numbers usually start at 0.</p>
+                    </div>
+
+                    <div class="field">
+                      <label for="metaTargetLabel"><i class="fa-solid fa-comment-dots label-ico"></i> Target text (label)</label>
+                      <input type="text" id="metaTargetLabel" placeholder="Leave blank for default" autocomplete="off">
+                    </div>
+
+                    <div class="field">
+                      <label for="metaTargetIcon"><i class="fa-solid fa-icons label-ico"></i> Target icon (FontAwesome class)</label>
+                      <input type="text" id="metaTargetIcon" placeholder="e.g. fa-solid fa-utensils" autocomplete="off">
+                      <div class="icon-preview">
+                        <i id="metaIconPreview" class="fa-solid fa-circle-question"></i>
+                        <span id="metaIconPreviewText" class="muted">Preview</span>
+                      </div>
+                      <div class="chip-grid" id="metaIconChips"></div>
+                    </div>
+                  </div>
+
+                  
+
+                  
+                </div>
+              </div>
+
+              <div class="actions">
+                <button id="metaReset" class="btn ghost" type="button"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button id="metaSave" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Save</button>
+                <button id="metaCancel" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+          </section>
+
+<!-- BLIP EDIT -->
+          <section id="editBlipContainer" class="view">
+            <div class="card modal">
+              <div class="modal-head">
+                <h2>Edit Blip</h2>
+                <button class="icon-btn" type="button" id="cancelBlipChangesTop" aria-label="Back"><i class="fa-solid fa-arrow-left"></i></button>
+              </div>
+
+              <div class="field">
+                <label for="blipName">Blip name</label>
+                <input type="text" id="blipName" placeholder="e.g. Police Department" autocomplete="off">
+              </div>
+
+              <div class="field">
+                <label for="blipSprite">Blip sprite (1-957)</label>
+                <input type="number" id="blipSprite" min="1" max="957" placeholder="e.g. 60">
+              </div>
+
+              <div class="field">
+                <label for="blipColor">Blip color</label>
+                <select id="blipColor"></select>
+              </div>
+
+              <div class="field">
+                <label for="blipScale">Blip scale</label>
+                <select id="blipScale">
+                  <option value="0.4">0.4</option><option value="0.5">0.5</option><option value="0.6">0.6</option>
+                  <option value="0.7">0.7</option><option value="0.8">0.8</option><option value="0.9">0.9</option>
+                  <option value="1.0" selected>1.0</option><option value="1.1">1.1</option><option value="1.2">1.2</option>
+                  <option value="1.3">1.3</option><option value="1.4">1.4</option><option value="1.5">1.5</option>
+                  <option value="1.6">1.6</option><option value="1.7">1.7</option>
+                </select>
+              </div>
+
+              <div class="actions" style="margin-top: 14px;">
+                <button id="confirmBlipChanges" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Confirm</button>
+                <button id="cancelBlipChanges" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- COOKSTATIONS (CRAFTABLE ITEMS) -->
+          <section id="editCookstationsContainer" class="view">
+            <div class="card modal">
+              <div class="modal-head">
+                <div>
+                  <h2>Craft Station</h2>
+                  <p class="muted" id="cookStationBusinessName">BUSINESS NAME</p>
+                </div>
+                <button id="cancelIngredientChangesTop" class="icon-btn" type="button" aria-label="Back"><i class="fa-solid fa-arrow-left"></i></button>
+              </div>
+
+              <div class="field">
+                <label for="ThirdEyeText">Station text</label>
+                <input type="text" id="ThirdEyeText" placeholder="e.g. Drink Station, Crafting Bench" autocomplete="off">
+              </div>
+
+              <div class="divider"></div>
+
+              <div id="cookIngredientRows"></div>
+
+              <div class="actions">
+                <button id="addNewIngredient" class="btn" type="button"><i class="fa-solid fa-plus"></i> New Item</button>
+                <button id="RemoveItemIngredient" class="btn ghost" type="button"><i class="fa-solid fa-minus"></i> Remove</button>
+                <button id="confirmIngredientChanges" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Next</button>
+                <button id="cancelIngredientChanges" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- REQUIRED ITEMS -->
+          <section id="editCookstationsContainerRequiredItems" class="view">
+            <div class="card modal">
+              <div class="modal-head">
+                <div>
+                  <h2>Required Items</h2>
+                  <p class="muted" id="requiredForItem">Main Item Name</p>
+                </div>
+                <button id="cancelRequiredChangesTop" class="icon-btn" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div id="requiredItemRows"></div>
+
+              <div class="actions">
+                <button id="addNewRequiredItem" class="btn" type="button"><i class="fa-solid fa-plus"></i> New Required</button>
+                <button id="RemoveRequiredItem" class="btn ghost" type="button"><i class="fa-solid fa-minus"></i> Remove</button>
+                <button id="confirmRequiredItemChanges" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Confirm</button>
+                <button id="cancelRequiredItemChanges" class="btn ghost" type="button"><i class="fa-solid fa-xmark"></i> Close</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- SUPPLIES -->
+          <section id="editSuppliessContainer" class="view">
+            <div class="card modal">
+              <div class="modal-head">
+                <div>
+                  <h2 id="suppliesModalTitle">Supplies</h2>
+                  <p class="muted" id="suppliesBusinessName">BUSINESS NAME</p>
+                </div>
+                <div class="modal-tools">
+                  <button id="importOrderIngredients" class="btn compact" type="button"><i class="fa-solid fa-file-import"></i> Import Ingredients</button>
+                  <button id="cancelSuppliesTop" class="icon-btn" type="button" aria-label="Back"><i class="fa-solid fa-arrow-left"></i></button>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div id="suppliesRows"></div>
+
+              <div class="actions">
+                <button id="addNewSupplies" class="btn" type="button"><i class="fa-solid fa-plus"></i> New Item</button>
+                <button id="RemoveSuppliesItems" class="btn ghost" type="button"><i class="fa-solid fa-minus"></i> Remove</button>
+                <button id="confirmSuppliessChanges" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Confirm</button>
+                <button id="cancelSuppliessChanges" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- STOCKING SYSTEM (kept even if unused; safe, polished) -->
+          <section id="stockingSystemContainer" class="view">
+            <div class="card modal">
+              <div class="modal-head">
+                <h2>Stocking System</h2>
+                <button id="cancelStockChangesTop" class="icon-btn" type="button" aria-label="Back"><i class="fa-solid fa-arrow-left"></i></button>
+              </div>
+
+              <div class="divider"></div>
+
+              <div id="stockingRows"></div>
+
+              <div class="actions">
+                <button id="addNewStockItem" class="btn" type="button"><i class="fa-solid fa-plus"></i> New Item</button>
+                <button id="removeStockItem" class="btn ghost" type="button"><i class="fa-solid fa-minus"></i> Remove</button>
+                <button id="confirmStockChanges" class="btn primary" type="button"><i class="fa-solid fa-check"></i> Confirm</button>
+                <button id="cancelStockChanges" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+          </section>
+
+
+
+          <section id="settingsContainer" class="view">
+            <div class="page-head">
+              <div>
+                <h1>UI Settings</h1>
+                <div class="muted">Theme, opacity, and corner controls for the business creator.</div>
+              </div>
+              <div class="page-actions">
+                <button id="resetUiSettings" class="btn ghost"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+              </div>
+            </div>
+
+            <div class="settings-dashboard">
+              <div class="settings-summary-row">
+                <div class="settings-status-card" style="--tile-color:#58c7ff;">
+                  <div class="settings-status-label">Theme</div>
+                  <div class="settings-status-value" id="uiThemeCurrent">Default</div>
+                </div>
+                <div class="settings-status-card" style="--tile-color:#facc15;">
+                  <div class="settings-status-label">Corners</div>
+                  <div class="settings-status-value" id="uiRadiusCurrent">Rounded</div>
+                </div>
+                <div class="settings-status-card" style="--tile-color:#4ade80;">
+                  <div class="settings-status-label">Opacity</div>
+                  <div class="settings-status-value" id="uiOpacityCurrent">100%</div>
+                </div>
+                <div class="settings-status-card" id="uiLanguageStatusCard" style="--tile-color:#f472b6;">
+                  <div class="settings-status-label">Language</div>
+                  <div class="settings-status-value" id="uiLanguageCurrent" data-i18n-skip>English</div>
+                </div>
+              </div>
+
+              <div class="settings-body">
+                <div class="card settings-card">
+                  <div class="settings-section-head">
+                    <div>
+                      <h3>Theme Presets</h3>
+                      <div class="muted">Pick the tablet colorway.</div>
+                    </div>
+                  </div>
+                  <div class="theme-preset-grid" id="themePresetGrid"></div>
+                </div>
+
+                <div class="settings-side">
+                  <div class="card settings-card">
+                    <div class="settings-section-head">
+                      <h3>Layout</h3>
+                    </div>
+                  <div class="field">
+                    <label>Corner profile</label>
+                    <div class="settings-choice-grid" id="uiRadiusChoices">
+                      <button class="settings-choice" type="button" data-radius-choice="sharp">Sharp</button>
+                      <button class="settings-choice" type="button" data-radius-choice="compact">Compact</button>
+                      <button class="settings-choice" type="button" data-radius-choice="rounded">Rounded</button>
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label for="uiOpacityRange">Panel opacity</label>
+                    <div class="range-row">
+                      <input id="uiOpacityRange" type="range" min="45" max="100" step="1" value="100">
+                      <div class="range-value" id="uiOpacityRangeValue">100%</div>
+                    </div>
+                  </div>
+
+                  <div class="field" id="uiLanguageField">
+                    <label for="uiLanguageSelect">Translation</label>
+                    <select id="uiLanguageSelect" data-i18n-skip>
+                      <option value="en">English</option>
+                      <option value="zh-cn">Chinese</option>
+                      <option value="ja">Japanese</option>
+                      <option value="fr">French</option>
+                      <option value="pl">Polish</option>
+                      <option value="es">Spanish</option>
+                      <option value="de">German</option>
+                    </select>
+                  </div>
+                </div>
+
+                  <div class="card settings-card">
+                    <div class="settings-section-head">
+                      <h3>Preview</h3>
+                    </div>
+                    <div class="settings-preview" aria-hidden="true">
+                      <div class="settings-preview-bar">
+                        <span class="settings-preview-dot"></span>
+                        <span class="settings-preview-title">Business Creator</span>
+                      </div>
+                      <div class="settings-preview-body">
+                        <div class="settings-preview-nav">
+                          <div class="settings-preview-line accent"></div>
+                          <div class="settings-preview-line"></div>
+                          <div class="settings-preview-line short"></div>
+                        </div>
+                        <div class="settings-preview-panel">
+                          <div class="settings-preview-line accent"></div>
+                          <div class="settings-preview-line"></div>
+                          <div class="settings-preview-line short"></div>
+                          <div class="settings-preview-button"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STATS -->
+          <section id="statsContainer" class="view">
+            <div class="page-head">
+              <div>
+                <h1>Business Statistics</h1>
+                <div class="muted">Compare account balances and employee counts across every business.</div>
+              </div>
+              <div class="page-actions">
+                <button id="refreshStats" class="btn"><i class="fa-solid fa-rotate"></i> Refresh</button>
+                <button id="backToMainFromStats" class="btn ghost"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+
+            <div class="stats-dashboard">
+              <div class="stats-panel stats-filters">
+                <div class="stats-filter-row">
+                  <div class="field stats-field">
+                    <label for="statsMetricSelect">Metric</label>
+                    <select id="statsMetricSelect">
+                      <option value="balance" selected>Account balance</option>
+                      <option value="employees">Employees</option>
+                    </select>
+                  </div>
+
+                  <div class="field stats-field">
+                    <label for="statsSearch">Search business</label>
+                    <input id="statsSearch" type="text" placeholder="Search by job name..." autocomplete="off">
+                  </div>
+
+                  <div class="field stats-field">
+                    <label for="statsMinBalance">Min account</label>
+                    <input id="statsMinBalance" type="number" min="0" step="1" placeholder="$0">
+                  </div>
+
+                  <div class="field stats-field">
+                    <label for="statsMaxBalance">Max account</label>
+                    <input id="statsMaxBalance" type="number" min="0" step="1" placeholder="No max">
+                  </div>
+
+                  <div class="field stats-field">
+                    <label for="statsSortSelect">Sort</label>
+                    <select id="statsSortSelect">
+                      <option value="balanceDesc" selected>Balance high to low</option>
+                      <option value="balanceAsc">Balance low to high</option>
+                      <option value="employeesDesc">Employees high to low</option>
+                      <option value="employeesAsc">Employees low to high</option>
+                      <option value="nameAsc">Business A to Z</option>
+                    </select>
+                  </div>
+
+                  <button id="statsResetFilters" class="btn ghost stats-filter-button" type="button"><i class="fa-solid fa-filter-circle-xmark"></i> Reset</button>
+                </div>
+              </div>
+
+              <div class="stats-summary-grid">
+                <div class="stats-summary-tile" style="--tile-color:#58c7ff;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-building"></i> Businesses</div>
+                  <div class="stats-summary-value" id="statsTotalBusinesses">0</div>
+                  <div class="stats-summary-sub" id="statsFilteredBusinesses">0 matching filter</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#4ade80;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-money-bill-trend-up"></i> Total Balance</div>
+                  <div class="stats-summary-value" id="statsTotalBalance">$0</div>
+                  <div class="stats-summary-sub" id="statsAverageBalance">Average $0</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#facc15;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-user-group"></i> Employees</div>
+                  <div class="stats-summary-value" id="statsTotalEmployees">0</div>
+                  <div class="stats-summary-sub" id="statsAverageEmployees">Average 0</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#f472b6;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-crown"></i> Top Business</div>
+                  <div class="stats-summary-value" id="statsTopValue">$0</div>
+                  <div class="stats-summary-sub" id="statsTopBusiness">No business</div>
+                </div>
+              </div>
+
+              <div class="stats-layout">
+                <div class="stats-panel stats-chart-panel">
+                  <div class="stats-panel-head">
+                    <div>
+                      <h3 id="statsChartTitle">Account Balance Overview</h3>
+                      <div class="stats-panel-sub" id="statsChartSub">Filtered by business account money.</div>
+                    </div>
+                    <div class="stats-result-pill" id="statsResultCount">0 shown</div>
+                  </div>
+                  <div class="stats-chart-wrap">
+                    <canvas id="statsChart"></canvas>
+                  </div>
+                </div>
+
+                <div class="stats-panel stats-table-panel">
+                  <div class="stats-panel-head">
+                    <div>
+                      <h3>Business Ranking</h3>
+                      <div class="stats-panel-sub">Sorted by the selected filter.</div>
+                    </div>
+                  </div>
+                  <div class="stats-list" id="statsList"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- LOGS -->
+          <section id="logsContainer" class="view">
+            <div class="page-head">
+              <div>
+                <h1>Business Logs</h1>
+                <div class="muted">Developer log view for every business interaction.</div>
+              </div>
+              <div class="page-actions">
+                <button id="refreshCreatorLogs" class="btn"><i class="fa-solid fa-rotate"></i> Refresh</button>
+                <button id="backToMainFromLogs" class="btn ghost"><i class="fa-solid fa-arrow-left"></i> Back</button>
+              </div>
+            </div>
+
+            <div class="creator-logs-dashboard">
+              <div class="stats-summary-grid">
+                <div class="stats-summary-tile" style="--tile-color:#e879f9;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-clipboard-list"></i> Saved Logs</div>
+                  <div class="stats-summary-value" id="creatorLogsCount">0</div>
+                  <div class="stats-summary-sub" id="creatorLogsMax">150 max retained</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#38bdf8;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-layer-group"></i> Scope</div>
+                  <div class="stats-summary-value">All</div>
+                  <div class="stats-summary-sub">Creator developer view</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#facc15;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-file-lines"></i> Page</div>
+                  <div class="stats-summary-value" id="creatorLogsPage">1/1</div>
+                  <div class="stats-summary-sub" id="creatorLogsPageSize">15 logs per page</div>
+                </div>
+                <div class="stats-summary-tile" style="--tile-color:#4ade80;">
+                  <div class="stats-summary-title"><i class="fa-solid fa-clock-rotate-left"></i> Latest</div>
+                  <div class="stats-summary-value" id="creatorLogsLatest">None</div>
+                  <div class="stats-summary-sub">Newest interaction</div>
+                </div>
+              </div>
+
+              <div class="stats-panel creator-logs-panel">
+                <div class="stats-panel-head">
+                  <div>
+                    <h3><i class="fa-solid fa-clipboard-list"></i> Advanced Logs</h3>
+                    <div class="stats-panel-sub">JSON-backed business interactions, newest first.</div>
+                  </div>
+                  <div class="creator-log-pager">
+                    <button class="icon-btn" id="creatorLogsPrev" type="button" title="Previous page"><i class="fa-solid fa-chevron-left"></i></button>
+                    <span class="stats-result-pill" id="creatorLogsRange">0-0 / 0</span>
+                    <button class="icon-btn" id="creatorLogsNext" type="button" title="Next page"><i class="fa-solid fa-chevron-right"></i></button>
+                  </div>
+                </div>
+                <div class="creator-log-list" id="creatorLogsList">
+                  <div class="stats-empty">Loading logs...</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Legacy container kept for compatibility -->
+          <section id="EditIndividuleItemContainer" class="view">
+            <div class="card modal">
+              <h2>Edit Business Features</h2>
+              <button id="EditFeature" class="btn"> </button>
+              <button id="CreateNewFeature" class="btn primary" type="button">Create new Register</button>
+              <button id="BackToEditBusinessMenu" class="btn ghost" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Image viewer -->
+  <div id="ShowImage">
+    <div class="frame">
+      <div class="frame-head">
+        <div class="pill"><i class="fa-solid fa-image"></i> Menu Image</div>
+        <button class="icon-btn" id="imageCloseBtn" type="button" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="frame-body">
+        <div id="Imgcontainer"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Placement helper (replaces GTA instructional buttons) -->
+  <div id="placementHelper" aria-hidden="true">
+    <div id="placementHelperTitle"></div>
+    <div id="placementHelperRow"></div>
+  </div>
+
+  <div id="itemCreatorOverlay" hidden>
+    <div class="item-creator-panel" role="dialog" aria-modal="true" aria-labelledby="itemCreatorTitle">
+      <div class="item-creator-head">
+        <div class="item-creator-title-row">
+          <div class="item-creator-icon"><i class="fa-solid fa-box-open"></i></div>
+          <div>
+            <h2 class="item-creator-title" id="itemCreatorTitle">Create New Item</h2>
+            <div class="item-creator-business" id="itemCreatorBusiness">Business</div>
+          </div>
+        </div>
+        <button class="item-creator-close" id="itemCreatorClose" type="button" aria-label="Close item creator"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <form id="itemCreatorForm" class="item-creator-form" novalidate>
+        <div class="item-creator-body">
+          <section class="item-creator-main" aria-label="Item details">
+            <div class="item-creator-grid two">
+              <div class="item-creator-field item-color-cyan">
+                <label for="itemCreatorName"><i class="fa-solid fa-hashtag" aria-hidden="true"></i><span id="itemCreatorNameLabel">Item Name</span></label>
+                <input id="itemCreatorName" type="text" autocomplete="off" spellcheck="false" required>
+              </div>
+              <div class="item-creator-field item-color-blue">
+                <label for="itemCreatorLabel"><i class="fa-solid fa-tag" aria-hidden="true"></i><span id="itemCreatorLabelLabel">Item Label</span></label>
+                <input id="itemCreatorLabel" type="text" autocomplete="off" required>
+              </div>
+            </div>
+
+            <div class="item-creator-field item-color-orange">
+              <label for="itemCreatorDescription"><i class="fa-solid fa-align-left" aria-hidden="true"></i><span id="itemCreatorDescriptionLabel">Item Description</span></label>
+              <textarea id="itemCreatorDescription" rows="1" required></textarea>
+            </div>
+
+            <div class="item-creator-field item-color-green">
+              <label><i class="fa-solid fa-shapes" aria-hidden="true"></i><span id="itemCreatorTypeLabel">Item Type</span></label>
+              <div class="item-type-grid" id="itemCreatorTypeOptions" role="radiogroup" aria-label="Item type"></div>
+            </div>
+
+            <div class="item-creator-grid two">
+              <div class="item-creator-field item-color-purple">
+                <label for="itemCreatorBench"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><span id="itemCreatorBenchLabel">Crafting Bench</span></label>
+                <select id="itemCreatorBench" required></select>
+              </div>
+              <div class="item-creator-field item-color-pink">
+                <label for="itemCreatorAnimation"><i class="fa-solid fa-person-running" aria-hidden="true"></i><span id="itemCreatorAnimationLabel">Item Animation</span></label>
+                <select id="itemCreatorAnimation"></select>
+              </div>
+            </div>
+
+            <div class="item-creator-grid two">
+              <div class="item-creator-field item-color-yellow" id="itemCreatorImageField">
+                <label for="itemCreatorImageUrl"><i class="fa-solid fa-link" aria-hidden="true"></i><span id="itemCreatorImageLabel">Item Image URL</span></label>
+                <input id="itemCreatorImageUrl" type="text" autocomplete="off" spellcheck="false">
+              </div>
+              <div class="item-creator-field item-color-teal">
+                <label for="itemCreatorWeight"><i class="fa-solid fa-weight-hanging" aria-hidden="true"></i><span id="itemCreatorWeightLabel">Item Weight</span></label>
+                <select id="itemCreatorWeight" required>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="item-stack-toggle item-color-green" for="itemCreatorUnique">
+              <input id="itemCreatorUnique" type="checkbox">
+              <span id="itemCreatorStackLabel"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Item Stackable</span>
+            </label>
+          </section>
+
+          <aside class="item-creator-preview" aria-label="Item summary">
+            <div class="item-preview-media">
+              <img id="itemCreatorPreviewImage" alt="">
+              <div id="itemCreatorPreviewPlaceholder"><i class="fa-solid fa-image" aria-hidden="true"></i></div>
+            </div>
+            <div class="item-preview-copy">
+              <div class="item-preview-name" id="itemCreatorPreviewName">new_item</div>
+              <div class="item-preview-label" id="itemCreatorPreviewLabel">New Item</div>
+              <div class="item-preview-desc" id="itemCreatorPreviewDescription">Description</div>
+            </div>
+            <div class="item-summary-grid">
+              <div class="item-color-green">
+                <span><i class="fa-solid fa-shapes" aria-hidden="true"></i> Type</span>
+                <strong id="itemCreatorSummaryType">Food / Drink</strong>
+              </div>
+              <div class="item-color-purple">
+                <span><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Bench</span>
+                <strong id="itemCreatorSummaryBench">None</strong>
+              </div>
+              <div class="item-color-pink">
+                <span><i class="fa-solid fa-person-running" aria-hidden="true"></i> Animation</span>
+                <strong id="itemCreatorSummaryAnimation">None</strong>
+              </div>
+              <div class="item-color-teal">
+                <span><i class="fa-solid fa-weight-hanging" aria-hidden="true"></i> Weight</span>
+                <strong id="itemCreatorSummaryWeight">1</strong>
+              </div>
+              <div class="item-color-cyan">
+                <span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Stacking</span>
+                <strong id="itemCreatorSummaryStack">Stackable</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="item-creator-footer">
+          <div class="item-creator-error" id="itemCreatorError" role="alert"></div>
+          <div class="item-creator-actions">
+            <button class="item-creator-btn" id="itemCreatorCancel" type="button"><i class="fa-solid fa-xmark"></i> <span id="itemCreatorCancelText">Cancel</span></button>
+            <button class="item-creator-btn primary" id="itemCreatorSubmit" type="submit"><i class="fa-solid fa-arrow-right"></i> <span id="itemCreatorSubmitText">Continue</span></button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="itemIngredientsOverlay" hidden>
+    <div class="item-creator-panel item-ingredients-panel" role="dialog" aria-modal="true" aria-labelledby="itemIngredientsTitle">
+      <div class="item-creator-head">
+        <div class="item-creator-title-row">
+          <div class="item-creator-icon"><i class="fa-solid fa-bowl-food"></i></div>
+          <div>
+            <h2 class="item-creator-title" id="itemIngredientsTitle">Choose Ingredients</h2>
+            <div class="item-creator-business" id="itemIngredientsBusiness">Business</div>
+          </div>
+        </div>
+        <div class="item-ingredients-head-tools">
+          <div class="item-ingredients-meter item-color-green">
+            <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+            <span id="itemIngredientsCount">0</span>
+            <small id="itemIngredientsRange">0 required</small>
+          </div>
+          <div class="item-ingredients-search item-color-cyan">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input id="itemIngredientsSearch" type="text" autocomplete="off" spellcheck="false" placeholder="Search ingredients">
+          </div>
+          <button class="item-creator-close" id="itemIngredientsClose" type="button" aria-label="Close ingredients"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+
+      <form id="itemIngredientsForm" class="item-ingredients-form" novalidate>
+        <div class="item-ingredients-body">
+          <div class="item-ingredients-stats" aria-label="Ingredient totals">
+            <div class="item-color-orange"><span><i class="fa-solid fa-burger" aria-hidden="true"></i> Hunger</span><strong id="itemIngredientsHunger">0</strong></div>
+            <div class="item-color-blue"><span><i class="fa-solid fa-droplet" aria-hidden="true"></i> Water</span><strong id="itemIngredientsWater">0</strong></div>
+            <div class="item-color-green"><span><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Health</span><strong id="itemIngredientsHealth">0</strong></div>
+            <div class="item-color-purple"><span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Armor</span><strong id="itemIngredientsArmor">0</strong></div>
+            <div class="item-color-pink"><span><i class="fa-solid fa-brain" aria-hidden="true"></i> Stress</span><strong id="itemIngredientsStress">0</strong></div>
+          </div>
+
+          <div class="item-ingredients-list" id="itemIngredientsList"></div>
+        </div>
+
+        <div class="item-creator-footer">
+          <div class="item-creator-error" id="itemIngredientsError" role="alert"></div>
+          <div class="item-creator-actions">
+            <button class="item-creator-btn" id="itemIngredientsCancel" type="button"><i class="fa-solid fa-xmark"></i> Cancel</button>
+            <button class="item-creator-btn primary" id="itemIngredientsSubmit" type="submit"><i class="fa-solid fa-check"></i> Continue</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="applicationQuizOverlay" hidden>
+    <div class="application-quiz-panel" role="dialog" aria-modal="true" aria-labelledby="applicationQuizTitle">
+      <div class="application-quiz-head">
+        <div class="application-quiz-title-row">
+          <div class="application-quiz-icon"><i class="fa-solid fa-clipboard-question"></i></div>
+          <div>
+            <h2 class="application-quiz-title" id="applicationQuizTitle">Application Test</h2>
+            <div class="application-quiz-subtitle" id="applicationQuizSubtitle">Test Application</div>
+          </div>
+        </div>
+        <button class="application-quiz-close" id="applicationQuizClose" type="button" aria-label="Close application"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="application-quiz-progress">
+        <div class="application-quiz-progress-top">
+          <span id="applicationQuizStep">Question 1 of 1</span>
+          <span id="applicationQuizMinimum">Minimum 0 correct</span>
+        </div>
+        <div class="application-quiz-progress-track">
+          <div class="application-quiz-progress-bar" id="applicationQuizProgressBar"></div>
+        </div>
+      </div>
+      <div class="application-quiz-body">
+        <h3 class="application-quiz-question" id="applicationQuizQuestion"></h3>
+        <div class="application-quiz-options" id="applicationQuizOptions"></div>
+      </div>
+      <div class="application-quiz-footer">
+        <div class="application-quiz-status" id="applicationQuizStatus">0 answered</div>
+        <div class="application-quiz-actions">
+          <button class="application-quiz-btn" id="applicationQuizPrev" type="button"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button class="application-quiz-btn" id="applicationQuizNext" type="button">Next <i class="fa-solid fa-arrow-right"></i></button>
+          <button class="application-quiz-btn primary" id="applicationQuizSubmit" type="button"><i class="fa-solid fa-check"></i> Submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="garageVehicleOverlay" hidden>
+    <div class="garage-picker-panel" role="dialog" aria-modal="true" aria-labelledby="garageVehicleTitle">
+      <div class="garage-picker-head">
+        <div class="garage-picker-title-row">
+          <div class="garage-picker-icon"><i class="fa-solid fa-car-side"></i></div>
+          <div>
+            <h2 class="garage-picker-title" id="garageVehicleTitle">Cars For This Garage</h2>
+            <div class="garage-picker-subtitle" id="garageVehicleSubtitle">Select vehicles from the server list.</div>
+          </div>
+        </div>
+        <button class="garage-picker-close" id="garageVehicleClose" type="button" aria-label="Close garage vehicle selector"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="garage-picker-body">
+        <div class="garage-picker-main">
+          <div class="garage-picker-toolbar">
+            <input id="garageVehicleSearch" type="text" autocomplete="off" placeholder="Search model, name, brand, category..." />
+            <select id="garageVehicleCategory" class="dd-native" aria-label="Vehicle category"></select>
+          </div>
+          <div class="garage-picker-list" id="garageVehicleList"></div>
+        </div>
+        <div class="garage-picker-side">
+          <div class="garage-picker-side-title">Selected Vehicles</div>
+          <div class="garage-selected-list" id="garageSelectedVehicles"></div>
+          <div class="garage-picker-side-title">Spawn Settings</div>
+          <div class="garage-picker-settings">
+            <div class="garage-picker-setting">
+              <label><input type="checkbox" id="garageMaxPerformance"> <span>Max performance upgrades</span></label>
+            </div>
+            <div class="garage-picker-setting">
+              <label><input type="checkbox" id="garageMaxCosmetics"> <span>Max cosmetic upgrades</span></label>
+            </div>
+            <div class="garage-picker-setting">
+              <label><input type="checkbox" id="garageBulletproofTires"> <span>Bulletproof tires</span></label>
+            </div>
+            <div class="garage-picker-setting">
+              <label><input type="checkbox" id="garageAllExtras"> <span>All extras</span></label>
+            </div>
+            <div class="garage-picker-setting">
+              <label><input type="checkbox" id="garageWarpToVehicle"> <span>Warp to vehicle</span></label>
+            </div>
+            <div class="garage-picker-setting">
+              <label for="garageLivery"><i class="fa-solid fa-palette"></i> Force livery number</label>
+              <input id="garageLivery" type="number" min="-1" step="1" value="-1">
+              <small>Use -1 to leave the vehicle default. Livery numbers usually start at 0.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="garage-picker-footer">
+        <div class="garage-picker-count" id="garageVehicleCount">0 selected</div>
+        <div class="garage-picker-actions">
+          <button class="garage-picker-btn" id="garageVehicleCancel" type="button"><i class="fa-solid fa-xmark"></i> Cancel</button>
+          <button class="garage-picker-btn primary" id="garageVehicleConfirm" type="button" disabled><i class="fa-solid fa-check"></i> Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="burgerAssemblyOverlay" hidden>
+    <aside class="burger-assembly-panel" aria-label="Burger assembly steps">
+      <div class="burger-assembly-head">
+        <div class="burger-assembly-icon"><i id="burgerAssemblyIconGlyph" class="fa-solid fa-burger"></i></div>
+        <div>
+          <h2 id="burgerAssemblyTitle">Burger Assembly</h2>
+          <div id="burgerAssemblySubtitle">Add each ingredient to the stack.</div>
+        </div>
+      </div>
+      <div id="burgerAssemblyList" class="burger-assembly-list"></div>
+      <div class="burger-assembly-progress">
+        <div class="burger-assembly-progress-row">
+          <span id="burgerAssemblyRemaining">Remaining</span>
+          <strong id="burgerAssemblyCount">0 ingredients</strong>
+        </div>
+        <div class="burger-assembly-bar"><div id="burgerAssemblyBar"></div></div>
+      </div>
+      <button id="burgerAssemblyCancel" class="burger-assembly-cancel" type="button"><i class="fa-solid fa-xmark"></i> Cancel</button>
+    </aside>
+
+    <main class="burger-assembly-stage" aria-label="Burger assembly surface">
+      <div id="burgerAssemblyPieces" class="burger-assembly-pieces"></div>
+      <div id="burgerAssemblyGrill" class="burger-assembly-grill">
+        <div id="burgerAssemblyGrillItems" class="burger-assembly-grill-items"></div>
+        <div class="burger-assembly-grill-label">Grill</div>
+      </div>
+      <div id="burgerAssemblyDrop" class="burger-assembly-drop">
+        <div id="burgerAssemblyStack" class="burger-assembly-stack"></div>
+        <div class="burger-assembly-drop-label">Assembly</div>
+      </div>
+      <div id="burgerAssemblyHint" class="burger-assembly-hint">Drag ingredients onto the assembly circle.</div>
+    </main>
+    <div id="burgerAssemblyDebug" class="burger-assembly-world-debug" hidden>UI thinks: Burger prop</div>
+  </div>
+
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="../shared/de-translations.js"></script>
+  <script src="creator.js"></script>
+</body>
+</html>
