@@ -143,12 +143,11 @@ tasks:
     data: |
       # Dreamfall Qbox server configuration
       # Replace both placeholders before starting the server.
-      sv_licenseKey "PASTE_YOUR_NEW_CFX_LICENSE_KEY_HERE"
-      set mysql_connection_string "mysql://USER:PASSWORD@HOST/DATABASE?charset=utf8mb4"
+      sv_licenseKey "{{svLicense}}"
+      set mysql_connection_string "{{dbConnectionString}}"
 
-      sv_maxclients 8
-      endpoint_add_tcp "0.0.0.0:30120"
-      endpoint_add_udp "0.0.0.0:30120"
+      sv_maxclients {{maxClients}}
+      {{serverEndpoints}}
       sv_enforceGameBuild 3258
 
       set resources_useSystemChat true
@@ -205,3 +204,4 @@ tasks:
 
       exec permissions.cfg
       exec misc.cfg
+      {{addPrincipalsMaster}}
