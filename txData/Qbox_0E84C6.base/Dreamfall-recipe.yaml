@@ -1,16 +1,207 @@
 $engine: 3
 $onesync: on
 
-name: Dreamfall
-version: v1.0.0
+name: Dreamfall Qbox
+version: 1.0.1
 author: AutumnDaMoth
-description: Installs the Dreamfall Qbox server profile from the public GitHub repository.
+description: Installs the Dreamfall Qbox server resources, maps, and safe configuration. The 2.9 GB clothing stream is intentionally left out to prevent deployment timeouts.
 
 tasks:
-  # Download the existing Dreamfall txAdmin profile into the new deployment.
-  # The profile folder must contain server.cfg and resources/ at its root.
+  # CFX default resources required by the server.
+  - action: download_github
+    src: https://github.com/citizenfx/cfx-server-data
+    ref: master
+    subpath: resources
+    dest: ./resources/[cfx-default]
+
+  # Dreamfall and framework resource groups.
   - action: download_github
     src: https://github.com/KnightofVictoria/Dreamfall
-    ref: main
-    subpath: txData/Qbox_0E84C6.base
-    dest: ./
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[assets]
+    dest: ./resources/[assets]
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[dreamfall]
+    dest: ./resources/[dreamfall]
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[npwd]
+    dest: ./resources/[npwd]
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[ox]
+    dest: ./resources/[ox]
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[qbx]
+    dest: ./resources/[qbx]
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[standalone]
+    dest: ./resources/[standalone]
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[voice]
+    dest: ./resources/[voice]
+
+  # Download maps individually so one large map archive does not hold up the rest.
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/gc_fish_store
+    dest: ./resources/[maps]/gc_fish_store
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/heyday_davispark
+    dest: ./resources/[maps]/heyday_davispark
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/hunz3d_brutualist_coffee
+    dest: ./resources/[maps]/hunz3d_brutualist_coffee
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/moreo_salon
+    dest: ./resources/[maps]/moreo_salon
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/ozystudio-maisonroselle
+    dest: ./resources/[maps]/ozystudio-maisonroselle
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/tstudio_audioocclusion
+    dest: ./resources/[maps]/tstudio_audioocclusion
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/tstudio_ext_little_beachclub
+    dest: ./resources/[maps]/tstudio_ext_little_beachclub
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/tstudio_zmapdata
+    dest: ./resources/[maps]/tstudio_zmapdata
+
+  - action: download_github
+    src: https://github.com/KnightofVictoria/Dreamfall
+    ref: dreamfall-installer
+    subpath: txData/Qbox_0E84C6.base/resources/[maps]/veho_atom_burger_v1
+    dest: ./resources/[maps]/veho_atom_burger_v1
+
+  # Non-secret server configuration files from this repository.
+  - action: download_file
+    url: https://raw.githubusercontent.com/KnightofVictoria/Dreamfall/dreamfall-installer/txData/Qbox_0E84C6.base/voice.cfg
+    path: ./voice.cfg
+
+  - action: download_file
+    url: https://raw.githubusercontent.com/KnightofVictoria/Dreamfall/dreamfall-installer/txData/Qbox_0E84C6.base/ox.cfg
+    path: ./ox.cfg
+
+  - action: download_file
+    url: https://raw.githubusercontent.com/KnightofVictoria/Dreamfall/dreamfall-installer/txData/Qbox_0E84C6.base/misc.cfg
+    path: ./misc.cfg
+
+  - action: download_file
+    url: https://raw.githubusercontent.com/KnightofVictoria/Dreamfall/dreamfall-installer/txData/Qbox_0E84C6.base/myLogo.png
+    path: ./myLogo.png
+
+  # A clean permissions file: add your own FiveM identifier after deployment.
+  - action: write_file
+    file: ./permissions.cfg
+    data: |
+      # Add your own administrator identifier here.
+      # Example:
+      # add_principal identifier.fivem:YOUR_ID group.admin
+
+  # Generate a clean server.cfg. Do not put real credentials in GitHub.
+  - action: write_file
+    file: ./server.cfg
+    data: |
+      # Dreamfall Qbox server configuration
+      # Replace both placeholders before starting the server.
+      sv_licenseKey "PASTE_YOUR_NEW_CFX_LICENSE_KEY_HERE"
+      set mysql_connection_string "mysql://USER:PASSWORD@HOST/DATABASE?charset=utf8mb4"
+
+      sv_maxclients 8
+      endpoint_add_tcp "0.0.0.0:30120"
+      endpoint_add_udp "0.0.0.0:30120"
+      sv_enforceGameBuild 3258
+
+      set resources_useSystemChat true
+      set qbx_chat:joinMessage "^2%s joined the server"
+      set qbx_chat:quitMessage "^1%s left the server (%s)"
+
+      exec voice.cfg
+
+      setr qb_locale "en"
+      setr qbx:enableBridge "true"
+      set qbx:enableQueue "true"
+      set qbx:bucketLockdownMode "inactive"
+      set qbx:discordLink "discord.gg/qbox"
+      set qbx:max_jobs_per_player 1
+      set qbx:max_gangs_per_player 1
+      set qbx:setjob_replaces "true"
+      set qbx:setgang_replaces "true"
+      set qbx:cleanPlayerGroups "true"
+      set qbx:allowMethodOverrides "true"
+      set qbx:disableOverrideWarning "false"
+      setr qbx:enableVehiclePersistence "false"
+      setr qbx:vehiclePersistenceType "semi"
+      set qbx:acknowledge "false"
+      setr qbx:enableGroupManagement "false"
+      setr qbx:motd "Welcome to Dreamfall!"
+
+      setr illenium-appearance:locale "en"
+      setr weather_disablecd true
+      exec ox.cfg
+
+      set npwd:framework "qbx"
+      setr loadscreen:externalShutdown true
+      set loadscreen:primaryColor "#f1e542"
+      set loadscreen:shadowColor "#1a18077f"
+
+      ensure mapmanager
+      ensure chat
+      ensure spawnmanager
+      ensure baseevents
+      ensure oxmysql
+      ensure qb-core
+      ensure ox_target
+      ensure pure_inventory
+      ensure pure_clothing
+      ensure [ox]
+      ensure [qbx]
+      ensure [standalone]
+      ensure [dreamfall]
+      ensure [voice]
+      ensure [assets]
+      ensure [maps]
+      ensure qbx_npwd
+      ensure npwd
+
+      exec permissions.cfg
+      exec misc.cfg
