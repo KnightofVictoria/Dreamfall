@@ -1,0 +1,1086 @@
+{
+  "hud": {
+    "job": {
+      "offDuty": "Off Duty",
+      "onDuty": "On Duty"
+    },
+    "server": {
+      "pingUnit": "ms"
+    },
+    "status": {
+      "armor": "Armor",
+      "health": "Health",
+      "hunger": "Hunger",
+      "oxygen": "Stamina",
+      "stress": "Stress",
+      "thirst": "Thirst",
+      "voice": "Voice",
+      "radio": "Radio"
+    },
+    "statusShort": {
+      "armor": "ARMOR",
+      "health": "HEALTH",
+      "hunger": "FOOD",
+      "oxygen": "STAMINA",
+      "stress": "STRESS",
+      "thirst": "WATER",
+      "voice": "VOICE",
+      "radio": "RADIO"
+    },
+    "vehicle": {
+      "altitude": "ALT",
+      "belt": "BELT",
+      "engine": "ENGINE",
+      "fuel": "FUEL",
+      "gear": "GEAR",
+      "kmh": "KM/H",
+      "lights": "LIGHTS",
+      "locked": "LOCKED",
+      "mph": "MPH",
+      "noBelt": "NO BELT",
+      "nos": "NOS",
+      "rpm": "RPM ×1000",
+      "rpmShort": "RPM",
+      "unlocked": "OPEN",
+      "cruise": "CRUISE",
+      "harness": "HARNESS"
+    },
+    "weapon": {
+      "melee": "MELEE",
+      "unknown": "Weapon"
+    }
+  },
+  "language": {
+    "subtitle": "Pick the language the HUD menu uses",
+    "title": "Language"
+  },
+  "menu": {
+    "blocks": {
+      "radar": "Radar and location",
+      "stack": "Money, server and job",
+      "status": "Status",
+      "vehicle": "Speedometer",
+      "weapon": "Weapon"
+    },
+    "captions": {
+      "alwaysVisible": "Off: always visible",
+      "hidesCompass": "Off: hides compass",
+      "hidesDegrees": "Off: hides degrees",
+      "hidesPointer": "Off: hides pointer",
+      "hidesStreetNames": "Off: hides street names",
+      "jobHud": "Your job, grade, callsign and duty state",
+      "moneyHud": "Off: cash and bank only appear when they change",
+      "noMouseRotate": "Off: no mouse rotate",
+      "serverInfo": "Server name, your ID, ping and player count",
+      "streamerMode": "Hides money, your ID and callsign on stream",
+      "weaponHud": "Replaces the default GTA ammo counter"
+    },
+    "close": "Close menu",
+    "edit": {
+      "discard": "Discard",
+      "done": "Done editing",
+      "hint": "Drag any widget. Arrow keys nudge the focused one.",
+      "moveAsGroup": "Move as group",
+      "moveAsGroupCaption": "Off: move each status circle separately",
+      "moveSelectedStat": "Move selected status",
+      "moveStatus": "Move status",
+      "save": "Save",
+      "size": "Size",
+      "title": "Edit mode",
+      "undo": "Undo"
+    },
+    "editMode": "Edit mode",
+    "fps": {
+      "optimized": "Optimized",
+      "synced": "Synced"
+    },
+    "hudSettings": "HUD Settings",
+    "labels": {
+      "airUnit": "Air Unit",
+      "cinematicMode": "Cinematic mode",
+      "cinematicModeNotifications": "Cinematic mode notifications",
+      "compass": "Compass",
+      "compassFollowsCamera": "Compass follows camera",
+      "compassFps": "Compass FPS",
+      "compassOnlyVehicle": "Compass only in vehicle",
+      "compassPointer": "Compass pointer",
+      "degrees": "Degrees",
+      "guiSounds": "GUI sounds",
+      "jobHud": "Job and duty",
+      "lowFuelAlert": "Low fuel alert",
+      "mapNotifications": "Map notifications",
+      "menuSounds": "Menu sounds",
+      "minimapOnlyVehicle": "Minimap only in vehicle",
+      "moneyHud": "Always show money",
+      "resetHudSounds": "Reset HUD sounds",
+      "serverInfo": "Server info",
+      "speedometerFps": "Speedometer FPS",
+      "streamerMode": "Streamer mode",
+      "streetNames": "Street names",
+      "vehicle": "Vehicle",
+      "weaponHud": "Weapon and ammo"
+    },
+    "look": {
+      "compass": {
+        "badge": "Badge",
+        "line": "Line",
+        "tape": "Tape",
+        "text": "Text"
+      },
+      "info": {
+        "compact": "Compact",
+        "full": "Full"
+      },
+      "layouts": {
+        "classic": {
+          "desc": "Map and status bottom left, speedometer bottom right",
+          "name": "Classic"
+        },
+        "dock": {
+          "desc": "Status and speedometer centred along the bottom",
+          "name": "Dock"
+        },
+        "mirror": {
+          "desc": "Map and status bottom right, speedometer bottom left",
+          "name": "Mirrored"
+        },
+        "stack": {
+          "desc": "Status in a column above the map",
+          "name": "Stacked"
+        }
+      },
+      "presets": {
+        "cinematic": {
+          "desc": "Dimmed and text only. Things stay hidden until they need you.",
+          "name": "Cinematic",
+          "tag": "Screenshots"
+        },
+        "classic": {
+          "desc": "Circle gauges beside the map. The layout most players already know.",
+          "name": "Classic",
+          "tag": "Familiar"
+        },
+        "compact": {
+          "desc": "One small row along the bottom. Good for laptops and 1080p.",
+          "name": "Compact",
+          "tag": "Small screens"
+        },
+        "default": {
+          "desc": "The approved SOLID HUD. Everything on, in the classic corners.",
+          "name": "Default",
+          "tag": "Everyday RP"
+        },
+        "immersive": {
+          "desc": "Icons without numbers. Money only shows the moment it changes.",
+          "name": "Immersive",
+          "tag": "Serious RP"
+        },
+        "minimal": {
+          "desc": "Text only. Full bars fade out and the server panel stays off.",
+          "name": "Minimal",
+          "tag": "Clean screen"
+        },
+        "patrol": {
+          "desc": "Job and duty always shown. Street names, time and date up front.",
+          "name": "Patrol",
+          "tag": "Police and EMS"
+        },
+        "racing": {
+          "desc": "Big speed and shift lights up front. Side panels clear out while you drive.",
+          "name": "Racing",
+          "tag": "Street racing"
+        },
+        "streamer": {
+          "desc": "Streamer mode on. Money, your ID and callsign stay off stream.",
+          "name": "Streamer",
+          "tag": "Going live"
+        }
+      },
+      "speedo": {
+        "capsule": "Capsule",
+        "dial": "Dial",
+        "digital": "Digital",
+        "race": "Race",
+        "ring": "Ring",
+        "slim": "Slim",
+        "text": "Text"
+      },
+      "status": {
+        "bar": "Bars",
+        "hex": "Hex",
+        "pill": "Pills",
+        "ring": "Ring",
+        "seg": "Cells",
+        "slant": "Slant",
+        "text": "Text"
+      },
+      "templates": {
+        "apex": {
+          "desc": "Big racing numbers, shift lights and slanted panels.",
+          "name": "Apex"
+        },
+        "capsule": {
+          "desc": "Compact pills lined up in one tidy row along the bottom edge.",
+          "name": "Capsule"
+        },
+        "frame": {
+          "desc": "Tactical corner brackets, cell meters and a digital cluster.",
+          "name": "Frame"
+        },
+        "hex": {
+          "desc": "The signature SOLID look. Hexagon rings, chamfered panels and a segmented dial.",
+          "name": "Hex"
+        },
+        "line": {
+          "desc": "Slim bars and hairlines. Light on the screen and quick to read.",
+          "name": "Line"
+        },
+        "mono": {
+          "desc": "Text first. No panels, just clean numbers over the game.",
+          "name": "Mono"
+        },
+        "orbit": {
+          "desc": "Round gauges everywhere. Fuel and engine sit beside a ring speedometer.",
+          "name": "Orbit"
+        }
+      },
+      "themes": {
+        "arctic": "Arctic",
+        "cobalt": "Cobalt",
+        "ember": "Ember",
+        "frost": "Frost",
+        "gold": "Gold",
+        "jade": "Jade",
+        "rose": "Rose",
+        "toxic": "Toxic",
+        "violet": "Violet"
+      },
+      "weapon": {
+        "compact": "Compact",
+        "full": "Card"
+      }
+    },
+    "options": {
+      "appliesTo": "Applies to",
+      "column": "Column",
+      "compass": "Compass",
+      "direction": "Status direction",
+      "display": "Display",
+      "fmtPercent": "84%",
+      "fmtValue": "84",
+      "full": {
+        "armor": "Armour",
+        "engine": "Healthy engine",
+        "health": "Health",
+        "hunger": "Hunger",
+        "nos": "Empty NOS",
+        "oxygen": "Stamina",
+        "stress": "Stress at 0",
+        "thirst": "Thirst"
+      },
+      "gap": "Spacing",
+      "gapCaption": "Gap between status items",
+      "general": "General",
+      "glow": "Glow",
+      "glowCaption": "Soft light around icons, gauges and big numbers",
+      "hideArmorEmpty": "Hide armour when empty",
+      "hideArmorEmptyCaption": "No armour, no armour ring",
+      "hideFull": "Hide when full",
+      "hideFullCaption": "Full bars fade out until they drop",
+      "hideInVeh": "Hide in a vehicle",
+      "hideInVehCaption": "Clears space for the speedometer",
+      "hideInVehStack": "Money, job and server",
+      "hideInVehStatus": "Status",
+      "hideOnChat": "Hide top widgets while chat is open",
+      "hideOnChatCaption": "Only widgets placed top left or top centre",
+      "hudOpacity": "HUD opacity",
+      "hudOpacityCaption": "Everything at once",
+      "hudScale": "HUD size",
+      "hudScaleCaption": "Scales every widget together",
+      "info": "Money, job and server",
+      "jump": {
+        "display": "Display",
+        "general": "General",
+        "layout": "Layout",
+        "size": "Size",
+        "styles": "Styles",
+        "visibility": "Visibility",
+        "warnings": "Warnings"
+      },
+      "labels": "Text labels",
+      "labelsCaption": "Small captions such as FUEL, GEAR, BANK and status names",
+      "layout": "Layout",
+      "layoutAria": "{name} layout",
+      "layoutHint": "Where each block sits. Fine-tune any of them in HUD Studio or Edit mode.",
+      "lowPulse": "Pulse when low",
+      "lowPulseCaption": "Low values glow and pulse until they recover",
+      "margin": "Screen margin",
+      "marginCaption": "Distance from the edges of the screen",
+      "match": "Match {name}",
+      "moved": "Moved",
+      "opacity": "Status opacity",
+      "opacityCaption": "Only the status set",
+      "panelBg": "Panel background",
+      "panelBgCaption": "Behind panels, pills and cards",
+      "reset": "Reset",
+      "row": "Row",
+      "showBoth": "Icon and value",
+      "showIcons": "Icon only",
+      "showNumbers": "Value only",
+      "size": "Size and spacing",
+      "speedo": "Speedometer",
+      "status": "Status",
+      "statusScale": "Status size",
+      "statusShows": "Status shows",
+      "styles": "Widget styles",
+      "stylesHint": "Mix and match. Any widget can use any template’s style.",
+      "valueFmt": "Value format",
+      "vehOnly": "Only in a vehicle",
+      "vehOnlyCaption": "On foot these stay hidden",
+      "vehOnlyCompass": "Compass",
+      "vehOnlyLocation": "Location strip",
+      "vehOnlyMap": "Minimap",
+      "visibility": "Visibility",
+      "warn": {
+        "ammo": "Ammo in clip",
+        "armor": "Armour",
+        "engine": "Engine",
+        "fuel": "Fuel",
+        "health": "Health",
+        "hunger": "Hunger",
+        "oxygen": "Stamina",
+        "stress": "Stress above",
+        "thirst": "Thirst"
+      },
+      "warnings": "Warnings",
+      "warningsHint": "The value where a bar turns red and starts to pulse.",
+      "weapon": "Weapon"
+    },
+    "position": {
+      "down": "Down",
+      "left": "Left",
+      "reset": "Reset",
+      "right": "Right",
+      "up": "Up"
+    },
+    "presets": {
+      "active": "Active",
+      "apply": "Apply {name} preset",
+      "edited": "Edited",
+      "hint": "Applying one sets the template, colours, layout and which widgets show, all at once.",
+      "mineApply": "Apply",
+      "mineDefault": "My setup {n}",
+      "mineDelete": "Delete {name}",
+      "mineEmpty": "Nothing saved yet. Set the HUD up how you like it, name it and save.",
+      "mineHint": "Save the HUD exactly as it is now and switch back to it any time.",
+      "mineLabel": "Preset name",
+      "minePlaceholder": "Name this setup",
+      "mineSave": "Save current",
+      "mineTitle": "My presets",
+      "title": "Presets"
+    },
+    "reset": {
+      "hud": "Reset HUD",
+      "hudDesc": "Restart HUD if glitching. Or use /resethud",
+      "settings": "Reset Settings",
+      "settingsDesc": "Restore defaults. Relog to apply."
+    },
+    "savedLocal": "Saved on this PC only",
+    "sections": {
+      "alerts": "Alerts",
+      "alertsHint": "Warnings the HUD sends through your notification system",
+      "cinematicMode": "Cinematic Mode",
+      "compass": "Compass",
+      "options": "Options",
+      "privacy": "Privacy",
+      "resetHud": "Reset HUD",
+      "sounds": "Sounds",
+      "soundsHint": "Sounds the HUD plays for its own menu",
+      "widgets": "Widgets"
+    },
+    "snap": {
+      "bottomCentre": "Bottom centre",
+      "bottomLeft": "Bottom left",
+      "bottomRight": "Bottom right",
+      "midLeft": "Middle left",
+      "midRight": "Middle right",
+      "topCentre": "Top centre",
+      "topLeft": "Top left",
+      "topRight": "Top right"
+    },
+    "studio": {
+      "airSize": "Air unit size",
+      "appearance": "Panel appearance",
+      "appearanceHint": "Background of the pill-style widgets",
+      "backToLayout": "Back to layout",
+      "bank": "Bank",
+      "barHeight": "Bar height",
+      "barRadius": "Corner radius",
+      "barWidth": "Bar width",
+      "cash": "Cash",
+      "colour": "{name} colour",
+      "column": "Stacked",
+      "custom": "Custom",
+      "customColour": "Custom colour",
+      "direction": "Direction",
+      "editTarget": "Edit target",
+      "editTargetHint": "Only the selected one is shown while edit mode is on, so you can position each separately.",
+      "elements": "Status elements",
+      "elementsHint": "Reorder, recolour or hide any bar",
+      "gap": "Spacing",
+      "hideFull": "Hide when full",
+      "hideFullCaption": "Bars at 100% fade out until they drop",
+      "hideOnChat": "Hide when chat opens",
+      "hideOnChatCaption": "Only for blocks placed top-left or top-centre",
+      "iconSize": "Icon size",
+      "labelSize": "Value text size",
+      "layout": "Bar layout",
+      "location": "Location and time",
+      "locationLayout": "Layout",
+      "locationSize": "Text size",
+      "lowPulse": "Pulse when low",
+      "lowPulseCaption": "Bar pulses under 20%",
+      "minimal": "Minimal",
+      "minimap": "Minimap",
+      "minimapCorner": "Snap to corner",
+      "minimapDragHint": "Open edit mode to drag the radar anywhere on screen",
+      "minimapFrame": "Minimap frame",
+      "minimapFrameCaption": "Draws a thin outline around the radar",
+      "minimapHint": "Size, position and visibility of the stock GTA radar",
+      "minimapMove": "Move map",
+      "minimapSize": "Map size",
+      "money": "Money HUD",
+      "moneyColors": "Cash / bank",
+      "moneyIcons": "Show currency badges",
+      "moneySize": "Text size",
+      "moneyStack": "Layout",
+      "moveDown": "{name} down",
+      "moveUp": "{name} up",
+      "opacity": "Opacity",
+      "panelBg": "Background opacity",
+      "panelRadius": "Panel corner radius",
+      "positionDefault": "Default",
+      "positionLayout": "{name} layout",
+      "positions": "Positions",
+      "positionsHint": "Snap a block to a spot, or open Edit mode to drag it anywhere. The undo button hands it back to the layout.",
+      "preview": "Live preview",
+      "resetAll": "Reset everything",
+      "resetColors": "Reset colours",
+      "resetLayout": "Reset layout",
+      "resetPositions": "Reset positions",
+      "resetWidgets": "Reset widgets",
+      "row": "Inline",
+      "scale": "Scale & reset",
+      "scaleHint": "Overall size of each block",
+      "scaleMoney": "Money block",
+      "scaleStatus": "Status block",
+      "showCompass": "Show compass",
+      "showDate": "Show date",
+      "showMinimap": "Show minimap",
+      "showMinimapCaption": "Off hides the map completely",
+      "showTicks": "Segment tick",
+      "showTicksCaption": "Thin marker at the end of the fill",
+      "showTime": "Show time",
+      "size": "Size",
+      "style": "Style",
+      "styleBars": "Bars",
+      "styleHex": "Hex",
+      "themeAccent": "Theme accent",
+      "trackGhost": "Ghost",
+      "trackNone": "None",
+      "trackSolid": "Solid",
+      "trackStyle": "Track",
+      "valueMode": "Show value",
+      "valueNone": "Off",
+      "vehicle": "Vehicle and air unit",
+      "vehicleHint": "Size and position of the speedometer",
+      "vehicleSize": "Vehicle HUD size",
+      "widgets": "Widgets",
+      "widgetsHint": "Toggle, fade, resize and snap each block"
+    },
+    "tabInfo": {
+      "alerts": "Sounds, and the warnings sent to your notifications",
+      "compass": "Street names, pointer, heading and update rate",
+      "options": "Style, size, layout, warnings and when things show",
+      "others": "Cinematic mode and reset",
+      "presets": "Ready-made setups for how you play, in one click",
+      "studio": "Reorder, recolour, resize and place everything on screen",
+      "templates": "Pick a complete HUD design and a colour theme",
+      "widgets": "Turn each panel on or off"
+    },
+    "tabNew": "NEW",
+    "tabs": {
+      "alerts": "Alerts",
+      "compass": "Compass",
+      "options": "Options",
+      "others": "Others",
+      "presets": "Presets",
+      "studio": "HUD Studio",
+      "templates": "Templates",
+      "widgets": "Widgets"
+    },
+    "templates": {
+      "active": "Active",
+      "card": "{name} template",
+      "cardActive": "{name} template, active",
+      "hint": "Each template restyles every widget. Pick one, then fine-tune it in Options.",
+      "keepTheme": "Keep my colours when switching template",
+      "keepThemeCaption": "Off: each template brings its own accent",
+      "mixAria": "Open Options to mix styles",
+      "mixDesc": "Give every widget its own style in Options. A Capsule speedometer with Hex status works too.",
+      "mixGo": "Open Options",
+      "mixTitle": "Mix your own",
+      "themeHint": "Accent colour for the HUD and this menu. Works with every template.",
+      "themeTitle": "Colour theme",
+      "tint": "Status colours",
+      "tintCaption": "Theme accent paints every status icon in one colour",
+      "tintOwn": "Own colours",
+      "tintTheme": "Theme accent",
+      "title": "Templates"
+    },
+    "widgets": {
+      "job": "Job",
+      "location": "Location and time",
+      "money": "Money",
+      "serverInfo": "Server info",
+      "weapon": "Weapon"
+    }
+  },
+  "notifications": {
+    "cinematicOff": "Cinematic Mode Off!",
+    "cinematicOn": "Cinematic Mode On!",
+    "hudRestarting": "HUD Is Restarting!",
+    "hudStarted": "HUD Is Now Started!",
+    "lowFuel": "Fuel Level Low!",
+    "settingsLoaded": "HUD Settings Loaded!",
+    "stressDown": "Feeling More Relaxed!",
+    "stressUp": "Feeling More Stressed!"
+  },
+  "setup": {
+    "actions": {
+      "close": "Close setup",
+      "discardAll": "Discard all",
+      "reset": "Reset section",
+      "save": "Save section",
+      "saveAll": "Save all"
+    },
+    "backups": {
+      "create": "Create backup",
+      "delete": "Delete",
+      "empty": "No backups yet.",
+      "hint": "A backup captures the settings shown in this editor, including edits you have not saved yet.",
+      "loading": "Loading…",
+      "nameLabel": "New backup name",
+      "placeholder": "e.g. Before stress tuning",
+      "restore": "Restore",
+      "restoreDefaults": "Restore defaults",
+      "server": "Server"
+    },
+    "brand": "Server settings · v{version}",
+    "brandPlain": "Server settings",
+    "cards": {
+      "exemptions": "Exemptions",
+      "hideFull": "Hide when full",
+      "other": "Other settings",
+      "performance": "Performance and cinematic",
+      "radar": "Radar and compass",
+      "sounds": "Sounds",
+      "soundsAlerts": "Sounds and alerts",
+      "widgets": "Widgets"
+    },
+    "categories": {
+      "backups": {
+        "subtitle": "Named snapshots of every setting. Restoring one applies it to everyone online the moment you confirm.",
+        "title": "Backups"
+      },
+      "general": {
+        "subtitle": "Language, speed unit and who can open this panel",
+        "title": "General"
+      },
+      "job_hud": {
+        "subtitle": "Job name, grade, duty badge and per job icons",
+        "title": "Job"
+      },
+      "money_hud": {
+        "subtitle": "Cash and bank display, and the sounds it plays",
+        "title": "Money"
+      },
+      "player_defaults": {
+        "subtitle": "What a brand new player starts with. Each of these is a switch they can change themselves in the HUD menu.",
+        "title": "Player defaults"
+      },
+      "seatbelt": {
+        "subtitle": "Sounds played when the belt goes on or off",
+        "title": "Seatbelt"
+      },
+      "server_info": {
+        "subtitle": "Server name, ping and player count panel",
+        "title": "Server info"
+      },
+      "stress": {
+        "subtitle": "Stress gain, screen effects and who is exempt",
+        "title": "Stress"
+      },
+      "weapon_hud": {
+        "subtitle": "Ammo counter and the weapon image",
+        "title": "Weapon widget"
+      }
+    },
+    "changesTitle": "UNSAVED CHANGES",
+    "classes": {
+      "Boats": "Boats",
+      "Commercial": "Commercial",
+      "Compacts": "Compacts",
+      "Coupes": "Coupes",
+      "Cycles": "Cycles",
+      "Emergency": "Emergency",
+      "Helicopters": "Helicopters",
+      "Industrial": "Industrial",
+      "Military": "Military",
+      "Motorcycles": "Motorcycles",
+      "Muscle": "Muscle",
+      "OffRoad": "Off-road",
+      "Planes": "Planes",
+      "SUVs": "SUVs",
+      "Sedans": "Sedans",
+      "Sports": "Sports",
+      "SportsClassics": "Sports Classics",
+      "Super": "Super",
+      "Trains": "Trains",
+      "Utility": "Utility",
+      "Vans": "Vans"
+    },
+    "confirm": {
+      "cancel": "Cancel",
+      "defaultsText": "Every section goes back to the shipped defaults for everyone online. Your backups are kept.",
+      "defaultsTitle": "Restore defaults",
+      "deleteText": "Remove \"{name}\" permanently? This cannot be undone.",
+      "deleteTitle": "Delete backup",
+      "restoreText": "\"{name}\" replaces the live settings for all players and reloads this editor. Continue?",
+      "restoreTitle": "Restore backup"
+    },
+    "fields": {
+      "general": {
+        "Debug": {
+          "hint": "Prints what the HUD is doing to F8 and the server console. Leave off on a live server.",
+          "title": "Debug mode"
+        },
+        "Language": {
+          "hint": "Language a player starts on. They can pick a different one in the HUD menu and their choice sticks.",
+          "title": "Default language"
+        },
+        "OpenMenu": {
+          "hint": "Key a player presses to open their own HUD menu. Players can rebind it in the FiveM keybind settings.",
+          "title": "HUD menu key"
+        },
+        "SetupAdminJobEnabled": {
+          "hint": "On top of ACE permissions, let anyone with the job below open the admin setup panel.",
+          "title": "Allow a job to open this panel"
+        },
+        "SetupAdminJobName": {
+          "hint": "Job that can open this panel when the option above is on.",
+          "title": "Admin job name"
+        },
+        "UseMPH": {
+          "hint": "Off shows KM/H. Changes the speedometer for everyone on the server.",
+          "title": "Show speed in MPH"
+        }
+      },
+      "job_hud": {
+        "DefaultIcon": {
+          "hint": "Font Awesome 5 icon used for any job not listed below.",
+          "title": "Default icon"
+        },
+        "HideWhenUnemployed": {
+          "hint": "Hides the whole widget for players on the unemployed job.",
+          "title": "Hide when unemployed"
+        },
+        "Icons": {
+          "hint": "Job name on the left, Font Awesome 5 icon name on the right. Add a row for each job you want its own icon.",
+          "title": "Icon per job"
+        },
+        "ShowCallsign": {
+          "hint": "Shows a callsign when your framework stores one on the player.",
+          "title": "Show callsign"
+        },
+        "ShowDuty": {
+          "hint": "Shows the ON DUTY / OFF DUTY badge.",
+          "title": "Show the duty pill"
+        },
+        "ShowGrade": {
+          "hint": "Shows the rank name under the job name.",
+          "title": "Show job grade"
+        },
+        "UnemployedJob": {
+          "hint": "The job name your framework uses for no job.",
+          "title": "Unemployed job name"
+        }
+      },
+      "money_hud": {
+        "CurrencySymbol": {
+          "hint": "Shown in front of every amount.",
+          "title": "Currency symbol"
+        },
+        "ShowBank": {
+          "hint": "Shows the bank row in the money widget.",
+          "title": "Show bank"
+        },
+        "ShowCash": {
+          "hint": "Shows the cash row in the money widget.",
+          "title": "Show cash"
+        },
+        "SoundAddName": {
+          "hint": "Built in GTA sound used when no file is set.",
+          "title": "Money in: game sound"
+        },
+        "SoundAddSet": {
+          "hint": "Sound set the name above belongs to.",
+          "title": "Money in: sound set"
+        },
+        "SoundCooldown": {
+          "hint": "Stops the sound spamming when a player gets paid several times quickly.",
+          "title": "Minimum gap between sounds"
+        },
+        "SoundFileAdd": {
+          "hint": "Your own file inside html/snd/. Leave empty to use the game sound instead.",
+          "title": "Money in: sound file"
+        },
+        "SoundFileRemove": {
+          "hint": "Your own file inside html/snd/. Leave empty to use the game sound instead.",
+          "title": "Money out: sound file"
+        },
+        "SoundRemoveName": {
+          "hint": "Built in GTA sound used when no file is set.",
+          "title": "Money out: game sound"
+        },
+        "SoundRemoveSet": {
+          "hint": "Sound set the name above belongs to.",
+          "title": "Money out: sound set"
+        },
+        "SoundVolume": {
+          "hint": "Volume for your own sound files below. Game sounds ignore this.",
+          "title": "Sound file volume"
+        },
+        "Sounds": {
+          "hint": "Plays a sound when a player gains or loses money.",
+          "title": "Money sounds"
+        }
+      },
+      "player_defaults": {
+        "isChangeCompassFPSChecked": {
+          "hint": "On updates the compass every 50ms instead of every frame. Easier on frames.",
+          "title": "Compass saver"
+        },
+        "isChangeFPSChecked": {
+          "hint": "On updates the speedometer every 500ms instead of every 50ms. Easier on frames.",
+          "title": "Speedometer saver"
+        },
+        "isCinematicModeChecked": {
+          "hint": "Black bars and a hidden HUD. Off for a new player.",
+          "title": "Cinematic mode"
+        },
+        "isCinematicNotifChecked": {
+          "hint": "Tells the player when cinematic mode is turned on or off.",
+          "title": "Cinematic mode alerts"
+        },
+        "isCompassFollowChecked": {
+          "hint": "Off makes the compass follow the body instead of where the player is looking.",
+          "title": "Compass follows the camera"
+        },
+        "isCompassShowChecked": {
+          "hint": "The compass strip itself is on for a new player.",
+          "title": "Compass bar"
+        },
+        "isDegreesShowChecked": {
+          "hint": "The number under the compass.",
+          "title": "Heading number"
+        },
+        "isDynamicArmorChecked": {
+          "hint": "The armour bar hides itself while full.",
+          "title": "Hide armour when full"
+        },
+        "isDynamicEngineChecked": {
+          "hint": "The engine bar hides itself while the vehicle is in good shape.",
+          "title": "Hide engine when healthy"
+        },
+        "isDynamicHealthChecked": {
+          "hint": "The health bar hides itself while the player is at full health.",
+          "title": "Hide health when full"
+        },
+        "isDynamicHungerChecked": {
+          "hint": "The hunger bar hides itself while full.",
+          "title": "Hide hunger when full"
+        },
+        "isDynamicNitroChecked": {
+          "hint": "The nitro bar hides itself when the vehicle has no nitro.",
+          "title": "Hide nitro when empty"
+        },
+        "isDynamicOxygenChecked": {
+          "hint": "The oxygen bar hides itself while full.",
+          "title": "Hide oxygen when full"
+        },
+        "isDynamicStressChecked": {
+          "hint": "The stress bar hides itself while the player has none.",
+          "title": "Hide stress when empty"
+        },
+        "isDynamicThirstChecked": {
+          "hint": "The thirst bar hides itself while full.",
+          "title": "Hide thirst when full"
+        },
+        "isHideMapChecked": {
+          "hint": "On hides the radar completely.",
+          "title": "Hide the radar"
+        },
+        "isJobHudChecked": {
+          "hint": "Job and duty panel is on for a new player.",
+          "title": "Job widget"
+        },
+        "isListSoundsChecked": {
+          "hint": "Click when a setting is toggled in the HUD menu.",
+          "title": "Switch sounds"
+        },
+        "isLowFuelChecked": {
+          "hint": "Warns the player under 20% fuel.",
+          "title": "Low fuel alert"
+        },
+        "isMapNotifChecked": {
+          "hint": "Radar related warnings are sent to your notification system.",
+          "title": "Radar alerts"
+        },
+        "isMoneyHudChecked": {
+          "hint": "Cash and bank panel is on for a new player.",
+          "title": "Money widget"
+        },
+        "isOpenMenuSoundsChecked": {
+          "hint": "Sound when the HUD menu opens and closes.",
+          "title": "Menu sounds"
+        },
+        "isOutCompassChecked": {
+          "hint": "On shows the compass while walking, not just while driving.",
+          "title": "Compass on foot"
+        },
+        "isOutMapChecked": {
+          "hint": "On means the radar is hidden while on foot.",
+          "title": "Radar only in a vehicle"
+        },
+        "isPointerShowChecked": {
+          "hint": "The small arrow marking the middle of the compass.",
+          "title": "Compass pointer"
+        },
+        "isResetSoundsChecked": {
+          "hint": "Sound when the HUD is reset.",
+          "title": "Reset sounds"
+        },
+        "isServerInfoChecked": {
+          "hint": "Server name, ID, ping and player count panel is on.",
+          "title": "Server info widget"
+        },
+        "isShowStreetsChecked": {
+          "hint": "Street names either side of the compass.",
+          "title": "Street names"
+        },
+        "isStreamerModeChecked": {
+          "hint": "Hides money and the player ID. Off for a new player.",
+          "title": "Streamer mode"
+        },
+        "isWeaponHudChecked": {
+          "hint": "Weapon and ammo panel is on for a new player.",
+          "title": "Weapon widget"
+        }
+      },
+      "seatbelt": {
+        "SoundOffName": {
+          "hint": "Built in GTA sound played when the belt is released.",
+          "title": "Belt off: game sound"
+        },
+        "SoundOffSet": {
+          "hint": "Sound set the name above belongs to.",
+          "title": "Belt off: sound set"
+        },
+        "SoundOnName": {
+          "hint": "Built in GTA sound played when the belt is fastened.",
+          "title": "Belt on: game sound"
+        },
+        "SoundOnSet": {
+          "hint": "Sound set the name above belongs to.",
+          "title": "Belt on: sound set"
+        },
+        "Sounds": {
+          "hint": "Plays a game sound when the belt goes on or off.",
+          "title": "Seatbelt sounds"
+        }
+      },
+      "server_info": {
+        "Logo": {
+          "hint": "Image file inside the html folder, for example logo.png. Leave empty for no logo.",
+          "title": "Logo file"
+        },
+        "RefreshInterval": {
+          "hint": "How often the server sends fresh player count and ping. Lower is more current but chattier.",
+          "title": "Refresh rate"
+        },
+        "ServerName": {
+          "hint": "Name shown in the server info panel.",
+          "title": "Server name"
+        },
+        "ShowPing": {
+          "hint": "Shows the player's ping in milliseconds.",
+          "title": "Show ping"
+        },
+        "ShowPlayerCount": {
+          "hint": "Shows how many players are online out of your slot count.",
+          "title": "Show player count"
+        },
+        "ShowPlayerId": {
+          "hint": "Shows the player's own server ID. Hidden automatically in streamer mode.",
+          "title": "Show player ID"
+        }
+      },
+      "stress": {
+        "BlurLevels": {
+          "hint": "One row per stress band. While a player sits inside a band the screen blurs for the given time, then waits a random gap between the two timeout values before firing again.",
+          "title": "Blur strength by stress level"
+        },
+        "BlurThreshold": {
+          "hint": "Stress level where the screen starts blurring. At 100 the player also ragdolls.",
+          "title": "Blur starts at"
+        },
+        "Enabled": {
+          "hint": "Off disables stress gain and the screen effects entirely, for everyone.",
+          "title": "Stress system"
+        },
+        "ExemptJobs": {
+          "hint": "Players on these jobs never gain stress. Type a job name and press enter.",
+          "title": "Jobs with no stress"
+        },
+        "ExemptVehicles": {
+          "hint": "Speeding in these models never adds stress. Use the vehicle spawn name.",
+          "title": "Vehicles with no stress"
+        },
+        "ExemptWeapons": {
+          "hint": "Firing these never adds stress. Use the weapon spawn name.",
+          "title": "Weapons with no stress"
+        },
+        "ShootChance": {
+          "hint": "Chance a fired shot adds stress. 0.1 means roughly one shot in ten.",
+          "title": "Stress chance per shot"
+        },
+        "SpeedBelted": {
+          "hint": "Driving faster than this while belted adds stress. In your chosen speed unit.",
+          "title": "Speed limit with a seatbelt"
+        },
+        "SpeedUnbelted": {
+          "hint": "Driving faster than this with no belt adds stress. Normally lower than the belted limit.",
+          "title": "Speed limit with no seatbelt"
+        },
+        "VehicleClasses": {
+          "hint": "Only the classes turned on here can give a player speed stress.",
+          "title": "Vehicle classes that cause stress"
+        }
+      },
+      "weapon_hud": {
+        "HideNativeAmmo": {
+          "hint": "Hides the weapon icon and ammo the game draws in the top right, so only this HUD shows it.",
+          "title": "Hide GTA's own ammo counter"
+        },
+        "HideWhenUnarmed": {
+          "hint": "Hides the whole widget when the player has nothing in their hands.",
+          "title": "Hide when unarmed"
+        },
+        "ShowMelee": {
+          "hint": "Shows the widget for bats, knives and similar. No ammo numbers are drawn.",
+          "title": "Show for melee weapons"
+        },
+        "ShowReserveAmmo": {
+          "hint": "Shows the spare ammo count next to the rounds in the clip.",
+          "title": "Show reserve ammo"
+        },
+        "ShowThrowable": {
+          "hint": "Shows the widget for grenades and other thrown items.",
+          "title": "Show for throwables"
+        },
+        "UseInventoryImage": {
+          "hint": "Shows the same picture your inventory uses for the weapon. If your inventory has no image for it, the HUD falls back to its own outline icon.",
+          "title": "Use the inventory weapon image"
+        }
+      }
+    },
+    "groups": {
+      "core": "CORE",
+      "gameplay": "GAMEPLAY",
+      "system": "SYSTEM",
+      "widgets": "WIDGETS"
+    },
+    "levels": {
+      "Intensity": "Blur length",
+      "Max": "To",
+      "Min": "From",
+      "TimeoutMax": "Longest gap",
+      "TimeoutMin": "Shortest gap",
+      "add": "Add level",
+      "level": "LEVEL {n}",
+      "remove": "Remove level {n}"
+    },
+    "map": {
+      "add": "Add row",
+      "icon": "fa-icon-name",
+      "iconRow": "Icon, row {n}",
+      "jobName": "Job name",
+      "jobRow": "Job name, row {n}",
+      "remove": "Remove row {n}"
+    },
+    "nav": {
+      "backups": "Backups",
+      "general": "General",
+      "job_hud": "Job",
+      "money_hud": "Money",
+      "player_defaults": "Player defaults",
+      "seatbelt": "Seatbelt",
+      "server_info": "Server info",
+      "stress": "Stress",
+      "weapon_hud": "Weapon"
+    },
+    "noMatch": "No settings match",
+    "permission": "Permission",
+    "restart": "RESTART",
+    "search": "Search settings",
+    "sections": "Setup sections",
+    "signedIn": "Signed in as",
+    "stepper": {
+      "decrease": "Decrease {label}",
+      "increase": "Increase {label}"
+    },
+    "tags": {
+      "empty": "Type and press Enter",
+      "placeholder": "{example}, then Enter",
+      "remove": "Remove {tag}"
+    },
+    "toast": {
+      "backupFailed": "Backup failed",
+      "backupSaved": "Backup saved",
+      "defaults": "Every setting is back to defaults",
+      "deleteFailed": "Delete failed",
+      "deleted": "Backup deleted",
+      "discarded": "Changes discarded",
+      "loadFailed": "Failed to load backups",
+      "nameRequired": "Enter a backup name",
+      "reset": "{title} reset to defaults",
+      "resetFailed": "Reset failed",
+      "restoreFailed": "Restore failed",
+      "restored": "Backup restored",
+      "saveFailed": "Save failed",
+      "saved": "{title} saved",
+      "savedAll": "All settings saved"
+    },
+    "unsaved": "{count} unsaved",
+    "unsavedDot": "Unsaved changes",
+    "values": {
+      "empty": "empty",
+      "entries": "{count} entries",
+      "entry": "{count} entry",
+      "off": "Off",
+      "on": "On",
+      "unset": "not set"
+    }
+  }
+}
