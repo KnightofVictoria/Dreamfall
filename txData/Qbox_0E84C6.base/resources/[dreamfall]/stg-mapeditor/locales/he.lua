@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['he'] = {
+    no_permission = 'אין לך הרשאה להשתמש בעורך המפה',
+    nothing_selected = 'אין אובייקט מתחת לסמן',
+    cannot_select = 'לא ניתן לערוך את האובייקט הזה',
+    model_failed = 'לא ניתן לטעון את המודל הזה',
+    saved = 'האובייקט נשמר',
+    placed = 'האובייקט הוצב עד ההפעלה מחדש הבאה',
+    deleted_permanent = 'האובייקט נמחק לצמיתות',
+    deleted_once = 'האובייקט נמחק עד ההפעלה מחדש הבאה',
+    restored = 'האובייקט שוחזר',
+    catalog_added = 'האובייקט נוסף לקטגוריה',
+    deleted_label = 'נמחק',
+    keybind_open = 'פתח את עורך המפה',
+    keybind_gizmo_drag = 'עורך המפה: גרירת Gizmo',
+    keybind_gizmo_move = 'עורך המפה: מצב הזזה',
+    keybind_gizmo_rotate = 'עורך המפה: מצב סיבוב',
+    keybind_gizmo_space = 'עורך המפה: עולמי / מקומי',
+
+    hint_browse = '[RMB] הטסת מצלמה  \n[LMB] בחירת אובייקט  \n[ESC] סגירה',
+    hint_edit = '[E] הזזה  \n[R] סיבוב  \n[Q] עולם/מקומי  \n[ALT] הנחה על הקרקע  \n[C] שכפול  \n[ENTER] סיום',
+    hint_ghost = '[ESC] ביטול',
+
+    web = {
+        search = 'חיפוש',
+        change_object = 'החלפת אובייקט',
+        delete_permanent = 'מחיקה לצמיתות',
+        delete_once = 'מחיקה זמנית',
+        restore = 'שחזור',
+        add_custom = 'הוספת אובייקט',
+        model_name = 'שם המודל',
+        label_name = 'תווית',
+        spawn_now = 'צור עכשיו',
+        save_category = 'שמירה בקטגוריה',
+        add = 'הוספה',
+        cancel = 'ביטול',
+        x_coords = 'קואורד. X',
+        y_coords = 'קואורד. Y',
+        z_coords = 'קואורד. Z',
+        x_rotation = 'סיבוב X',
+        y_rotation = 'סיבוב Y',
+        z_rotation = 'סיבוב Z',
+        invincible = 'בלתי ניתן להשמדה',
+        freeze = 'הקפאה',
+        databased = 'שמירה',
+        collision = 'התנגשות',
+        invisible = 'בלתי נראה',
+        all = 'הכל',
+        favorites = 'מועדפים',
+        objects = 'אחר',
+        move = 'הזזה',
+        rotate = 'סיבוב',
+        world = 'עולם',
+        ['local'] = 'מקומי',
+    },
+}

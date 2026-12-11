@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['cs'] = {
+    no_permission = 'Nemáš oprávnění používat editor mapy',
+    nothing_selected = 'Pod kurzorem není žádný objekt',
+    cannot_select = 'Tento objekt nelze upravit',
+    model_failed = 'Tento model se nepodařilo načíst',
+    saved = 'Objekt uložen',
+    placed = 'Objekt umístěn do dalšího restartu',
+    deleted_permanent = 'Objekt trvale smazán',
+    deleted_once = 'Objekt smazán do dalšího restartu',
+    restored = 'Objekt obnoven',
+    catalog_added = 'Objekt přidán do kategorie',
+    deleted_label = 'Smazáno',
+    keybind_open = 'Otevřít editor mapy',
+    keybind_gizmo_drag = 'Editor mapy: táhnout gizmo',
+    keybind_gizmo_move = 'Editor mapy: režim posunu',
+    keybind_gizmo_rotate = 'Editor mapy: režim otáčení',
+    keybind_gizmo_space = 'Editor mapy: svět / lokální',
+
+    hint_browse = '[RMB] Létat kamerou  \n[LMB] Vybrat objekt  \n[ESC] Zavřít',
+    hint_edit = '[E] Posunout  \n[R] Otočit  \n[Q] Svět/Lokální  \n[ALT] Položit na zem  \n[C] Klonovat  \n[ENTER] Hotovo',
+    hint_ghost = '[ESC] Zrušit',
+
+    web = {
+        search = 'Hledat',
+        change_object = 'Změnit objekt',
+        delete_permanent = 'Smazat trvale',
+        delete_once = 'Smazat jednou',
+        restore = 'Obnovit',
+        add_custom = 'Přidat objekt',
+        model_name = 'Název modelu',
+        label_name = 'Popisek',
+        spawn_now = 'Vytvořit hned',
+        save_category = 'Uložit do kategorie',
+        add = 'Přidat',
+        cancel = 'Zrušit',
+        x_coords = 'Souř. X',
+        y_coords = 'Souř. Y',
+        z_coords = 'Souř. Z',
+        x_rotation = 'Rotace X',
+        y_rotation = 'Rotace Y',
+        z_rotation = 'Rotace Z',
+        invincible = 'Nezničitelný',
+        freeze = 'Zmrazit',
+        databased = 'Uložit',
+        collision = 'Kolize',
+        invisible = 'Neviditelný',
+        all = 'Vše',
+        favorites = 'Oblíbené',
+        objects = 'Ostatní',
+        move = 'Posunout',
+        rotate = 'Otočit',
+        world = 'Svět',
+        ['local'] = 'Lokální',
+    },
+}

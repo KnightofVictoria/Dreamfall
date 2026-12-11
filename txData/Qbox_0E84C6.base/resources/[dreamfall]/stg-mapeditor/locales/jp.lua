@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['jp'] = {
+    no_permission = 'マップエディターを使う権限がありません',
+    nothing_selected = 'カーソルの下にオブジェクトがありません',
+    cannot_select = 'このオブジェクトは編集できません',
+    model_failed = 'このモデルを読み込めませんでした',
+    saved = 'オブジェクトを保存しました',
+    placed = '次の再起動までオブジェクトを配置しました',
+    deleted_permanent = 'オブジェクトを完全に削除しました',
+    deleted_once = '次の再起動までオブジェクトを削除しました',
+    restored = 'オブジェクトを復元しました',
+    catalog_added = 'オブジェクトをカテゴリーに追加しました',
+    deleted_label = '削除済み',
+    keybind_open = 'マップエディターを開く',
+    keybind_gizmo_drag = 'マップエディター: Gizmoをドラッグ',
+    keybind_gizmo_move = 'マップエディター: 移動モード',
+    keybind_gizmo_rotate = 'マップエディター: 回転モード',
+    keybind_gizmo_space = 'マップエディター: ワールド / ローカル',
+
+    hint_browse = '[RMB] カメラ移動  \n[LMB] オブジェクト選択  \n[ESC] 閉じる',
+    hint_edit = '[E] 移動  \n[R] 回転  \n[Q] ワールド/ローカル  \n[ALT] 地面に置く  \n[C] 複製  \n[ENTER] 完了',
+    hint_ghost = '[ESC] キャンセル',
+
+    web = {
+        search = '検索',
+        change_object = 'オブジェクト変更',
+        delete_permanent = '完全に削除',
+        delete_once = '一時的に削除',
+        restore = '復元',
+        add_custom = 'オブジェクト追加',
+        model_name = 'モデル名',
+        label_name = '表示名',
+        spawn_now = 'すぐに出す',
+        save_category = 'カテゴリーに保存',
+        add = '追加',
+        cancel = 'キャンセル',
+        x_coords = 'X座標',
+        y_coords = 'Y座標',
+        z_coords = 'Z座標',
+        x_rotation = 'X回転',
+        y_rotation = 'Y回転',
+        z_rotation = 'Z回転',
+        invincible = '無敵',
+        freeze = '固定',
+        databased = '保存',
+        collision = '当たり判定',
+        invisible = '透明',
+        all = 'すべて',
+        favorites = 'お気に入り',
+        objects = 'その他',
+        move = '移動',
+        rotate = '回転',
+        world = 'ワールド',
+        ['local'] = 'ローカル',
+    },
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Map Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="editor hidden">
+        <div class="actions">
+            <button class="action action-primary action-restore" data-action="restore">
+                <img src="assets/img/restore.svg" alt="">
+                <span data-i18n="restore">Restore</span>
+            </button>
+            <button class="action action-primary" data-action="change">
+                <img src="assets/img/exchange.svg" alt="">
+                <span data-i18n="change_object">Change new object</span>
+            </button>
+            <button class="action" data-action="deletePermanent">
+                <img src="assets/img/trash_x.svg" alt="">
+                <span data-i18n="delete_permanent">Delete Permanent</span>
+            </button>
+            <button class="action" data-action="deleteOnce">
+                <img src="assets/img/trash.svg" alt="">
+                <span data-i18n="delete_once">Delete One Time</span>
+            </button>
+        </div>
+
+        <main class="panel">
+            <header class="toolbar">
+                <label class="search">
+                    <input type="text" placeholder="Search" data-i18n-placeholder="search" spellcheck="false">
+                    <img src="assets/img/search.svg" alt="">
+                </label>
+
+                <div class="categories"></div>
+
+                <div class="modes">
+                    <div class="segment" data-group="mode">
+                        <span class="segment-option" data-value="translate" data-i18n="move">Move</span>
+                        <span class="segment-option" data-value="rotate" data-i18n="rotate">Rotate</span>
+                    </div>
+                    <div class="segment" data-group="space">
+                        <span class="segment-option" data-value="world" data-i18n="world">World</span>
+                        <span class="segment-option" data-value="local" data-i18n="local">Local</span>
+                    </div>
+                </div>
+
+                <div class="transforms">
+                    <div class="field" data-key="x">
+                        <span class="caption" data-i18n="x_coords">X Coords</span>
+                        <div class="stepper">
+                            <button class="step" data-dir="-1"><img src="assets/img/chevron_left.svg" alt=""></button>
+                            <input class="step-value" type="text" value="-" spellcheck="false">
+                            <button class="step" data-dir="1"><img src="assets/img/chevron_right.svg" alt=""></button>
+                        </div>
+                    </div>
+                    <div class="field" data-key="y">
+                        <span class="caption" data-i18n="y_coords">Y Coords</span>
+                        <div class="stepper">
+                            <button class="step" data-dir="-1"><img src="assets/img/chevron_left.svg" alt=""></button>
+                            <input class="step-value" type="text" value="-" spellcheck="false">
+                            <button class="step" data-dir="1"><img src="assets/img/chevron_right.svg" alt=""></button>
+                        </div>
+                    </div>
+                    <div class="field" data-key="z">
+                        <span class="caption" data-i18n="z_coords">Z Coords</span>
+                        <div class="stepper">
+                            <button class="step" data-dir="-1"><img src="assets/img/chevron_left.svg" alt=""></button>
+                            <input class="step-value" type="text" value="-" spellcheck="false">
+                            <button class="step" data-dir="1"><img src="assets/img/chevron_right.svg" alt=""></button>
+                        </div>
+                    </div>
+                    <div class="field" data-key="rx">
+                        <span class="caption" data-i18n="x_rotation">X Rotation</span>
+                        <div class="stepper">
+                            <button class="step" data-dir="-1"><img src="assets/img/chevron_left.svg" alt=""></button>
+                            <input class="step-value" type="text" value="-" spellcheck="false">
+                            <button class="step" data-dir="1"><img src="assets/img/chevron_right.svg" alt=""></button>
+                        </div>
+                    </div>
+                    <div class="field" data-key="ry">
+                        <span class="caption" data-i18n="y_rotation">Y Rotation</span>
+                        <div class="stepper">
+                            <button class="step" data-dir="-1"><img src="assets/img/chevron_left.svg" alt=""></button>
+                            <input class="step-value" type="text" value="-" spellcheck="false">
+                            <button class="step" data-dir="1"><img src="assets/img/chevron_right.svg" alt=""></button>
+                        </div>
+                    </div>
+                    <div class="field" data-key="rz">
+                        <span class="caption" data-i18n="z_rotation">Z Rotation</span>
+                        <div class="stepper">
+                            <button class="step" data-dir="-1"><img src="assets/img/chevron_left.svg" alt=""></button>
+                            <input class="step-value" type="text" value="-" spellcheck="false">
+                            <button class="step" data-dir="1"><img src="assets/img/chevron_right.svg" alt=""></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flags">
+                    <div class="flag" data-flag="invincible">
+                        <span class="caption" data-i18n="invincible">Invincible</span>
+                        <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                    </div>
+                    <div class="flag" data-flag="freeze">
+                        <span class="caption" data-i18n="freeze">Freeze</span>
+                        <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                    </div>
+                    <div class="flag" data-flag="databased">
+                        <span class="caption" data-i18n="databased">Databased</span>
+                        <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                    </div>
+                    <div class="flag" data-flag="collision">
+                        <span class="caption" data-i18n="collision">Collision</span>
+                        <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                    </div>
+                    <div class="flag" data-flag="invisible">
+                        <span class="caption" data-i18n="invisible">Invisibility</span>
+                        <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                    </div>
+                </div>
+            </header>
+
+            <section class="grid"></section>
+        </main>
+    </div>
+
+    <div class="modal-backdrop hidden">
+        <div class="modal">
+            <span class="modal-title" data-i18n="add_custom">Add object</span>
+            <label class="modal-field">
+                <span class="caption" data-i18n="model_name">Model name</span>
+                <input class="modal-input modal-model" type="text" spellcheck="false" placeholder="prop_bench_01a">
+            </label>
+            <div class="modal-option" data-option="spawn">
+                <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                <span class="caption" data-i18n="spawn_now">Spawn now</span>
+            </div>
+            <div class="modal-option" data-option="save">
+                <button class="checkbox"><img src="assets/img/check.svg" alt=""></button>
+                <span class="caption" data-i18n="save_category">Save to category</span>
+            </div>
+            <div class="modal-save">
+                <select class="modal-select" disabled></select>
+                <label class="modal-field">
+                    <span class="caption" data-i18n="label_name">Label</span>
+                    <input class="modal-input modal-label" type="text" spellcheck="false" maxlength="40" disabled>
+                </label>
+            </div>
+            <div class="modal-buttons">
+                <button class="action" data-modal="cancel"><span data-i18n="cancel">Cancel</span></button>
+                <button class="action action-primary" data-modal="add"><span data-i18n="add">Add</span></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

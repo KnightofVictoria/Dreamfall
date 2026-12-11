@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['ko'] = {
+    no_permission = '맵 에디터를 사용할 권한이 없습니다',
+    nothing_selected = '커서 아래에 오브젝트가 없습니다',
+    cannot_select = '이 오브젝트는 편집할 수 없습니다',
+    model_failed = '이 모델을 불러올 수 없습니다',
+    saved = '오브젝트가 저장되었습니다',
+    placed = '다음 재시작까지 오브젝트가 배치되었습니다',
+    deleted_permanent = '오브젝트가 영구 삭제되었습니다',
+    deleted_once = '다음 재시작까지 오브젝트가 삭제되었습니다',
+    restored = '오브젝트가 복원되었습니다',
+    catalog_added = '오브젝트가 카테고리에 추가되었습니다',
+    deleted_label = '삭제됨',
+    keybind_open = '맵 에디터 열기',
+    keybind_gizmo_drag = '맵 에디터: Gizmo 드래그',
+    keybind_gizmo_move = '맵 에디터: 이동 모드',
+    keybind_gizmo_rotate = '맵 에디터: 회전 모드',
+    keybind_gizmo_space = '맵 에디터: 월드 / 로컬',
+
+    hint_browse = '[RMB] 카메라 비행  \n[LMB] 오브젝트 선택  \n[ESC] 닫기',
+    hint_edit = '[E] 이동  \n[R] 회전  \n[Q] 월드/로컬  \n[ALT] 바닥에 놓기  \n[C] 복제  \n[ENTER] 완료',
+    hint_ghost = '[ESC] 취소',
+
+    web = {
+        search = '검색',
+        change_object = '오브젝트 변경',
+        delete_permanent = '영구 삭제',
+        delete_once = '일시 삭제',
+        restore = '복원',
+        add_custom = '오브젝트 추가',
+        model_name = '모델 이름',
+        label_name = '표시 이름',
+        spawn_now = '바로 생성',
+        save_category = '카테고리에 저장',
+        add = '추가',
+        cancel = '취소',
+        x_coords = 'X 좌표',
+        y_coords = 'Y 좌표',
+        z_coords = 'Z 좌표',
+        x_rotation = 'X 회전',
+        y_rotation = 'Y 회전',
+        z_rotation = 'Z 회전',
+        invincible = '무적',
+        freeze = '고정',
+        databased = '저장',
+        collision = '충돌',
+        invisible = '투명',
+        all = '전체',
+        favorites = '즐겨찾기',
+        objects = '기타',
+        move = '이동',
+        rotate = '회전',
+        world = '월드',
+        ['local'] = '로컬',
+    },
+}

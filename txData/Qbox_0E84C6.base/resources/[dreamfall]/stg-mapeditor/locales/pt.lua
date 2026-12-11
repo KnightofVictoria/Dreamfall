@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['pt'] = {
+    no_permission = 'Você não tem permissão para usar o editor de mapa',
+    nothing_selected = 'Não há nenhum objeto sob o cursor',
+    cannot_select = 'Este objeto não pode ser editado',
+    model_failed = 'Não foi possível carregar este modelo',
+    saved = 'Objeto salvo',
+    placed = 'Objeto colocado até o próximo reinício',
+    deleted_permanent = 'Objeto excluído permanentemente',
+    deleted_once = 'Objeto excluído até o próximo reinício',
+    restored = 'Objeto restaurado',
+    catalog_added = 'Objeto adicionado à categoria',
+    deleted_label = 'Excluído',
+    keybind_open = 'Abrir editor de mapa',
+    keybind_gizmo_drag = 'Editor de mapa: arrastar gizmo',
+    keybind_gizmo_move = 'Editor de mapa: modo mover',
+    keybind_gizmo_rotate = 'Editor de mapa: modo girar',
+    keybind_gizmo_space = 'Editor de mapa: mundo / local',
+
+    hint_browse = '[RMB] Voar câmera  \n[LMB] Selecionar objeto  \n[ESC] Fechar',
+    hint_edit = '[E] Mover  \n[R] Girar  \n[Q] Mundo/Local  \n[ALT] Encostar no chão  \n[C] Clonar  \n[ENTER] Concluir',
+    hint_ghost = '[ESC] Cancelar',
+
+    web = {
+        search = 'Buscar',
+        change_object = 'Trocar objeto',
+        delete_permanent = 'Excluir permanente',
+        delete_once = 'Excluir uma vez',
+        restore = 'Restaurar',
+        add_custom = 'Adicionar objeto',
+        model_name = 'Nome do modelo',
+        label_name = 'Rótulo',
+        spawn_now = 'Criar agora',
+        save_category = 'Salvar na categoria',
+        add = 'Adicionar',
+        cancel = 'Cancelar',
+        x_coords = 'Coord. X',
+        y_coords = 'Coord. Y',
+        z_coords = 'Coord. Z',
+        x_rotation = 'Rotação X',
+        y_rotation = 'Rotação Y',
+        z_rotation = 'Rotação Z',
+        invincible = 'Invencível',
+        freeze = 'Congelar',
+        databased = 'Salvo',
+        collision = 'Colisão',
+        invisible = 'Invisível',
+        all = 'Todos',
+        favorites = 'Favoritos',
+        objects = 'Outros',
+        move = 'Mover',
+        rotate = 'Girar',
+        world = 'Mundo',
+        ['local'] = 'Local',
+    },
+}

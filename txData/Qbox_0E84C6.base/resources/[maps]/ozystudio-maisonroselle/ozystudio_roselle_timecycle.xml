@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<timecycle_modifier_data version="1.000000">
+  <modifier name="ozy_roselle" numMods="18" userFlags="2">
+    <light_artificial_int_down_col_r>1.000 0.000</light_artificial_int_down_col_r>
+    <light_artificial_int_down_col_g>0.930 0.000</light_artificial_int_down_col_g>
+    <light_artificial_int_down_col_b>0.870 0.000</light_artificial_int_down_col_b>
+    <light_artificial_int_down_intensity>0.550 0.000</light_artificial_int_down_intensity>
+    <light_artificial_int_up_col_r>1.000 0.000</light_artificial_int_up_col_r>
+    <light_artificial_int_up_col_g>0.950 0.000</light_artificial_int_up_col_g>
+    <light_artificial_int_up_col_b>0.915 0.000</light_artificial_int_up_col_b>
+    <light_artificial_int_up_intensity>0.450 0.000</light_artificial_int_up_intensity>
+    <artificial_int_ambient_multiplier>0.700 0.000</artificial_int_ambient_multiplier>
+    <natural_ambient_multiplier>0.450 0.000</natural_ambient_multiplier>
+    <ped_light_col_r>1.000 0.000</ped_light_col_r>
+    <ped_light_col_g>0.945 0.000</ped_light_col_g>
+    <ped_light_col_b>0.900 0.000</ped_light_col_b>
+    <postfx_exposure>0.040 0.000</postfx_exposure>
+    <postfx_intensity_bloom>0.250 0.000</postfx_intensity_bloom>
+    <postfx_vignetting_intensity>0.060 0.000</postfx_vignetting_intensity>
+    <fog_start>73.000 73.000</fog_start>
+    <ssao_inten>3.000 0.000</ssao_inten>
+  </modifier>
+  <modifier name="ozy_roselle_back" numMods="15" userFlags="2">
+    <light_artificial_int_down_col_r>1.000 0.000</light_artificial_int_down_col_r>
+    <light_artificial_int_down_col_g>0.975 0.000</light_artificial_int_down_col_g>
+    <light_artificial_int_down_col_b>0.950 0.000</light_artificial_int_down_col_b>
+    <light_artificial_int_down_intensity>0.800 0.000</light_artificial_int_down_intensity>
+    <light_artificial_int_up_col_r>1.000 0.000</light_artificial_int_up_col_r>
+    <light_artificial_int_up_col_g>0.985 0.000</light_artificial_int_up_col_g>
+    <light_artificial_int_up_col_b>0.970 0.000</light_artificial_int_up_col_b>
+    <light_artificial_int_up_intensity>0.450 0.000</light_artificial_int_up_intensity>
+    <artificial_int_ambient_multiplier>0.700 0.000</artificial_int_ambient_multiplier>
+    <natural_ambient_multiplier>0.200 0.000</natural_ambient_multiplier>
+    <ped_light_col_r>1.000 0.000</ped_light_col_r>
+    <ped_light_col_g>0.970 0.000</ped_light_col_g>
+    <ped_light_col_b>0.940 0.000</ped_light_col_b>
+    <postfx_intensity_bloom>0.250 0.000</postfx_intensity_bloom>
+    <ssao_inten>3.000 0.000</ssao_inten>
+  </modifier>
+</timecycle_modifier_data>

@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['en'] = {
+    no_permission = 'You are not allowed to use the map editor',
+    nothing_selected = 'There is no object under the cursor',
+    cannot_select = 'This object can not be edited',
+    model_failed = 'This model could not be loaded',
+    saved = 'Object saved',
+    placed = 'Object placed until the next restart',
+    deleted_permanent = 'Object deleted permanently',
+    deleted_once = 'Object deleted until the next restart',
+    restored = 'Object restored',
+    catalog_added = 'Object added to the category',
+    deleted_label = 'Deleted',
+    keybind_open = 'Open map editor',
+    keybind_gizmo_drag = 'Map editor: drag gizmo',
+    keybind_gizmo_move = 'Map editor: move mode',
+    keybind_gizmo_rotate = 'Map editor: rotate mode',
+    keybind_gizmo_space = 'Map editor: world / local',
+
+    hint_browse = '[RMB] Fly camera  \n[LMB] Select object  \n[ESC] Close',
+    hint_edit = '[E] Move  \n[R] Rotate  \n[Q] World/Local  \n[ALT] Snap to ground  \n[C] Clone  \n[ENTER] Done',
+    hint_ghost = '[ESC] Cancel',
+
+    web = {
+        search = 'Search',
+        change_object = 'Change new object',
+        delete_permanent = 'Delete Permanent',
+        delete_once = 'Delete One Time',
+        restore = 'Restore',
+        add_custom = 'Add object',
+        model_name = 'Model name',
+        label_name = 'Label',
+        spawn_now = 'Spawn now',
+        save_category = 'Save to category',
+        add = 'Add',
+        cancel = 'Cancel',
+        x_coords = 'X Coords',
+        y_coords = 'Y Coords',
+        z_coords = 'Z Coords',
+        x_rotation = 'X Rotation',
+        y_rotation = 'Y Rotation',
+        z_rotation = 'Z Rotation',
+        invincible = 'Invincible',
+        freeze = 'Freeze',
+        databased = 'Databased',
+        collision = 'Collision',
+        invisible = 'Invisibility',
+        all = 'All',
+        favorites = 'Favorites',
+        objects = 'Other',
+        move = 'Move',
+        rotate = 'Rotate',
+        world = 'World',
+        ['local'] = 'Local',
+    },
+}

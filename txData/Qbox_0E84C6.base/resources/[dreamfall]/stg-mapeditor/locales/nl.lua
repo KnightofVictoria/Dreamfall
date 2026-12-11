@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['nl'] = {
+    no_permission = 'Je mag de map editor niet gebruiken',
+    nothing_selected = 'Er staat geen object onder de cursor',
+    cannot_select = 'Dit object kan niet bewerkt worden',
+    model_failed = 'Dit model kon niet geladen worden',
+    saved = 'Object opgeslagen',
+    placed = 'Object geplaatst tot de volgende herstart',
+    deleted_permanent = 'Object definitief verwijderd',
+    deleted_once = 'Object verwijderd tot de volgende herstart',
+    restored = 'Object hersteld',
+    catalog_added = 'Object toegevoegd aan de categorie',
+    deleted_label = 'Verwijderd',
+    keybind_open = 'Map editor openen',
+    keybind_gizmo_drag = 'Map editor: gizmo slepen',
+    keybind_gizmo_move = 'Map editor: verplaatsmodus',
+    keybind_gizmo_rotate = 'Map editor: draaimodus',
+    keybind_gizmo_space = 'Map editor: wereld / lokaal',
+
+    hint_browse = '[RMB] Camera vliegen  \n[LMB] Object selecteren  \n[ESC] Sluiten',
+    hint_edit = '[E] Verplaatsen  \n[R] Draaien  \n[Q] Wereld/Lokaal  \n[ALT] Op de grond zetten  \n[C] Klonen  \n[ENTER] Klaar',
+    hint_ghost = '[ESC] Annuleren',
+
+    web = {
+        search = 'Zoeken',
+        change_object = 'Ander object',
+        delete_permanent = 'Definitief verwijderen',
+        delete_once = 'Eenmalig verwijderen',
+        restore = 'Herstellen',
+        add_custom = 'Object toevoegen',
+        model_name = 'Modelnaam',
+        label_name = 'Naam',
+        spawn_now = 'Direct spawnen',
+        save_category = 'Opslaan in categorie',
+        add = 'Toevoegen',
+        cancel = 'Annuleren',
+        x_coords = 'X Coörd.',
+        y_coords = 'Y Coörd.',
+        z_coords = 'Z Coörd.',
+        x_rotation = 'X Rotatie',
+        y_rotation = 'Y Rotatie',
+        z_rotation = 'Z Rotatie',
+        invincible = 'Onkwetsbaar',
+        freeze = 'Bevriezen',
+        databased = 'Opslaan',
+        collision = 'Botsing',
+        invisible = 'Onzichtbaar',
+        all = 'Alles',
+        favorites = 'Favorieten',
+        objects = 'Overig',
+        move = 'Verplaatsen',
+        rotate = 'Draaien',
+        world = 'Wereld',
+        ['local'] = 'Lokaal',
+    },
+}

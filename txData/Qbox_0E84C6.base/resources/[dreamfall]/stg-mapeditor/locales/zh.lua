@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['zh'] = {
+    no_permission = '你没有使用地图编辑器的权限',
+    nothing_selected = '光标下没有物体',
+    cannot_select = '这个物体无法编辑',
+    model_failed = '无法加载这个模型',
+    saved = '物体已保存',
+    placed = '物体已放置，直到下次重启',
+    deleted_permanent = '物体已永久删除',
+    deleted_once = '物体已删除，直到下次重启',
+    restored = '物体已恢复',
+    catalog_added = '物体已添加到分类',
+    deleted_label = '已删除',
+    keybind_open = '打开地图编辑器',
+    keybind_gizmo_drag = '地图编辑器：拖动 Gizmo',
+    keybind_gizmo_move = '地图编辑器：移动模式',
+    keybind_gizmo_rotate = '地图编辑器：旋转模式',
+    keybind_gizmo_space = '地图编辑器：世界 / 本地',
+
+    hint_browse = '[RMB] 飞行镜头  \n[LMB] 选择物体  \n[ESC] 关闭',
+    hint_edit = '[E] 移动  \n[R] 旋转  \n[Q] 世界/本地  \n[ALT] 贴地  \n[C] 复制  \n[ENTER] 完成',
+    hint_ghost = '[ESC] 取消',
+
+    web = {
+        search = '搜索',
+        change_object = '更换物体',
+        delete_permanent = '永久删除',
+        delete_once = '临时删除',
+        restore = '恢复',
+        add_custom = '添加物体',
+        model_name = '模型名称',
+        label_name = '名称',
+        spawn_now = '立即生成',
+        save_category = '保存到分类',
+        add = '添加',
+        cancel = '取消',
+        x_coords = 'X 坐标',
+        y_coords = 'Y 坐标',
+        z_coords = 'Z 坐标',
+        x_rotation = 'X 旋转',
+        y_rotation = 'Y 旋转',
+        z_rotation = 'Z 旋转',
+        invincible = '无敌',
+        freeze = '冻结',
+        databased = '保存',
+        collision = '碰撞',
+        invisible = '隐形',
+        all = '全部',
+        favorites = '收藏',
+        objects = '其他',
+        move = '移动',
+        rotate = '旋转',
+        world = '世界',
+        ['local'] = '本地',
+    },
+}

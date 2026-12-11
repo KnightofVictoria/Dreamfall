@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['ar'] = {
+    no_permission = 'غير مسموح لك باستخدام محرر الخريطة',
+    nothing_selected = 'لا يوجد عنصر تحت المؤشر',
+    cannot_select = 'لا يمكن تعديل هذا العنصر',
+    model_failed = 'تعذر تحميل هذا النموذج',
+    saved = 'تم حفظ العنصر',
+    placed = 'تم وضع العنصر حتى إعادة التشغيل القادمة',
+    deleted_permanent = 'تم حذف العنصر نهائيًا',
+    deleted_once = 'تم حذف العنصر حتى إعادة التشغيل القادمة',
+    restored = 'تمت استعادة العنصر',
+    catalog_added = 'تمت إضافة العنصر إلى الفئة',
+    deleted_label = 'محذوف',
+    keybind_open = 'فتح محرر الخريطة',
+    keybind_gizmo_drag = 'محرر الخريطة: سحب Gizmo',
+    keybind_gizmo_move = 'محرر الخريطة: وضع التحريك',
+    keybind_gizmo_rotate = 'محرر الخريطة: وضع التدوير',
+    keybind_gizmo_space = 'محرر الخريطة: عالمي / محلي',
+
+    hint_browse = '[RMB] تحريك الكاميرا  \n[LMB] تحديد عنصر  \n[ESC] إغلاق',
+    hint_edit = '[E] تحريك  \n[R] تدوير  \n[Q] عالمي/محلي  \n[ALT] إنزال إلى الأرض  \n[C] نسخ  \n[ENTER] تم',
+    hint_ghost = '[ESC] إلغاء',
+
+    web = {
+        search = 'بحث',
+        change_object = 'تغيير العنصر',
+        delete_permanent = 'حذف نهائي',
+        delete_once = 'حذف مؤقت',
+        restore = 'استعادة',
+        add_custom = 'إضافة عنصر',
+        model_name = 'اسم النموذج',
+        label_name = 'الاسم',
+        spawn_now = 'إنشاء الآن',
+        save_category = 'حفظ في فئة',
+        add = 'إضافة',
+        cancel = 'إلغاء',
+        x_coords = 'إحداثي X',
+        y_coords = 'إحداثي Y',
+        z_coords = 'إحداثي Z',
+        x_rotation = 'دوران X',
+        y_rotation = 'دوران Y',
+        z_rotation = 'دوران Z',
+        invincible = 'لا يُدمّر',
+        freeze = 'تثبيت',
+        databased = 'حفظ',
+        collision = 'تصادم',
+        invisible = 'مخفي',
+        all = 'الكل',
+        favorites = 'المفضلة',
+        objects = 'أخرى',
+        move = 'تحريك',
+        rotate = 'تدوير',
+        world = 'عالمي',
+        ['local'] = 'محلي',
+    },
+}

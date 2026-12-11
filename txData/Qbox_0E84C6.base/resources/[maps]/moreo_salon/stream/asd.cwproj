@@ -1,0 +1,45 @@
+<CodeWalkerProject>
+  <Name>New CodeWalker Project</Name>
+  <Version value="1" />
+  <YmapFilenames>
+    <Item>hei_hw1_occl_00.ymap</Item>
+    <Item>moreo_salon_mlo.ymap</Item>
+  </YmapFilenames>
+  <YtypFilenames>
+    <Item>moreo_salon.ytyp</Item>
+  </YtypFilenames>
+  <YbnFilenames>
+    <Item>hi@hw1_22_0.ybn</Item>
+    <Item>hw1_22_0.ybn</Item>
+    <Item>moreo_salon_col.ybn</Item>
+  </YbnFilenames>
+  <YndFilenames />
+  <YnvFilenames />
+  <TrainsFilenames />
+  <ScenarioFilenames />
+  <AudioRelFilenames />
+  <YdrFilenames>
+    <Item>ch_chint02_03_high_table.ydr</Item>
+    <Item>hw1_22_bb_01.ydr</Item>
+    <Item>hw1_22_malltest.ydr</Item>
+    <Item>moreo_salon_board1.ydr</Item>
+    <Item>moreo_salon_board2.ydr</Item>
+    <Item>moreo_salon_desk.ydr</Item>
+    <Item>moreo_salon_details.ydr</Item>
+    <Item>moreo_salon_door.ydr</Item>
+    <Item>moreo_salon_led1.ydr</Item>
+    <Item>moreo_salon_led2.ydr</Item>
+    <Item>moreo_salon_light.ydr</Item>
+    <Item>moreo_salon_mirrors.ydr</Item>
+    <Item>moreo_salon_naildesk.ydr</Item>
+    <Item>moreo_salon_neons.ydr</Item>
+    <Item>moreo_salon_paymentdesk.ydr</Item>
+    <Item>moreo_salon_reflex.ydr</Item>
+    <Item>moreo_salon_shelf.ydr</Item>
+    <Item>moreo_salon_shell.ydr</Item>
+    <Item>moreo_salon_frames.ydr</Item>
+  </YdrFilenames>
+  <YddFilenames />
+  <YftFilenames />
+  <YtdFilenames />
+</CodeWalkerProject>

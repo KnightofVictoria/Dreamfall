@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['it'] = {
+    no_permission = 'Non hai il permesso di usare l\'editor della mappa',
+    nothing_selected = 'Non c\'è nessun oggetto sotto il cursore',
+    cannot_select = 'Questo oggetto non può essere modificato',
+    model_failed = 'Impossibile caricare questo modello',
+    saved = 'Oggetto salvato',
+    placed = 'Oggetto piazzato fino al prossimo riavvio',
+    deleted_permanent = 'Oggetto eliminato definitivamente',
+    deleted_once = 'Oggetto eliminato fino al prossimo riavvio',
+    restored = 'Oggetto ripristinato',
+    catalog_added = 'Oggetto aggiunto alla categoria',
+    deleted_label = 'Eliminato',
+    keybind_open = 'Apri l\'editor della mappa',
+    keybind_gizmo_drag = 'Editor della mappa: trascina il gizmo',
+    keybind_gizmo_move = 'Editor della mappa: modalità sposta',
+    keybind_gizmo_rotate = 'Editor della mappa: modalità ruota',
+    keybind_gizmo_space = 'Editor della mappa: mondo / locale',
+
+    hint_browse = '[RMB] Vola con la camera  \n[LMB] Seleziona oggetto  \n[ESC] Chiudi',
+    hint_edit = '[E] Sposta  \n[R] Ruota  \n[Q] Mondo/Locale  \n[ALT] Appoggia a terra  \n[C] Clona  \n[ENTER] Fatto',
+    hint_ghost = '[ESC] Annulla',
+
+    web = {
+        search = 'Cerca',
+        change_object = 'Cambia oggetto',
+        delete_permanent = 'Elimina per sempre',
+        delete_once = 'Elimina una volta',
+        restore = 'Ripristina',
+        add_custom = 'Aggiungi oggetto',
+        model_name = 'Nome modello',
+        label_name = 'Etichetta',
+        spawn_now = 'Crea subito',
+        save_category = 'Salva nella categoria',
+        add = 'Aggiungi',
+        cancel = 'Annulla',
+        x_coords = 'Coord. X',
+        y_coords = 'Coord. Y',
+        z_coords = 'Coord. Z',
+        x_rotation = 'Rotazione X',
+        y_rotation = 'Rotazione Y',
+        z_rotation = 'Rotazione Z',
+        invincible = 'Invincibile',
+        freeze = 'Blocca',
+        databased = 'Salvato',
+        collision = 'Collisione',
+        invisible = 'Invisibile',
+        all = 'Tutti',
+        favorites = 'Preferiti',
+        objects = 'Altro',
+        move = 'Sposta',
+        rotate = 'Ruota',
+        world = 'Mondo',
+        ['local'] = 'Locale',
+    },
+}

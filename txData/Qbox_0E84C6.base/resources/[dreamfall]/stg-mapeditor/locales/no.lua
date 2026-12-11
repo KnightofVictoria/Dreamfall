@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['no'] = {
+    no_permission = 'Du har ikke lov til å bruke kartredigereren',
+    nothing_selected = 'Det er ikke noe objekt under markøren',
+    cannot_select = 'Dette objektet kan ikke redigeres',
+    model_failed = 'Denne modellen kunne ikke lastes',
+    saved = 'Objekt lagret',
+    placed = 'Objekt plassert til neste omstart',
+    deleted_permanent = 'Objekt slettet permanent',
+    deleted_once = 'Objekt slettet til neste omstart',
+    restored = 'Objekt gjenopprettet',
+    catalog_added = 'Objekt lagt til i kategorien',
+    deleted_label = 'Slettet',
+    keybind_open = 'Åpne kartredigereren',
+    keybind_gizmo_drag = 'Kartredigerer: dra gizmo',
+    keybind_gizmo_move = 'Kartredigerer: flyttemodus',
+    keybind_gizmo_rotate = 'Kartredigerer: rotasjonsmodus',
+    keybind_gizmo_space = 'Kartredigerer: verden / lokal',
+
+    hint_browse = '[RMB] Fly kamera  \n[LMB] Velg objekt  \n[ESC] Lukk',
+    hint_edit = '[E] Flytt  \n[R] Roter  \n[Q] Verden/Lokal  \n[ALT] Sett på bakken  \n[C] Klon  \n[ENTER] Ferdig',
+    hint_ghost = '[ESC] Avbryt',
+
+    web = {
+        search = 'Søk',
+        change_object = 'Bytt objekt',
+        delete_permanent = 'Slett permanent',
+        delete_once = 'Slett én gang',
+        restore = 'Gjenopprett',
+        add_custom = 'Legg til objekt',
+        model_name = 'Modellnavn',
+        label_name = 'Navn',
+        spawn_now = 'Lag nå',
+        save_category = 'Lagre i kategori',
+        add = 'Legg til',
+        cancel = 'Avbryt',
+        x_coords = 'X Koord.',
+        y_coords = 'Y Koord.',
+        z_coords = 'Z Koord.',
+        x_rotation = 'X Rotasjon',
+        y_rotation = 'Y Rotasjon',
+        z_rotation = 'Z Rotasjon',
+        invincible = 'Uknuselig',
+        freeze = 'Frys',
+        databased = 'Lagre',
+        collision = 'Kollisjon',
+        invisible = 'Usynlig',
+        all = 'Alle',
+        favorites = 'Favoritter',
+        objects = 'Annet',
+        move = 'Flytt',
+        rotate = 'Roter',
+        world = 'Verden',
+        ['local'] = 'Lokal',
+    },
+}

@@ -1,0 +1,61 @@
+Locales = Locales or {}
+
+-- Every string the script shows. Keys stay the same in every language, only the values change.
+-- The top half is what the game shows (notifications, key hints), the web table is what the editor screen shows.
+-- Copy this file, change the language code below and set Config.Language to match.
+
+Locales['fi'] = {
+    no_permission = 'Sinulla ei ole oikeutta käyttää karttaeditoria',
+    nothing_selected = 'Kursorin alla ei ole objektia',
+    cannot_select = 'Tätä objektia ei voi muokata',
+    model_failed = 'Tätä mallia ei voitu ladata',
+    saved = 'Objekti tallennettu',
+    placed = 'Objekti asetettu seuraavaan uudelleenkäynnistykseen asti',
+    deleted_permanent = 'Objekti poistettu pysyvästi',
+    deleted_once = 'Objekti poistettu seuraavaan uudelleenkäynnistykseen asti',
+    restored = 'Objekti palautettu',
+    catalog_added = 'Objekti lisätty kategoriaan',
+    deleted_label = 'Poistettu',
+    keybind_open = 'Avaa karttaeditori',
+    keybind_gizmo_drag = 'Karttaeditori: vedä gizmoa',
+    keybind_gizmo_move = 'Karttaeditori: siirtotila',
+    keybind_gizmo_rotate = 'Karttaeditori: kiertotila',
+    keybind_gizmo_space = 'Karttaeditori: maailma / paikallinen',
+
+    hint_browse = '[RMB] Lennä kameralla  \n[LMB] Valitse objekti  \n[ESC] Sulje',
+    hint_edit = '[E] Siirrä  \n[R] Kierrä  \n[Q] Maailma/Paikallinen  \n[ALT] Aseta maahan  \n[C] Kloonaa  \n[ENTER] Valmis',
+    hint_ghost = '[ESC] Peruuta',
+
+    web = {
+        search = 'Hae',
+        change_object = 'Vaihda objekti',
+        delete_permanent = 'Poista pysyvästi',
+        delete_once = 'Poista kerran',
+        restore = 'Palauta',
+        add_custom = 'Lisää objekti',
+        model_name = 'Mallin nimi',
+        label_name = 'Nimi',
+        spawn_now = 'Luo heti',
+        save_category = 'Tallenna kategoriaan',
+        add = 'Lisää',
+        cancel = 'Peruuta',
+        x_coords = 'X Koord.',
+        y_coords = 'Y Koord.',
+        z_coords = 'Z Koord.',
+        x_rotation = 'X Kierto',
+        y_rotation = 'Y Kierto',
+        z_rotation = 'Z Kierto',
+        invincible = 'Tuhoutumaton',
+        freeze = 'Jäädytä',
+        databased = 'Tallenna',
+        collision = 'Törmäys',
+        invisible = 'Näkymätön',
+        all = 'Kaikki',
+        favorites = 'Suosikit',
+        objects = 'Muut',
+        move = 'Siirrä',
+        rotate = 'Kierrä',
+        world = 'Maailma',
+        ['local'] = 'Paikallinen',
+    },
+}
